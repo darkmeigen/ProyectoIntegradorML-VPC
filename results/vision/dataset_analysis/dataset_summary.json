@@ -1,0 +1,13 @@
+{
+    "total_files_scanned": 430,
+    "total_valid_images": 430,
+    "total_corrupted_images": 0,
+    "total_non_image_files": 0,
+    "total_classes": 4,
+    "classes_found": [
+        "Afro-ecuadorians",
+        "European descendants",
+        "Indigenous",
+        "Mestizos"
+    ]
+}

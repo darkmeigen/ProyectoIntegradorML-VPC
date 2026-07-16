@@ -1,0 +1,11 @@
+{
+    "os": "Windows",
+    "os_release": "11",
+    "cpu": "AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",
+    "physical_cores": 8,
+    "total_cores": 16,
+    "ram_gb": 15.89,
+    "python_version": "3.14.0",
+    "opencv_version": "5.0.0",
+    "pandas_version": "3.0.3"
+}

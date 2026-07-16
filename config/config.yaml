@@ -1,0 +1,42 @@
+# Configuración Global del Proyecto (Fase Visión)
+
+project:
+  name: "Evaluación del rendimiento de algoritmos de clasificación y agrupamiento de imágenes"
+  global_seed: 42
+
+paths:
+  # Las rutas se resuelven relativas a la raíz del proyecto a través de paths.py
+  data_raw: "data/raw"
+  data_raw_archives: "data/raw_archives"
+  data_metadata: "data/metadata"
+  data_processed: "data/processed"
+  data_features: "data/features"
+  results_vision: "results/vision"
+
+vision:
+  dataset:
+    supported_extensions: [".jpg", ".jpeg", ".png", ".bmp", ".tif", ".tiff"]
+  
+  preprocessing:
+    target_size: [128, 128]
+    denoise_filter_size: 3
+    clahe:
+      clip_limit: 2.0
+      tile_grid_size: [8, 8]
+  
+  features:
+    hog:
+      orientations: 9
+      pixels_per_cell: [8, 8]
+      cells_per_block: [2, 2]
+    lbp:
+      method: "uniform"
+      radius: 1
+      n_points: 8
+      grid_size: [4, 4] # Cuadrícula espacial 4x4 aprobada
+
+reporting:
+  visuals:
+    sample_grid_size: [4, 4]
+    figure_format: "png"
+    dpi: 300

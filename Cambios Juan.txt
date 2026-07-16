@@ -1,0 +1,136 @@
+# Plan de Implementación: Evaluación del rendimiento de algoritmos de clasificación y agrupamiento de imágenes (Fase Visión por Computador)
+
+A continuación se detalla el plan de implementación diseñado EXCLUSIVAMENTE para el módulo de Visión por Computador, siguiendo los 16 puntos solicitados.
+
+## 1. Diagnóstico de la estructura actual del repositorio
+- **Estado actual**: El repositorio local se encuentra prácticamente vacío. Solo contiene una carpeta `Vision`, una carpeta `Machine`, un `README.md` y un archivo `.gitignore`.
+- **Análisis**: Faltan todas las estructuras de directorios para datos crudos, archivos procesados, extracción de características, metadatos, y separación adecuada de código fuente (`src/`).
+
+## 2. Estructura final recomendada
+La estructura se alineará exactamente con lo propuesto, eliminando las carpetas actuales en minúsculas y organizando todo modularmente:
+
+```text
+ProyectoIntegradorML-VCP/
+│
+├── README.md
+├── requirements.txt
+├── .gitignore
+├── Cambios Juan.txt
+│
+├── config/
+│   └── config.yaml
+│
+├── data/
+│   ├── raw_archives/          (Aquí se conservarán los .rar sin alterar)
+│   ├── raw/                   (Imágenes extraídas ordenadas en 4 carpetas)
+│   ├── metadata/              (Catálogo y mapeo de clases)
+│   ├── processed/             (Salidas del preprocesamiento)
+│   └── features/              (Los 3 CSVs de descriptores)
+│
+├── src/
+│   ├── vision/                (Todos los scripts de CV solicitados)
+│   ├── machine/               (Para fases futuras)
+│   └── shared/                (Utilidades comunes, rutas, config)
+│
+├── results/                   (Salidas gráficas y estadísticas de la ejecución)
+├── models/
+├── notebooks/
+├── report/
+└── presentation/
+```
+
+## 3. Archivos y carpetas que se crearían
+- **Directorios base** (creados desde la Fase 1): `config/`, `data/raw_archives/`, `data/raw/`, `data/metadata/original/`, `data/processed/`, `data/features/`, `src/vision/`, `src/shared/`, `results/vision/`.
+- **Archivos indispensables (Fase 1 y 2)**: `config/config.yaml`, `src/shared/paths.py`, `src/shared/config_loader.py`, `src/vision/dataset_analysis.py`, `src/vision/preprocessing.py`.
+- **Archivos para extracción (Fase 3, 4, 5 y 6)**: `src/vision/extract_hu.py`, `src/vision/extract_hog.py`, `src/vision/extract_lbp.py`, `src/vision/compare_descriptors.py`.
+
+## 4. Flujo completo de datos
+1. **Validación**: El código lee `data/raw/` recursivamente. Descubre las imágenes y omite archivos no válidos.
+2. **Catalogación**: Se genera un ID único y reproducible (`image_id`) basado en el hash SHA-256 (u orden determinista alfabético) y se guarda en `dataset_catalog.csv`.
+3. **Preprocesamiento**: Tomando las imágenes listadas en el catálogo, se aplican las transformaciones en cascada y se guardan las copias redimensionadas, con filtro, con CLAHE, y binarias.
+4. **Extracción**: Cada módulo de características (Hu, HOG, LBP) lee las imágenes preprocesadas específicas (Hu usa binaria, HOG/LBP usan gris+CLAHE) y genera un CSV de salida alineado por `image_id`.
+5. **Comparación**: Un script independiente consolida las estadísticas de los tres archivos de características.
+
+## 5. Fases de implementación en orden
+- **FASE 1**: Estructura base, creación de `config.yaml`, y `dataset_analysis.py` (descubrimiento de dataset, metadatos y gráficos de exploración).
+- **FASE 2**: `preprocessing.py` (redimensionamiento, pad, grises, denoising, CLAHE, Otsu, y evidencias visuales antes/después).
+- **FASE 3**: `extract_hu.py` (Momentos de Hu a partir de la imagen binarizada).
+- **FASE 4**: `extract_hog.py` (HOG a partir de imagen con CLAHE).
+- **FASE 5**: `extract_lbp.py` (LBP a partir de imagen con CLAHE).
+- **FASE 6**: `compare_descriptors.py` (Validación cruzada de las salidas, consolidación y gráficas comparativas de características vs. tiempo/tamaño).
+
+## 6. Responsabilidad exacta de cada módulo
+- `dataset_analysis.py`: Escanear, contar, detectar duplicados (vía SHA-256), generar `class_mapping.json`, identificar tamaños mínimo/máximo/frecuente, construir `dataset_catalog.csv` y gráficas base.
+- `preprocessing.py`: Ejecutar el pipeline de transformaciones en memoria y volcar resultados de forma ordenada en `data/processed/`.
+- `extract_{hu,hog,lbp}.py`: Extraer el vector, medir el tiempo de cómputo por imagen, manejar excepciones a nivel de fila y consolidar en formato DataFrame -> CSV.
+- `compare_descriptors.py`: Consumir los 3 CSV de descriptores para generar la tabla general de comparación y gráficos en `results/vision/descriptor_comparison/`.
+- `shared/config_loader.py` & `paths.py`: Abstraer toda ruta "dura" y garantizar uso multiplataforma (Windows/Linux) sin errores.
+
+## 7. Librerías requeridas y justificación
+- **OpenCV (`cv2`)**: Para el redimensionamiento, conversión de color, filtro de ruido, CLAHE, Otsu y Momentos de Hu. Es el estándar industrial más eficiente.
+- **NumPy (`numpy`)**: Manejo matricial para operaciones de imagen y arrays de descriptores.
+- **Pandas (`pandas`)**: Gestión estructural, fácil exportación a CSV, validación de NaN/nulos.
+- **scikit-image (`skimage`)**: Extraer HOG y LBP de forma estandarizada y directa.
+- **Matplotlib (`matplotlib`)**: Grillas de imágenes y generación de gráficas exploratorias/comparativas.
+- **PyYAML (`pyyaml`)**: Manejo amigable de la configuración centralizada en `config.yaml`.
+*(Nota: No se usarán detectores faciales ni herramientas descompresoras, ni librerías de DL como TensorFlow/PyTorch todavía).*
+
+## 8. Parámetros iniciales propuestos
+- **Imagen final base**: `128 x 128` píxeles. Esto permite retener el detalle de la textura y rostros, y es potencia de 2 (favorable para HOG y bloques).
+- **Padding**: Color negro o color promedio de los bordes (en vez de estiramiento deforme).
+- **Filtro de Ruido**: Filtro mediano `3x3` (efectivo contra ruido "sal y pimienta" sin difuminar demasiado los bordes fuertes como LBP los requiere).
+- **CLAHE**: `clipLimit=2.0`, `tileGridSize=(8,8)` (Valores estándar que equilibran contraste local sin saturar ruidos).
+- **HOG**: Orientaciones = `9`, pixels per cell = `(8, 8)`, cells per block = `(2, 2)`. Esto generará características de tamaño consistente (vector de longitud 8100 para 128x128).
+- **LBP**: Uniforme, `radio=1`, `vecinos=8`.
+  - **Recomendación sobre LBP**: Sugiero encarecidamente utilizar **histograma espacial (cuadrícula de 4x4 o 8x8 regiones)** en lugar de uno global. El global colapsa la información espacial perdiendo el hecho de que "los ojos están arriba de la boca". Evaluando por celdas, HOG y LBP son comparables. (Requiere su aprobación).
+
+## 9. Entradas y salidas de cada etapa
+- **Preprocesamiento**: Recibe: JPG, PNG de diferentes resoluciones. Devuelve: Archivos `_resized.jpg`, `_clahe.jpg`, `_binary.png` de resolución 128x128.
+- **Hu**: Recibe `_binary.png`. Devuelve vector de 7 columnas float transformado logarítmicamente para estabilidad numérica.
+- **HOG**: Recibe `_clahe.jpg`. Devuelve vector fijo (float).
+- **LBP**: Recibe `_clahe.jpg`. Devuelve vector fijo (frecuencias numéricas).
+
+## 10. Validaciones automáticas
+1. Comprobación inicial de existencia de 4 directorios de clase en `data/raw`.
+2. Bloqueo de intento de procesar `metadata.rar` o extraer imágenes de `data/raw_archives/`.
+3. Assertions tras el catálogo asegurando que `n_imagenes == n_image_ids_unicos`.
+4. El script de descriptores validará que cada vector resultante mida exactamente `n`, llenando el CSV.
+5. Filtro de `NaN`/`Inf` al exportar cada CSV (si un cálculo falla, se marcará `valid=False` y el vector se llenará de ceros para no romper la matriz).
+
+## 11. Riesgos técnicos detectados
+- **Archivos corruptos**: Se mitiga usando una carga `try-except cv2.imread(...)`.
+- **Desbalance de clases**: Es probable que los datasets de cada clase tengan cantidades muy distintas. Se evidenciará en la Fase 1.
+- **Tamaño de HOG**: Un vector de 8100 elementos consume memoria para procesar en masa. Se trabajará leyendo y calculando de a una imagen para ensamblar la matriz final de forma controlada.
+- **Identificación de fondo negro en Hu/LBP**: Al hacer padding, las áreas oscuras pueden distorsionar los momentos de Hu o el LBP (que detectaría bordes falsos en el límite). Se sugiere considerar una máscara binaria generada tras el redimensionamiento, u optimizar el padding para que no rompa las estadísticas estructurales.
+
+> [!WARNING]
+> ## 12. Decisiones que requieren aprobación
+> Por favor, responda a lo siguiente antes de proceder a escribir el código:
+> 1. **LBP**: ¿Aprueba usar Histograma Espacial (ej: cuadrícula de 4x4 generando múltiples histogramas concatenados) en lugar del global, para preservar ubicación geométrica?
+> 2. **Padding**: ¿Rellenamos con bordes negros constantes o clonamos los bordes (reflection edge padding) para que algoritmos de textura como LBP no detecten bordes artificiales?
+
+## 13. Criterios de aceptación
+- `config.yaml` funcional.
+- Se lee dinámicamente `data/raw/` sin _hardcodear_ número de imágenes.
+- Se crean reportes estadísticos y gráficos de distribución en `results/vision/dataset_analysis`.
+- Existen pipelines que generan las 4 etapas de preprocesamiento, guardando de forma determinista y referenciando el `image_id`.
+- Se generan 3 CSVs limpios, numéricos, listos para ML, uno por descriptor.
+- Se documenta exhaustivamente en `README.md`.
+
+## 14. Comandos que se usarían después para ejecutar cada fase
+```bash
+# Tras crear la estructura inicial y el código:
+python src/vision/dataset_analysis.py
+python src/vision/preprocessing.py
+python src/vision/extract_hu.py
+python src/vision/extract_hog.py
+python src/vision/extract_lbp.py
+python src/vision/compare_descriptors.py
+```
+
+## 15. Estimación del costo en almacenamiento y tiempo
+- **Almacenamiento**: ~4 veces el tamaño del dataset en bruto (debido a las salidas de preprocesamiento separadas). Los CSVs pueden pesar un total de ~50-200 MB dependiendo del tamaño de HOG y cantidad de imágenes.
+- **Tiempo**: De unos minutos a 15-20 mins máximo, limitado principalmente por el I/O al escribir todas las copias procesadas. La extracción HOG y LBP en resolución 128x128 es computacionalmente ligera.
+
+## 16. Preguntas bloqueantes
+- No existe ninguna duda bloqueante. Solo las decisiones del punto 12 para iniciar de manera óptima la codificación de HOG/LBP/Preprocesamiento.
