@@ -1,431 +1,431 @@
-image_id,filename,relative_path,class_name,class_id,width,height,channels,format,file_size_bytes,sha256,valid,validation_message
-00_000000,003_1.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_1.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,855345,1c2e0f308596b0c2c4884d0aa0a0c9330102765f7ecadead1d05442999bd538f,True,OK
-00_000001,003_10.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_10.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,609579,45c3094e0f965c7d29d0b49519a7919596a19adc89b4d646b2eadef0c5b53163,True,OK
-00_000002,003_11.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_11.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,980270,4ed79e639413c962acaa55af3cc8bc2cdb9036932b1c77b3c9c27982343fee2f,True,OK
-00_000003,003_12.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_12.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,833138,7b9b2e2c6154c8cce0a5e25bfea83a879e2c1dd0e0fb18077c444c02e1d17b6c,True,OK
-00_000004,003_13.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_13.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,687258,61a8fb1f1b0fd4e10a5400a26526322d2f7bce1b36d9404c372d5bada0673e00,True,OK
-00_000005,003_14.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_14.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,846303,32eedba07a0081900e198e17412077869d5bf61e4f77d0d35a3cfbd2b5ceec6a,True,OK
-00_000006,003_15.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_15.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,884470,5ad42932e72f3e46f468e6ecb23e2475ff853cbb7422d40986a6be131eed025d,True,OK
-00_000007,003_16.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_16.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,898859,b9b0d6ce78a1accebc5dbf356f13c156d5e5625d843d8f2310f219c90e09b19e,True,OK
-00_000008,003_17.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_17.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,888342,5a05f2af1541a5f40bc475c0595aa2e4c7480695960c66f8ca38d6ef629f7ddf,True,OK
-00_000009,003_18.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_18.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,797150,1163f13eb9aed862b0f82a0c5f5771e4dd91cf431251756121de66d726fe856e,True,OK
-00_000010,003_19.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_19.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,798054,78f11812f7b7a98c97bc4a7da8a74831a80a612560750b7c558242161396a7fb,True,OK
-00_000011,003_2.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_2.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,652759,405317cbc3e70a7ef8add6eb0c1e1ec4772a6f22e0fbbe937fa985dd26483839,True,OK
-00_000012,003_20.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_20.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,759311,fe8375aa537c6119f98b24d74f7c1f39c7164d73e4779d545b1267138b7122dd,True,OK
-00_000013,003_21.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_21.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,633081,b3a58245840d84c6e854251fdd0cd9b9ec8f83a13ec0968d273eafa726193a7c,True,OK
-00_000014,003_22.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_22.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,914581,701f58b90a3ec20c17901e4d74fab31e551dffe6cb3b4a09df7b16e25b1db37c,True,OK
-00_000015,003_23.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_23.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,960748,997667c29ff33d0028aca0607edc0f9d75f7376c821768545794614e915203e5,True,OK
-00_000016,003_24.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_24.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,644902,3b107780edf13d265f608c0aec7370957ea023868a0ef58effd6bdf5699e03b2,True,OK
-00_000017,003_25.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_25.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,654031,57e4ada6c6e5cc1fbe99eb95069e71c6ae785e10c3a1bbfd0b7dd577843eae61,True,OK
-00_000018,003_26.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_26.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,641310,6094befd69ee0926d674bc3b450a3cca0740359e253c131b1df831900e0e6c8c,True,OK
-00_000019,003_27.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_27.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,592450,fd4465126782192a8672788906bab9641a5e65ece229e2583f909d8d296718c8,True,OK
-00_000020,003_28.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_28.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,216484,2d632793b20472e3f1dd7d72f63a250f1064c0ee685243e3d517f295faae2c65,True,OK
-00_000021,003_29.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_29.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,628382,59f49e9917c8f72e8942c178c0ec0dc47a71254a36e7a7693fb2838bc4bfbf15,True,OK
-00_000022,003_3.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_3.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,1120396,e655e28c5bbbeb9d30a1b4d6445509dc7c480abd8aad4da9707fd6e5212aad1c,True,OK
-00_000023,003_30.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_30.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,524607,27d51cdb1c21b1c4cf1d2792f7173c5d06e3a02a0f22a4bd81fe21e58eb76b44,True,OK
-00_000024,003_31.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_31.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,912835,39039326a764aa0d59d3e409bedfeb525e222a1584a48fa82c868be1018d0216,True,OK
-00_000025,003_32.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_32.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,738358,fb172e42161178613cfd6d547db298a61aefd31a77b91bda7560b1cf4a7a8803,True,OK
-00_000026,003_33.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_33.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,649659,15b1f7203b57db4ff882d09eaa90bc994d8c4f3ddd7fe8e8732a5a2f5e970cb8,True,OK
-00_000027,003_34.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_34.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,464398,310ec117b4f1c8bd4a9011b043d177c7e641df13564844cbe04efaad73019a53,True,OK
-00_000028,003_35.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_35.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,694427,159313ba3719a2a81e7f1fdb00fa6a3bb37194acf1e9143dbd63e6b931e8d3e8,True,OK
-00_000029,003_36.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_36.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,1101733,83c929466c8b552f809f2e188cd60c329661cb2ebbfb35919228069eb439c4df,True,OK
-00_000030,003_37.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_37.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,766912,a98cda1d2e7ae1753cf8f0d7a52f621796f5932170cc2e189a74895310602853,True,OK
-00_000031,003_38.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_38.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,762134,c0bae369e27336270d9faa138f54ff40c2c2e9990969caa5e823bc83286e0738,True,OK
-00_000032,003_39.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_39.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,795076,d6004eb68097b033e55c26f6aea8a48148b97b8f0a464d4470f53630c0c3cd85,True,OK
-00_000033,003_4.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_4.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,961157,873ce9942f55fc0b460cc684c3ca562f1777152508910a04d52b2fba188dc8c8,True,OK
-00_000034,003_40.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_40.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,699539,f2f50c87960334b8963d0ffc8ef3bfda67a36b8d5733d1a23af9f3fa21345598,True,OK
-00_000035,003_41.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_41.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,737965,8a22c7c7d9bd10d95c0791d93c19377cd5e490d5d1fcbfe03f9f86ba2fcae4cf,True,OK
-00_000036,003_42.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_42.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,857708,effa7cca2c545750282a1b581a80ac48f0455049dda5593b3e490b7442212f76,True,OK
-00_000037,003_43.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_43.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,786711,ee718269323c1b8c442b3c11a603cfbde994635078df02d7fcdcf0cd138e6f57,True,OK
-00_000038,003_44.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_44.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,835391,1f65c8714b3febab8b747975ffa9519f7a67419124b8c7e044710ba2963d045f,True,OK
-00_000039,003_45.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_45.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,872365,8aa20b197b9fa35718a5bd8ec1a919ae982d7667f5b1e579397636e019ab47ef,True,OK
-00_000040,003_46.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_46.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,836384,466eca5ad91866df13d8c95ab2e4f93cb46c86be0859933ffa8fa6c5f99762fd,True,OK
-00_000041,003_47.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_47.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,849748,a6fc24c0e60ffa848c3c6ffb9197593298eed5f72ba0d3eda5c7366805341415,True,OK
-00_000042,003_48.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_48.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,1197894,3d35c2434ba8f6ff17de6f225252e070453b294cecf991446886873eedfcefe1,True,OK
-00_000043,003_49.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_49.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,210814,822df47717fa87e2f995ba471a376a91a00a28c457e1287a0679c347bd89b575,True,OK
-00_000044,003_5.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_5.JPG,Afro-ecuadorians,0,1862,1280,3,.jpg,804262,bfba20e23203848eb70b12684035c8c5bfe9023bc4bf127f2fb286b819816cfe,True,OK
-00_000045,003_50.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_50.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,1208424,64d5a830fda6d222f59d8e62e64fa8f7432d56ad6e1bf879f3b8aa3e1a72f1f4,True,OK
-00_000046,003_6.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_6.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,1026695,cfbee245bba6af04742e071684a0b74d932008a47b830dab97d556aaf870b8e8,True,OK
-00_000047,003_7.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_7.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,748474,1dc26dfc39919f09cb157603675eef9b78cc07783f3a26f8ccd06beda7cad3fc,True,OK
-00_000048,003_8.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_8.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,808322,739e09e01ce0ec71438591825de93edcfed6c47cee1d9df1778da2c8971b5df0,True,OK
-00_000049,003_9.JPG,data/raw/Afro-ecuadorians/Afro-ecuadorians/003_9.JPG,Afro-ecuadorians,0,1920,1280,3,.jpg,769831,1a6da9ce0aaa41dade9bc7d7de7fe82419ffa84338e62f74d0c5100d2fcc45c4,True,OK
-01_000050,002_1.JPG,data/raw/European descendants/European descendants/002_1.JPG,European descendants,1,1920,1280,3,.jpg,737444,4614b37b9f32dd8fa6df879aa989037fc527e8555f22fd7d899bd6ed5d9c1229,True,OK
-01_000051,002_10.JPG,data/raw/European descendants/European descendants/002_10.JPG,European descendants,1,1920,1280,3,.jpg,623492,07e51577501bb68a57c6155c9347ac42e39ea154666a3ddf2a8581f6486ad04c,True,OK
-01_000052,002_11.JPG,data/raw/European descendants/European descendants/002_11.JPG,European descendants,1,1920,1280,3,.jpg,482393,5e75e7d576e9a4a2e241d336d284fcefc99775570b93c1e348b33c17a228d213,True,OK
-01_000053,002_12.JPG,data/raw/European descendants/European descendants/002_12.JPG,European descendants,1,1920,1280,3,.jpg,785442,03ff9e04d7a1e138588150647ef20c3cfcbc81a9e27565ea9113a0147ddaf0d9,True,OK
-01_000054,002_13.JPG,data/raw/European descendants/European descendants/002_13.JPG,European descendants,1,1920,1280,3,.jpg,687965,20b4bb81350ae28b2fe36969a2a3e76ba0716ddb7b8ec3ef9d44b432cfd99c0d,True,OK
-01_000055,002_14.JPG,data/raw/European descendants/European descendants/002_14.JPG,European descendants,1,1920,1280,3,.jpg,724641,1e63d2e68c09408d6c5e7beee34a6b0f286e1503a1a8275eced3aeba64df4400,True,OK
-01_000056,002_15.JPG,data/raw/European descendants/European descendants/002_15.JPG,European descendants,1,1920,1280,3,.jpg,698233,eb27e1920fa36dca8d6e44e1b595bf20ffe9e055cf128ae5fd650ff33341956d,True,OK
-01_000057,002_16.JPG,data/raw/European descendants/European descendants/002_16.JPG,European descendants,1,1920,1280,3,.jpg,746678,15feaed623feb785eb6e9b5e5d94ea17c27c013e7b550f66246f8cf0b4e708df,True,OK
-01_000058,002_17.JPG,data/raw/European descendants/European descendants/002_17.JPG,European descendants,1,1920,1280,3,.jpg,802075,28a7ffe0ac39b2c6ef1a7f6eb44d5101fb3cdbe22f2d8cbe7776bee59f1f0992,True,OK
-01_000059,002_18.JPG,data/raw/European descendants/European descendants/002_18.JPG,European descendants,1,1920,1280,3,.jpg,1042313,79a16dfc063c7c40ec42e429eea4f58605617762304de6647f661a54fe2778ed,True,OK
-01_000060,002_19.JPG,data/raw/European descendants/European descendants/002_19.JPG,European descendants,1,1920,1280,3,.jpg,883334,e801302fa65c3fe42a2d068959909445b7abd2bb2a8e63461167698dd011278f,True,OK
-01_000061,002_2.JPG,data/raw/European descendants/European descendants/002_2.JPG,European descendants,1,1920,1280,3,.jpg,867586,d3244b962bcd72ad55d5f3becaf4aa5c5f38c88de8c0d119739473397e90d2d9,True,OK
-01_000062,002_20.JPG,data/raw/European descendants/European descendants/002_20.JPG,European descendants,1,1920,1280,3,.jpg,826419,eab1a1d67c5b251bc88dca762f3b4f6ada753a0bdf2103b0ef9a8ee609a5df16,True,OK
-01_000063,002_21.JPG,data/raw/European descendants/European descendants/002_21.JPG,European descendants,1,1920,1280,3,.jpg,834217,ab0de1b53d879cd899d6b9370a733f1b168bf30719e992a88fabd2e954bffc17,True,OK
-01_000064,002_22.JPG,data/raw/European descendants/European descendants/002_22.JPG,European descendants,1,1920,1280,3,.jpg,791911,649005b3ba326f6f8965a74d0887ffc1ac3db21607f855e42633bd14fa92517d,True,OK
-01_000065,002_23.JPG,data/raw/European descendants/European descendants/002_23.JPG,European descendants,1,1920,1280,3,.jpg,769172,bb0b0d3efcc646361427b8555de06e641e741b2d8c5a28aa5d34fcd21b11da40,True,OK
-01_000066,002_24.JPG,data/raw/European descendants/European descendants/002_24.JPG,European descendants,1,1920,1280,3,.jpg,1030660,4e5cbd81128bd353d647a5fcae9b06294cd13a91edfbe3623063ec6d91d10239,True,OK
-01_000067,002_25.JPG,data/raw/European descendants/European descendants/002_25.JPG,European descendants,1,1920,1280,3,.jpg,1011228,7c5f435c6b8a3008043c1a4ce81af3ae99a9ab4a2d364bf05be4e232ceae4746,True,OK
-01_000068,002_26.jpg,data/raw/European descendants/European descendants/002_26.jpg,European descendants,1,1920,1280,3,.jpg,916757,2350c377268ed7fa7ccf0286cc09a9ecfc320dd4f7151caeb6eddca6b6102fc1,True,OK
-01_000069,002_27.JPG,data/raw/European descendants/European descendants/002_27.JPG,European descendants,1,1920,1280,3,.jpg,1066838,90aae504d0a35c9f362537604094bef31a7449138ead49d43d736ad9442733be,True,OK
-01_000070,002_28.jpg,data/raw/European descendants/European descendants/002_28.jpg,European descendants,1,1920,1280,3,.jpg,969183,a6b773cf03b2eddd28737396b52137224d0324465bd35d0e1ebc406afc5fb128,True,OK
-01_000071,002_29.JPG,data/raw/European descendants/European descendants/002_29.JPG,European descendants,1,1920,1280,3,.jpg,1007413,995b6e835a1ac91b10f04d5f605f6e4e3bf6c66201e8a1d3200f78794e584011,True,OK
-01_000072,002_3.JPG,data/raw/European descendants/European descendants/002_3.JPG,European descendants,1,1920,1280,3,.jpg,772203,01c35c8c9590839ac4a402a8813df0836ea7de8ae3fd56987959c68ee203074b,True,OK
-01_000073,002_30.JPG,data/raw/European descendants/European descendants/002_30.JPG,European descendants,1,1920,1280,3,.jpg,1107710,1daf24d0c73fabaaafc3529f87bf3a842b3f5a48360e82d21fa33e05313a2066,True,OK
-01_000074,002_31.JPG,data/raw/European descendants/European descendants/002_31.JPG,European descendants,1,1920,1280,3,.jpg,970859,7bc84d3d62bf69567a8a789c4ca70582ff73e75d2d68156091817eb8403882cf,True,OK
-01_000075,002_32.JPG,data/raw/European descendants/European descendants/002_32.JPG,European descendants,1,1920,1280,3,.jpg,967422,42464dc6eeed11a2b84c88c48d1770894ef209aea9d5b42b4902cadadaa8da79,True,OK
-01_000076,002_33.JPG,data/raw/European descendants/European descendants/002_33.JPG,European descendants,1,1920,1280,3,.jpg,865781,4ec35c47f4bcc4f85626a38651708214722ec8b5711653b526c77535a19b2dab,True,OK
-01_000077,002_34.JPG,data/raw/European descendants/European descendants/002_34.JPG,European descendants,1,1920,1280,3,.jpg,934890,df9d48b6370d9ee1f65f137a7dfcb75be596d44c1d012d27e9a984360a539a9e,True,OK
-01_000078,002_35.JPG,data/raw/European descendants/European descendants/002_35.JPG,European descendants,1,1920,1280,3,.jpg,1001815,4683b36b3075ddacb5758e200366ea9bdd880632328eb14ebb90b8e35656ebe2,True,OK
-01_000079,002_36.JPG,data/raw/European descendants/European descendants/002_36.JPG,European descendants,1,1920,1280,3,.jpg,973815,74f64ef08db3f0cea42193c81c2387f2b0f866f42e1f24f2f4684d53a1494d53,True,OK
-01_000080,002_37.JPG,data/raw/European descendants/European descendants/002_37.JPG,European descendants,1,1920,1280,3,.jpg,935633,a62db90c5d5c609199990fac24faf580f7f499cd323cfad8fafacd34f5e22a3b,True,OK
-01_000081,002_38.JPG,data/raw/European descendants/European descendants/002_38.JPG,European descendants,1,1920,1280,3,.jpg,914188,91791d680433da2372e028f24f7f6bdfc41f85a76d702702f6d6be8f991fb0d4,True,OK
-01_000082,002_39.JPG,data/raw/European descendants/European descendants/002_39.JPG,European descendants,1,1920,1280,3,.jpg,914129,490bf6d15d670b44ecdba985676f6377a385b65818f1585db9dfcd630f726d3b,True,OK
-01_000083,002_4.JPG,data/raw/European descendants/European descendants/002_4.JPG,European descendants,1,1920,1280,3,.jpg,723780,5f3fd17b965ca0f08c1f6c59b5e3c19569355c516a1146b5884064b2a61e14a6,True,OK
-01_000084,002_40.JPG,data/raw/European descendants/European descendants/002_40.JPG,European descendants,1,1920,1280,3,.jpg,891763,ccc0e8b1cc400c40797edaeadd272bec092ddf350c60df6a49f80a278abe3c85,True,OK
-01_000085,002_41.JPG,data/raw/European descendants/European descendants/002_41.JPG,European descendants,1,1920,1280,3,.jpg,945515,79a08014965ea4ad23faeef3d6b5713ccaa48cc4c45cbaac62e91aff4adcf9b0,True,OK
-01_000086,002_42.JPG,data/raw/European descendants/European descendants/002_42.JPG,European descendants,1,1920,1280,3,.jpg,531519,ac5179d881fef3d559c1d7f790064317b4b6eebd9df60101873b2b47977832dd,True,OK
-01_000087,002_43.JPG,data/raw/European descendants/European descendants/002_43.JPG,European descendants,1,1920,1280,3,.jpg,1021749,363829ece529339eb24fab348acbb5efc59d7859bd698ced42a4ea4f6160d184,True,OK
-01_000088,002_44.JPG,data/raw/European descendants/European descendants/002_44.JPG,European descendants,1,1920,1280,3,.jpg,1012018,d724be879ec2940778c04f634cacabc9094046f45bdab46005bfa207821f3a0d,True,OK
-01_000089,002_45.JPG,data/raw/European descendants/European descendants/002_45.JPG,European descendants,1,1920,1280,3,.jpg,952296,4500e66cc7a636f17280cb383a11b0b169b01cea4602c76ea17558f161268f31,True,OK
-01_000090,002_46.JPG,data/raw/European descendants/European descendants/002_46.JPG,European descendants,1,1920,1280,3,.jpg,867769,3f804f2c8f25ac3652b7b8be535686425b3efa074f7df445372623d6fbff90c8,True,OK
-01_000091,002_47.JPG,data/raw/European descendants/European descendants/002_47.JPG,European descendants,1,1920,1280,3,.jpg,870186,d7ef9d7f593a5de52ba0f42b0733201a6cb04ff53d7e2aa57b7290a5a462186d,True,OK
-01_000092,002_48.JPG,data/raw/European descendants/European descendants/002_48.JPG,European descendants,1,1920,1280,3,.jpg,886331,0ae4cc7798c7cfdea6b18c0898b94777658707c6a4c4b53279283992f5fef85e,True,OK
-01_000093,002_49.JPG,data/raw/European descendants/European descendants/002_49.JPG,European descendants,1,1920,1280,3,.jpg,518984,216c3e726f0ca59b6fccc554c29dab9987c847eeea3fd2f5a916e371f8131e19,True,OK
-01_000094,002_5.JPG,data/raw/European descendants/European descendants/002_5.JPG,European descendants,1,1920,1280,3,.jpg,735939,5da450cb6224aaf4aa239c9a8b4222c0793a722c79b42be93c7274921ebf8cd3,True,OK
-01_000095,002_50.JPG,data/raw/European descendants/European descendants/002_50.JPG,European descendants,1,1920,1280,3,.jpg,490276,c6904a15aaeb03c216176aef98c0949a1bed357480938273d033208ec771497a,True,OK
-01_000096,002_6.JPG,data/raw/European descendants/European descendants/002_6.JPG,European descendants,1,1920,1280,3,.jpg,220827,56eed79e5a979b84f1bbe3557006670f1cb6e69c48e29d681b5f70d9ad03e95f,True,OK
-01_000097,002_7.JPG,data/raw/European descendants/European descendants/002_7.JPG,European descendants,1,1920,1280,3,.jpg,761757,9a0ec85d80d3a37ab36f7d73a2868176ad2f48868c54c80279b3006dace07997,True,OK
-01_000098,002_8.JPG,data/raw/European descendants/European descendants/002_8.JPG,European descendants,1,1920,1280,3,.jpg,715162,d332b4a5d6c6fc5da6445cb1729d7923eddbef4c5fb0e5dda3f05ea44decf720,True,OK
-01_000099,002_9.JPG,data/raw/European descendants/European descendants/002_9.JPG,European descendants,1,1920,1280,3,.jpg,746582,52a73476ae8c96c99773bc97a7f553a9e551fb70afdf83ff7d3bc89070b79ca5,True,OK
-02_000100,001_1.JPG,data/raw/Indigenous/Indigenous/001_1.JPG,Indigenous,2,1920,1280,3,.jpg,713764,23cf7b08edfedeb81bb519d34fa3722147a84f18da63d187a1cd87b56418bd85,True,OK
-02_000101,001_10.JPG,data/raw/Indigenous/Indigenous/001_10.JPG,Indigenous,2,1920,1280,3,.jpg,704504,2221b954ff7d4fb6563b9afbe6855a581bd9d96ea003450b722a211a07b9023c,True,OK
-02_000102,001_11.JPG,data/raw/Indigenous/Indigenous/001_11.JPG,Indigenous,2,1920,1280,3,.jpg,730691,986e99bab096819f5b82ee8751a1b456645b6b39548a4a6cdbce92d57d07e542,True,OK
-02_000103,001_12.JPG,data/raw/Indigenous/Indigenous/001_12.JPG,Indigenous,2,1920,1280,3,.jpg,747493,7d158b7dfb8f7ad2909ad2e9d9f87cb2f51a1dd8396a1957133c53005570bd24,True,OK
-02_000104,001_13.JPG,data/raw/Indigenous/Indigenous/001_13.JPG,Indigenous,2,1920,1280,3,.jpg,810775,e7d1dd4059cef4a26433958fab64ea19a275d9016e98fb3a00f2dbe170b486ee,True,OK
-02_000105,001_14.JPG,data/raw/Indigenous/Indigenous/001_14.JPG,Indigenous,2,1920,1280,3,.jpg,789062,358d65ba50ee492dcde4baec5450463d6db027131964e7f0b278f8acd0f655cc,True,OK
-02_000106,001_15.JPG,data/raw/Indigenous/Indigenous/001_15.JPG,Indigenous,2,1920,1280,3,.jpg,1008459,50c4ed5fffbc2a01a42312b7b92e1862f7b473ca29584453c4cdb39540a52fde,True,OK
-02_000107,001_16.JPG,data/raw/Indigenous/Indigenous/001_16.JPG,Indigenous,2,1920,1280,3,.jpg,778743,1ca59dd79f7aba522efd8b724118b65368809584de45327653173fea05fcb39d,True,OK
-02_000108,001_17.JPG,data/raw/Indigenous/Indigenous/001_17.JPG,Indigenous,2,1920,1280,3,.jpg,929777,1ef5741ed57d11e4a45e8a1837dc43a5434df604fa27e08a2fc1479647a84ae6,True,OK
-02_000109,001_18.JPG,data/raw/Indigenous/Indigenous/001_18.JPG,Indigenous,2,1920,1280,3,.jpg,949143,4513c6f26a47270c10d87b369d8034e57dec16d440af207e8ac4ba97cb71927d,True,OK
-02_000110,001_19.JPG,data/raw/Indigenous/Indigenous/001_19.JPG,Indigenous,2,1920,1280,3,.jpg,931769,a29c44514950e0bcf94a3feb7a9c1ee77dd26370233b8f82fa859eb89b931575,True,OK
-02_000111,001_2.JPG,data/raw/Indigenous/Indigenous/001_2.JPG,Indigenous,2,1920,1280,3,.jpg,725005,e0987cffdc82bed0d8be5f1f1fcb7fc4ae266ec7d1aec8f17051218c9f4d6662,True,OK
-02_000112,001_20.JPG,data/raw/Indigenous/Indigenous/001_20.JPG,Indigenous,2,1920,1280,3,.jpg,1023703,306e54eef48645b9d1b6352f9b082024202ef5c53ece67f098b992a6831dd8c7,True,OK
-02_000113,001_21.JPG,data/raw/Indigenous/Indigenous/001_21.JPG,Indigenous,2,1920,1280,3,.jpg,992622,74e137de81023a3170b9f1afb14d0cf9a8242db014a85b3296cfbca9851cf3b5,True,OK
-02_000114,001_22.JPG,data/raw/Indigenous/Indigenous/001_22.JPG,Indigenous,2,1920,1280,3,.jpg,984889,16488ca2248efee7d90bfb0641cd6c68c8c797026ce84c3e7815ca27fc3bc6f7,True,OK
-02_000115,001_23.JPG,data/raw/Indigenous/Indigenous/001_23.JPG,Indigenous,2,1920,1280,3,.jpg,995289,6c99d85d4356b99051ec05c953c4fa963257b945295a6bcdc832906427aa4e28,True,OK
-02_000116,001_24.JPG,data/raw/Indigenous/Indigenous/001_24.JPG,Indigenous,2,1920,1280,3,.jpg,976786,4f2481d822dc63bcbc0fab6ae641516cf06eb0ddaabad0c10fa1d2b42ba11345,True,OK
-02_000117,001_25.JPG,data/raw/Indigenous/Indigenous/001_25.JPG,Indigenous,2,1920,1280,3,.jpg,928394,86a5d636aa74f8c98f12c19cb1e656c88778850b306bef10f0cd7ee65f127c04,True,OK
-02_000118,001_26.JPG,data/raw/Indigenous/Indigenous/001_26.JPG,Indigenous,2,1920,1280,3,.jpg,1015256,cc876d148d615fd4c5285dcda3046496b6fab45b0277f56b07398b9cba28f37f,True,OK
-02_000119,001_27.JPG,data/raw/Indigenous/Indigenous/001_27.JPG,Indigenous,2,1920,1280,3,.jpg,953547,df9ad0202ae4cf67233a9b21476e5ec2b7aa0dcdcbc3cb9a89a64ef8b3f37325,True,OK
-02_000120,001_28.JPG,data/raw/Indigenous/Indigenous/001_28.JPG,Indigenous,2,1920,1280,3,.jpg,944154,45e2bc7924372047970ebdca321073d9916825f0529b6bc37811702ded6b5376,True,OK
-02_000121,001_29.JPG,data/raw/Indigenous/Indigenous/001_29.JPG,Indigenous,2,1920,1280,3,.jpg,906005,ab731618beb2eb706a11f23c1cf60e6166db6c09c86c832a850dbdc488adaad7,True,OK
-02_000122,001_3.JPG,data/raw/Indigenous/Indigenous/001_3.JPG,Indigenous,2,1920,1280,3,.jpg,792034,ef4e586a36542fd7a94c2f71e44733e5765450e179bc8c38c0b892f0ece75fd5,True,OK
-02_000123,001_30.JPG,data/raw/Indigenous/Indigenous/001_30.JPG,Indigenous,2,1920,1280,3,.jpg,1021817,9b5b63b6f3088673ded876760d971066ed26ff12d07642daae6257d71e1b7bef,True,OK
-02_000124,001_31.JPG,data/raw/Indigenous/Indigenous/001_31.JPG,Indigenous,2,1920,1280,3,.jpg,830382,9189d1998e68d88fefed861def64912384165fc108a96c35385a87b649e4c111,True,OK
-02_000125,001_32.JPG,data/raw/Indigenous/Indigenous/001_32.JPG,Indigenous,2,1920,1280,3,.jpg,1008050,7bb3d7f58e3b18606c6a552a5dd0aef24d37e1952639acc3277a97c079ad4035,True,OK
-02_000126,001_33.JPG,data/raw/Indigenous/Indigenous/001_33.JPG,Indigenous,2,1920,1280,3,.jpg,1034797,b6c4cb3ddc008cee803a56bcb548c629651d372f680719e9784d9c25a4cd0eba,True,OK
-02_000127,001_34.JPG,data/raw/Indigenous/Indigenous/001_34.JPG,Indigenous,2,1920,1280,3,.jpg,720933,22199e68c4fe65f6f30d25f49d67d1f3ef82935da0e10fdf2de1f157e2b907a5,True,OK
-02_000128,001_35.JPG,data/raw/Indigenous/Indigenous/001_35.JPG,Indigenous,2,1920,1280,3,.jpg,1091111,1a04610d25c173f872602af15249aa1becf1e071602912e2c7967b61f7f30fe3,True,OK
-02_000129,001_36.JPG,data/raw/Indigenous/Indigenous/001_36.JPG,Indigenous,2,1920,1280,3,.jpg,674049,51a56951631565150e4dc01db5021b2eed1fafec6a7ef68130b1a70bc5735186,True,OK
-02_000130,001_37.JPG,data/raw/Indigenous/Indigenous/001_37.JPG,Indigenous,2,1920,1280,3,.jpg,926927,9ef3000454a0c03518dd77bc82f2c0479c860617f75e89e4ca301bb1e38341fd,True,OK
-02_000131,001_38.JPG,data/raw/Indigenous/Indigenous/001_38.JPG,Indigenous,2,1920,1280,3,.jpg,981527,472c7b63caa37ccb29500372f00a4bab35f75768eb03321c6ae89e051dfd1644,True,OK
-02_000132,001_39.JPG,data/raw/Indigenous/Indigenous/001_39.JPG,Indigenous,2,1920,1280,3,.jpg,952240,cdd487a2fc58e18b38afd4ce3fa85c52a9cff8eda76fd8c811951b603677d3f2,True,OK
-02_000133,001_4.JPG,data/raw/Indigenous/Indigenous/001_4.JPG,Indigenous,2,1920,1280,3,.jpg,630884,257ac66ba2d3fc4ea56b7d6ba6876fb6518f0bbd2f62581a4ec862e27b8a266b,True,OK
-02_000134,001_40.JPG,data/raw/Indigenous/Indigenous/001_40.JPG,Indigenous,2,1920,1280,3,.jpg,853955,c353fe6c71ed2fa780ad75fd380ce7654f1d615901f63746b32623cf0b1c57ac,True,OK
-02_000135,001_41.JPG,data/raw/Indigenous/Indigenous/001_41.JPG,Indigenous,2,1920,1280,3,.jpg,938507,c6521dd30732bb34b932ca767bd66f88a5e2bca608fad094a9ed39a5a5dd702e,True,OK
-02_000136,001_42.JPG,data/raw/Indigenous/Indigenous/001_42.JPG,Indigenous,2,1920,1280,3,.jpg,843721,8c65e7167357f37533740ceb317ede862820dd0c254e18cb89c0f762d3e15694,True,OK
-02_000137,001_43.JPG,data/raw/Indigenous/Indigenous/001_43.JPG,Indigenous,2,1920,1280,3,.jpg,1146820,a6f70704b92645e70d9b26a11c64aac8b3fa62195531a726160949b49465aa1d,True,OK
-02_000138,001_44.JPG,data/raw/Indigenous/Indigenous/001_44.JPG,Indigenous,2,1920,1280,3,.jpg,1196195,2bbe0ec5a94257fc3666906ae3569e6314f993a0eb1214af4ce387eaaedc4daa,True,OK
-02_000139,001_45.JPG,data/raw/Indigenous/Indigenous/001_45.JPG,Indigenous,2,1920,1280,3,.jpg,827881,a9928d1d52bde3aa300032c7325a261d1aefb3729458cb8d9ab10d01f4b83128,True,OK
-02_000140,001_46.JPG,data/raw/Indigenous/Indigenous/001_46.JPG,Indigenous,2,1920,1280,3,.jpg,835285,f5f41e55be0ac38a7d1d4b90bf8ee03bd05f74da3f0b98cd37d2730fb0531497,True,OK
-02_000141,001_47.JPG,data/raw/Indigenous/Indigenous/001_47.JPG,Indigenous,2,1920,1280,3,.jpg,958360,f839f18fa1985a2d06f3b03ecc27fd2f017b89dc7e3720b03cab90708ab18adc,True,OK
-02_000142,001_48.JPG,data/raw/Indigenous/Indigenous/001_48.JPG,Indigenous,2,1920,1280,3,.jpg,821479,56d44bb5e1846f0d777463e9631250052cac1ad581224e57ce8d4dba536660e4,True,OK
-02_000143,001_49.JPG,data/raw/Indigenous/Indigenous/001_49.JPG,Indigenous,2,1920,1280,3,.jpg,1056456,eb4757c09bd37cee416de5573f41535ff49657856afcfdca1a4edda3aa7df28f,True,OK
-02_000144,001_5.JPG,data/raw/Indigenous/Indigenous/001_5.JPG,Indigenous,2,1920,1280,3,.jpg,739773,8eca19e66d446c7696361c1c8254b8bf22ea7228f510aabd3ac290186e733165,True,OK
-02_000145,001_50.JPG,data/raw/Indigenous/Indigenous/001_50.JPG,Indigenous,2,1920,1280,3,.jpg,768289,73464981bb2865edbf9892cde51914eea4047e4d99dc77429d5835a079da5691,True,OK
-02_000146,001_6.JPG,data/raw/Indigenous/Indigenous/001_6.JPG,Indigenous,2,1920,1280,3,.jpg,644044,d5a397d6c323d4cc2f9a5af33f867dc6a84b350e55c375853248cfcf5228bb3f,True,OK
-02_000147,001_7.JPG,data/raw/Indigenous/Indigenous/001_7.JPG,Indigenous,2,1920,1280,3,.jpg,815103,a3353cecc34d2555a7ed7cb6625ab952cc6ee65d972389688a4179fd8244def1,True,OK
-02_000148,001_8.JPG,data/raw/Indigenous/Indigenous/001_8.JPG,Indigenous,2,1920,1280,3,.jpg,780972,afcf1378ecf510ecc86e6a182864efb9657062229a24dce5e91bbe89f7c4e74c,True,OK
-02_000149,001_9.JPG,data/raw/Indigenous/Indigenous/001_9.JPG,Indigenous,2,1920,1280,3,.jpg,759414,958f090f614a380b2eb9fbdfb7e844be2ff67cc102ca9363c45cb02613c9752c,True,OK
-03_000150,004_1.JPG,data/raw/Mestizos/Mestizos/004_1.JPG,Mestizos,3,1920,1280,3,.jpg,896633,2abb9615529a0f0a5c48bc7cd71c0e66dfc70094760fd481e480d140a6035730,True,OK
-03_000151,004_10.JPG,data/raw/Mestizos/Mestizos/004_10.JPG,Mestizos,3,1920,1280,3,.jpg,217736,94f6d8ba09a9032918e846bc19cfe43344a73c5b9c3a7ef55d1bb558d917ebd9,True,OK
-03_000152,004_100.JPG,data/raw/Mestizos/Mestizos/004_100.JPG,Mestizos,3,1920,1280,3,.jpg,724395,4f5f2d308fabbf6ce1f43df44216a806081685ed427b837fe3b9c84a5c1a9cd2,True,OK
-03_000153,004_101.JPG,data/raw/Mestizos/Mestizos/004_101.JPG,Mestizos,3,1920,1280,3,.jpg,722699,d9ae300d2f3093c0b3c8d0eeabed0d69d9490710145e3d5e83ede01381d82f9f,True,OK
-03_000154,004_102.JPG,data/raw/Mestizos/Mestizos/004_102.JPG,Mestizos,3,1920,1280,3,.jpg,836786,2de09fbdfcba341dda79b7b96f7186593a3e46942447025a60bb9223de9b0f5f,True,OK
-03_000155,004_103.JPG,data/raw/Mestizos/Mestizos/004_103.JPG,Mestizos,3,1920,1280,3,.jpg,749296,5e15abed9cff3b65dd6724ba036909c571795359e398b041feab9fdde7d0ee63,True,OK
-03_000156,004_104.JPG,data/raw/Mestizos/Mestizos/004_104.JPG,Mestizos,3,1920,1280,3,.jpg,792659,e2445eb0ab7913d950c47fcdfb8c9ce642432e1631d5e0c9201382973323b5d7,True,OK
-03_000157,004_105.JPG,data/raw/Mestizos/Mestizos/004_105.JPG,Mestizos,3,1920,1280,3,.jpg,735257,827b9f87a1d870ddcb8993522cb54ba3bd424436a954619b6bda299886362f0f,True,OK
-03_000158,004_106.JPG,data/raw/Mestizos/Mestizos/004_106.JPG,Mestizos,3,1920,1280,3,.jpg,796710,41a47b6123adc7974d79d6e97a4f4ef208be4e96b82446c0ddc26ead176a3e77,True,OK
-03_000159,004_107.JPG,data/raw/Mestizos/Mestizos/004_107.JPG,Mestizos,3,1920,1280,3,.jpg,766005,aea89244186d44da82bde35fc036abf506a5cb9ff114cce150ce816f5fb722a3,True,OK
-03_000160,004_108.JPG,data/raw/Mestizos/Mestizos/004_108.JPG,Mestizos,3,1920,1280,3,.jpg,724608,b944a7caa73347f0c6814af92242a18be678e4c78573022585a03b8dcff3d4e2,True,OK
-03_000161,004_109.JPG,data/raw/Mestizos/Mestizos/004_109.JPG,Mestizos,3,1920,1280,3,.jpg,798561,08bb894cebb366d981290da0a985d991cf691a4b09366de814a2214eded50882,True,OK
-03_000162,004_11.JPG,data/raw/Mestizos/Mestizos/004_11.JPG,Mestizos,3,1920,1280,3,.jpg,739929,8f412cab4f67fd02eac92df40c048741279fafa055aa6a29446973fe4a00ab30,True,OK
-03_000163,004_110.JPG,data/raw/Mestizos/Mestizos/004_110.JPG,Mestizos,3,1920,1280,3,.jpg,759836,2842f1b1d9f5e3dca3a7fa95dc98dcdf815661565e5ee57daaae62e4a3c1a1a6,True,OK
-03_000164,004_111.JPG,data/raw/Mestizos/Mestizos/004_111.JPG,Mestizos,3,1920,1280,3,.jpg,772076,64bcc32908ccbab17ee37dd8b03c551c4295474deb7e81314f286910b63682dc,True,OK
-03_000165,004_112.JPG,data/raw/Mestizos/Mestizos/004_112.JPG,Mestizos,3,1920,1280,3,.jpg,859143,a5d9642f5524caca50f964996b16e5e36e15155ff39dd776ed3770ec426d18b1,True,OK
-03_000166,004_113.JPG,data/raw/Mestizos/Mestizos/004_113.JPG,Mestizos,3,1920,1280,3,.jpg,778032,c5ddad19b91d3b3dc1ff807c55b5b907f81983a1aeb93505952caeb9674fdafb,True,OK
-03_000167,004_114.JPG,data/raw/Mestizos/Mestizos/004_114.JPG,Mestizos,3,1920,1280,3,.jpg,786397,6432103f172feb872d236c3312505416cfb5a8346cee8fcf59210bfa07cf264b,True,OK
-03_000168,004_115.JPG,data/raw/Mestizos/Mestizos/004_115.JPG,Mestizos,3,1920,1280,3,.jpg,726803,49aa5cdb7d1cd61d460b054daebd9c8abd0e47eb293a84bfaafdea2b8272cc74,True,OK
-03_000169,004_116.JPG,data/raw/Mestizos/Mestizos/004_116.JPG,Mestizos,3,1920,1280,3,.jpg,791328,bceadbf5d4036117e2139e0ca945c73a7c6962b646a10770df0da142f0ee096f,True,OK
-03_000170,004_117.JPG,data/raw/Mestizos/Mestizos/004_117.JPG,Mestizos,3,1920,1280,3,.jpg,833321,e47f2412ec46c291d6037440e15b4e4aaea45785723628e0f8e64de4d424be6f,True,OK
-03_000171,004_118.JPG,data/raw/Mestizos/Mestizos/004_118.JPG,Mestizos,3,1920,1280,3,.jpg,752860,6baa233270465985e77034b12c0dec7f6a3ffb710c148490702c569ccf341524,True,OK
-03_000172,004_119.JPG,data/raw/Mestizos/Mestizos/004_119.JPG,Mestizos,3,1920,1280,3,.jpg,1052893,30baa45f417da394e13cf9a89368e91ba4b0055ab7388428dce3f104c689d6de,True,OK
-03_000173,004_12.JPG,data/raw/Mestizos/Mestizos/004_12.JPG,Mestizos,3,1920,1280,3,.jpg,952685,f7f4e8ef78fd8b3c928bd201eb891fece25917861575eb58e9641cc4cd109077,True,OK
-03_000174,004_120.JPG,data/raw/Mestizos/Mestizos/004_120.JPG,Mestizos,3,1920,1280,3,.jpg,788679,7d97d2b9e1bbe6f9ddbf5b862b6e8f5851d0616b94843b91caa1c46c1adecca2,True,OK
-03_000175,004_121.JPG,data/raw/Mestizos/Mestizos/004_121.JPG,Mestizos,3,1920,1280,3,.jpg,770541,37febcc8642b8bca9537bbdbe29627cfbd63714c0bdcfb50de96cedcd58e59a9,True,OK
-03_000176,004_122.JPG,data/raw/Mestizos/Mestizos/004_122.JPG,Mestizos,3,1920,1280,3,.jpg,822636,cf6e707bb561757cb9276b5680cc96366bfee39929e9094bf23c1e374a6b22bd,True,OK
-03_000177,004_123.JPG,data/raw/Mestizos/Mestizos/004_123.JPG,Mestizos,3,1920,1280,3,.jpg,1048193,d35f1685553f8952126e52770abfe5c173ef68b7899ccee8f3a9f00c276f6ae6,True,OK
-03_000178,004_124.JPG,data/raw/Mestizos/Mestizos/004_124.JPG,Mestizos,3,1920,1280,3,.jpg,800210,36ac5e405e7a5cd834256251711cf7bf6bf8e9d8e497762c0648c58053ba8c9f,True,OK
-03_000179,004_125.JPG,data/raw/Mestizos/Mestizos/004_125.JPG,Mestizos,3,1920,1280,3,.jpg,756864,8684cf56a44045accf2a59422ff50f147655482656f05f528892ac55729f7827,True,OK
-03_000180,004_126.JPG,data/raw/Mestizos/Mestizos/004_126.JPG,Mestizos,3,1920,1280,3,.jpg,870233,1062d646c5f99d351996ad8590bfda17b9836c7a8a14d27bccbc9c972321b117,True,OK
-03_000181,004_127.jpg,data/raw/Mestizos/Mestizos/004_127.jpg,Mestizos,3,1920,1280,3,.jpg,230206,deb624c019e950ad28cb3500cd9adc0ec0f2079f68c302a9fcaa5b69312bf13e,True,OK
-03_000182,004_128.JPG,data/raw/Mestizos/Mestizos/004_128.JPG,Mestizos,3,1920,1280,3,.jpg,829976,72e0686f0fbf1827e2c11dbf1f22d88ac21fa02fe30a1b96aff58701b4a7aaa1,True,OK
-03_000183,004_129.JPG,data/raw/Mestizos/Mestizos/004_129.JPG,Mestizos,3,1920,1280,3,.jpg,796341,afc74ab5af6a4d8d8728adce2aa101aa54c2dfd316e966343e07743fb927d3b7,True,OK
-03_000184,004_13.JPG,data/raw/Mestizos/Mestizos/004_13.JPG,Mestizos,3,1920,1280,3,.jpg,961892,a26af754dcea54cc2e3a320e1183e2541c2a6aefbe161c08a8b23da1224fd38c,True,OK
-03_000185,004_130.JPG,data/raw/Mestizos/Mestizos/004_130.JPG,Mestizos,3,1920,1280,3,.jpg,1038128,2147ce2eb1afee190f3380d72bee18bf65bc4310706ed041bc7018cad90f2e76,True,OK
-03_000186,004_131.jpg,data/raw/Mestizos/Mestizos/004_131.jpg,Mestizos,3,1920,1280,3,.jpg,898333,66512ca95aa191b74ef5d105d98a2340e77a32660ef13a589b959dd6724b76fe,True,OK
-03_000187,004_132.jpg,data/raw/Mestizos/Mestizos/004_132.jpg,Mestizos,3,1920,1280,3,.jpg,980439,a43e31a6efdf06c234f09b56472caaa1bc04310b35832e5b7b18686ad274ba0b,True,OK
-03_000188,004_133.JPG,data/raw/Mestizos/Mestizos/004_133.JPG,Mestizos,3,1920,1280,3,.jpg,944630,17560fa6849a65f04e60a9f4434b251105c217a4cdc9812175f57851310518d4,True,OK
-03_000189,004_134.jpg,data/raw/Mestizos/Mestizos/004_134.jpg,Mestizos,3,1920,1280,3,.jpg,974533,d45cba4216acab51bcfb17153bc9b456e82e1e0501986a7715e7204ff5c61d40,True,OK
-03_000190,004_135.jpg,data/raw/Mestizos/Mestizos/004_135.jpg,Mestizos,3,1920,1280,3,.jpg,893707,448606a01609c44ff70a7ee1b2ca509a61e89a92b9b1a7a1fc094914fc33a0a9,True,OK
-03_000191,004_136.JPG,data/raw/Mestizos/Mestizos/004_136.JPG,Mestizos,3,1920,1280,3,.jpg,1063165,16bab9cbf4e76b56cc823fed21d3270bb921b23b471363e83420d66d9c7c96d9,True,OK
-03_000192,004_137.JPG,data/raw/Mestizos/Mestizos/004_137.JPG,Mestizos,3,1920,1280,3,.jpg,211359,6fd1e6a9fa9a210e5204b4d4824266ad6d3aaa1ab8f71735ffc07e06da535f5f,True,OK
-03_000193,004_138.JPG,data/raw/Mestizos/Mestizos/004_138.JPG,Mestizos,3,1920,1280,3,.jpg,974017,0e7c4c1924768d9aa2b1d60cf8772bd3de14b6fb07d7e7e65e88dc0f5d5e4d44,True,OK
-03_000194,004_139.JPG,data/raw/Mestizos/Mestizos/004_139.JPG,Mestizos,3,1920,1280,3,.jpg,897811,edbe56c08f2e8f9dbd11380c0263b0428e5beaefbc01c1a4a449e2d9f8667a73,True,OK
-03_000195,004_14.JPG,data/raw/Mestizos/Mestizos/004_14.JPG,Mestizos,3,1920,1280,3,.jpg,663066,fa5bccca29bb714611661dcf1dd85db561333fe8eb603cd8c25b8d28686bb1ab,True,OK
-03_000196,004_140.JPG,data/raw/Mestizos/Mestizos/004_140.JPG,Mestizos,3,1920,1280,3,.jpg,977955,7f3edc668cde7f0bf72c3691ddec84013d197606b76aaa16e45b2f4966a672a2,True,OK
-03_000197,004_141.JPG,data/raw/Mestizos/Mestizos/004_141.JPG,Mestizos,3,1920,1280,3,.jpg,1000546,fa8323f0008808a695b2112351f6a7df3713cda4e8cba7f7cf9351c85d9431fd,True,OK
-03_000198,004_142.JPG,data/raw/Mestizos/Mestizos/004_142.JPG,Mestizos,3,1920,1280,3,.jpg,1047434,caeca4e2a283d4cd98f4357483520c58a05c57e29da9629110ce6f1dc2aeb35b,True,OK
-03_000199,004_143.JPG,data/raw/Mestizos/Mestizos/004_143.JPG,Mestizos,3,1920,1280,3,.jpg,1054284,2bce5f5daab1e5cfba4abc01aebe3172befb696b8a97301bb6730b73173a0ced,True,OK
-03_000200,004_144.JPG,data/raw/Mestizos/Mestizos/004_144.JPG,Mestizos,3,1920,1280,3,.jpg,1063296,01bb309ca513bca9225967b8979f3a4773b6d6230000b0684e8f03d5403b766f,True,OK
-03_000201,004_145.JPG,data/raw/Mestizos/Mestizos/004_145.JPG,Mestizos,3,1920,1280,3,.jpg,1027870,b60822045e4bee823f8ab3077cfa35fde4e69449ec5c8104bc8675c0fb8b3276,True,OK
-03_000202,004_146.JPG,data/raw/Mestizos/Mestizos/004_146.JPG,Mestizos,3,1920,1280,3,.jpg,1021226,b56dfca672c4405b4b9ab851de8d8bc018fa9d66e85ff0d51b74d8837547d5ea,True,OK
-03_000203,004_147.JPG,data/raw/Mestizos/Mestizos/004_147.JPG,Mestizos,3,1920,1280,3,.jpg,973722,21be5da2cf4076e237e4891f8345388da249f4adefe3a94e50e2c66e521fbf10,True,OK
-03_000204,004_148.JPG,data/raw/Mestizos/Mestizos/004_148.JPG,Mestizos,3,1920,1280,3,.jpg,1114282,f625bc35093ecd9cddee4ad73c816e649523b84107d06e09df08751deedbb7aa,True,OK
-03_000205,004_149.JPG,data/raw/Mestizos/Mestizos/004_149.JPG,Mestizos,3,1920,1280,3,.jpg,983041,8200dfd0d25553d284352f80c2e29c5c0d766c5722da88487c2eba43d17df755,True,OK
-03_000206,004_15.JPG,data/raw/Mestizos/Mestizos/004_15.JPG,Mestizos,3,1920,1280,3,.jpg,677683,7fc495284635b128fbf6a8540dafa88228a6a6d84ac1cadc1ce31a2e71c3af7d,True,OK
-03_000207,004_150.JPG,data/raw/Mestizos/Mestizos/004_150.JPG,Mestizos,3,1920,1280,3,.jpg,1110229,536f3097d2ea01708801a15a6ef250bf6c4e2146dbd110d8bab12314121aa884,True,OK
-03_000208,004_151.JPG,data/raw/Mestizos/Mestizos/004_151.JPG,Mestizos,3,1920,1280,3,.jpg,1004043,69b32a2b052e0c44004ab2e16c7d3924f7e1ab51e72990f05b9f4454ed908ab6,True,OK
-03_000209,004_152.JPG,data/raw/Mestizos/Mestizos/004_152.JPG,Mestizos,3,1920,1280,3,.jpg,943929,fec5355384854f8294291341d50e808a01c949897f8549cf5996292a421f7b21,True,OK
-03_000210,004_153.JPG,data/raw/Mestizos/Mestizos/004_153.JPG,Mestizos,3,1920,1280,3,.jpg,1026901,ccaefd9fc2518de2f38dd6105f501798fb9f958d530e216b5ee9297cfcba51f6,True,OK
-03_000211,004_154.JPG,data/raw/Mestizos/Mestizos/004_154.JPG,Mestizos,3,1920,1280,3,.jpg,975969,4ae4103b176c78a1d0946cb05f76b8598c036718cad41f8df66ed17d131a4e76,True,OK
-03_000212,004_155.jpg,data/raw/Mestizos/Mestizos/004_155.jpg,Mestizos,3,1920,1280,3,.jpg,673301,b2df75c83fc96a8556e6faa441ee864cf05c3deb23bfbe643d44804cc89be17b,True,OK
-03_000213,004_156.JPG,data/raw/Mestizos/Mestizos/004_156.JPG,Mestizos,3,1920,1280,3,.jpg,979873,eaaaf1737e5d9e0a0cea35e281be54a9a10227dae1a8afbcd25645d79655251d,True,OK
-03_000214,004_157.JPG,data/raw/Mestizos/Mestizos/004_157.JPG,Mestizos,3,1920,1280,3,.jpg,889586,4cc400db4f3c46dcbc1e13f982ffcefc34092e753a6624a079e0d2a0a0133a17,True,OK
-03_000215,004_158.JPG,data/raw/Mestizos/Mestizos/004_158.JPG,Mestizos,3,1920,1280,3,.jpg,957020,7d1ca0e304ff96e8a942cc83a7431120be3c5ac8f3b1c496c39a3fb2d8dc6bf6,True,OK
-03_000216,004_159.JPG,data/raw/Mestizos/Mestizos/004_159.JPG,Mestizos,3,1920,1280,3,.jpg,1025900,b1b8ede2ff79c785fa17b71e94ded7e8fcb1cfe157afa0f99518c03e5a3324dc,True,OK
-03_000217,004_16.JPG,data/raw/Mestizos/Mestizos/004_16.JPG,Mestizos,3,1920,1280,3,.jpg,738521,703207c776990e89a9454ecee99f478b4e5a45ea1ef09944cda8e47f52ccd9d1,True,OK
-03_000218,004_160.JPG,data/raw/Mestizos/Mestizos/004_160.JPG,Mestizos,3,1920,1280,3,.jpg,921071,53da0c5f44f47615badbcbb5c41af58bfe33a96f5dde9633335102d8bfabd007,True,OK
-03_000219,004_161.JPG,data/raw/Mestizos/Mestizos/004_161.JPG,Mestizos,3,1920,1280,3,.jpg,1036164,874a81f00089f4821019c1fb9288dd40aa7584b6afac21b0713b31222bfc5bd7,True,OK
-03_000220,004_162.JPG,data/raw/Mestizos/Mestizos/004_162.JPG,Mestizos,3,1920,1280,3,.jpg,1058353,36b814cdaeca655183bffde63f5f5dfb562af24c229b1dd421f9eca8923a43c4,True,OK
-03_000221,004_163.JPG,data/raw/Mestizos/Mestizos/004_163.JPG,Mestizos,3,1920,1280,3,.jpg,1091324,61ee62ff5d9e1c1a085196bbe4e5346fc5dbae4942e25fb2e94328438af9e819,True,OK
-03_000222,004_164.JPG,data/raw/Mestizos/Mestizos/004_164.JPG,Mestizos,3,1920,1280,3,.jpg,902425,09849a19bbf6a1a987b13505e636409a9f351832e2679314355fc4c94ad35192,True,OK
-03_000223,004_165.JPG,data/raw/Mestizos/Mestizos/004_165.JPG,Mestizos,3,1920,1280,3,.jpg,1001232,84a2d09eb9a404c7f9a0e5e96047fbe38f1b623c198a4f67fc44e0842846016d,True,OK
-03_000224,004_166.JPG,data/raw/Mestizos/Mestizos/004_166.JPG,Mestizos,3,1920,1280,3,.jpg,970815,7d4ff1d4f32c79869d0921e5acff270045ded71a0158382f447b7e32de2d7ac6,True,OK
-03_000225,004_167.JPG,data/raw/Mestizos/Mestizos/004_167.JPG,Mestizos,3,1920,1280,3,.jpg,1041730,4d60e02770f10e7e8ffa69a4689baceb25d94cbbbb6f4fa72bc50c0561a623e3,True,OK
-03_000226,004_168.JPG,data/raw/Mestizos/Mestizos/004_168.JPG,Mestizos,3,1920,1280,3,.jpg,992965,562000b3b2ffcd02cd0c086780183045e5bfbefa80b67015e8904f25eb0406de,True,OK
-03_000227,004_169.JPG,data/raw/Mestizos/Mestizos/004_169.JPG,Mestizos,3,1920,1280,3,.jpg,941377,a43eaf8f97146de601c6993c8810040d013fbfea3c0f372304a12346efb3b1c2,True,OK
-03_000228,004_17.JPG,data/raw/Mestizos/Mestizos/004_17.JPG,Mestizos,3,1920,1280,3,.jpg,730523,14dd75713f367028246ae127c82b6567d1af107927ad5ccd9739b3bfbd230611,True,OK
-03_000229,004_170.JPG,data/raw/Mestizos/Mestizos/004_170.JPG,Mestizos,3,1920,1280,3,.jpg,920186,19349dc2a66bce22b9fb50fe2c39e551504d2f8fa19461e35891952289ed716e,True,OK
-03_000230,004_171.JPG,data/raw/Mestizos/Mestizos/004_171.JPG,Mestizos,3,1920,1280,3,.jpg,981481,e7a306b88ba9abc2b1813b7393ede0ae32ec0f89b056e94890b62402a608f0a4,True,OK
-03_000231,004_172.JPG,data/raw/Mestizos/Mestizos/004_172.JPG,Mestizos,3,1920,1280,3,.jpg,972758,02ec6754eb44b62f08f52333ddf0beceeb6b7fed14922f930799368183ee3abd,True,OK
-03_000232,004_173.JPG,data/raw/Mestizos/Mestizos/004_173.JPG,Mestizos,3,1920,1280,3,.jpg,961058,2edcea234e6f84571c08801a02422b973fe12763a41a6fad9f1b72dcb3ac7250,True,OK
-03_000233,004_174.JPG,data/raw/Mestizos/Mestizos/004_174.JPG,Mestizos,3,1920,1280,3,.jpg,946732,a8924d298f7c8c3eb4f13bfb99e59e2f3968b2a4ace72ea8da3a9aa56bf0fa8d,True,OK
-03_000234,004_175.JPG,data/raw/Mestizos/Mestizos/004_175.JPG,Mestizos,3,1920,1280,3,.jpg,1034435,9374b2e8ff584cf4604e65343ee7801c3fce9863c452516dd9cc1ec2728eef72,True,OK
-03_000235,004_176.JPG,data/raw/Mestizos/Mestizos/004_176.JPG,Mestizos,3,1920,1280,3,.jpg,959856,0d5b891a723b47c3f5106d43d6dd6dd29d1d8ea81987fda9a40a21876c0aafb0,True,OK
-03_000236,004_177.JPG,data/raw/Mestizos/Mestizos/004_177.JPG,Mestizos,3,1920,1280,3,.jpg,994003,355d5cea7312d9a5121e58d8228c59935514f60effbf283c26a3ebcd15d7e526,True,OK
-03_000237,004_178.JPG,data/raw/Mestizos/Mestizos/004_178.JPG,Mestizos,3,1920,1280,3,.jpg,954839,a67874177c827c7e40b1e2a5146c43c740b9837a66bbfb6c14fa84a3d3fcbf24,True,OK
-03_000238,004_179.JPG,data/raw/Mestizos/Mestizos/004_179.JPG,Mestizos,3,1920,1280,3,.jpg,998218,04331df7dacd86360c82f28db486b8f8c3ba4c8a2e6ca7cb34d72853a21c22d5,True,OK
-03_000239,004_18.JPG,data/raw/Mestizos/Mestizos/004_18.JPG,Mestizos,3,1920,1280,3,.jpg,923014,b43f33f390e8b7c11ef03e0e4784332f748e74bf3e9e4c720b626447a8f9fb6a,True,OK
-03_000240,004_180.JPG,data/raw/Mestizos/Mestizos/004_180.JPG,Mestizos,3,1920,1280,3,.jpg,916577,3f7bc4cbb5714af53c565b87a5913d55b1117b19d48da51ba7a9589e13e6bb5f,True,OK
-03_000241,004_181.JPG,data/raw/Mestizos/Mestizos/004_181.JPG,Mestizos,3,1920,1280,3,.jpg,998771,439d0ccf6ab52004e2541d6dd80f1de665de34fb9a004fe4c3530e6a93d58ecb,True,OK
-03_000242,004_182.JPG,data/raw/Mestizos/Mestizos/004_182.JPG,Mestizos,3,1920,1280,3,.jpg,974799,54c2c8a5a7dc8e464d159be4a0b7a6b104f8bc736d888ce38c797b4f9784a385,True,OK
-03_000243,004_183.JPG,data/raw/Mestizos/Mestizos/004_183.JPG,Mestizos,3,1920,1280,3,.jpg,933697,dc77eede9f1d4564ab639cdbace3f5a155eab7b5cf0fa14ccb90a5350800f583,True,OK
-03_000244,004_184.JPG,data/raw/Mestizos/Mestizos/004_184.JPG,Mestizos,3,1920,1280,3,.jpg,931925,b18f73b7553527ab0c3feb2868d2ddf3a516424d6748c6796d66b05a0bcfe2f0,True,OK
-03_000245,004_185.JPG,data/raw/Mestizos/Mestizos/004_185.JPG,Mestizos,3,1920,1280,3,.jpg,912733,f664f0970c5a2cb5c8bcf60dfb95737ace418bcd4aaf49e8f0ba8016ffdd7b24,True,OK
-03_000246,004_186.JPG,data/raw/Mestizos/Mestizos/004_186.JPG,Mestizos,3,1920,1280,3,.jpg,960661,27db1590f41cabfdd55dfcd815715e2a4415fc7ce4a632ed49c8d8e7a49d2fbf,True,OK
-03_000247,004_187.JPG,data/raw/Mestizos/Mestizos/004_187.JPG,Mestizos,3,1920,1280,3,.jpg,913714,d7adf724c18b4ee062d4ad983ace1c9063b162923498a031b0dc757998346f47,True,OK
-03_000248,004_188.JPG,data/raw/Mestizos/Mestizos/004_188.JPG,Mestizos,3,1920,1280,3,.jpg,949027,418e3d3e8c91bb29bf701769cc18a587f943f627b56f6f159d59ce2e42ea6bee,True,OK
-03_000249,004_189.JPG,data/raw/Mestizos/Mestizos/004_189.JPG,Mestizos,3,1920,1280,3,.jpg,987643,a8bcfa685830e1e35f902066008fd49eb4b3324a510d7e28f467c4043f8060e5,True,OK
-03_000250,004_19.JPG,data/raw/Mestizos/Mestizos/004_19.JPG,Mestizos,3,1920,1280,3,.jpg,731888,42bc21205d130b16af99e8cb9d560426159941d1889c55f37d067aa98e344ced,True,OK
-03_000251,004_190.JPG,data/raw/Mestizos/Mestizos/004_190.JPG,Mestizos,3,1920,1280,3,.jpg,956916,9545afeec3835edb05544b9ac5a9c5f0556f7c9aeb25ab3a3f540004fdcbb9e6,True,OK
-03_000252,004_191.JPG,data/raw/Mestizos/Mestizos/004_191.JPG,Mestizos,3,1920,1280,3,.jpg,1042856,c804cfef6420ff23bae0fd5238c454d4a3f50a1bd43267a055498c287985c3d2,True,OK
-03_000253,004_192.JPG,data/raw/Mestizos/Mestizos/004_192.JPG,Mestizos,3,1920,1280,3,.jpg,953062,e5a3b0afb9cc0102f98f3f89d1a7610f0585d808d19c4d7e44ea49220d081427,True,OK
-03_000254,004_193.JPG,data/raw/Mestizos/Mestizos/004_193.JPG,Mestizos,3,1920,1280,3,.jpg,922334,2d8a19195b3da734effbf44826363bbccdb05e34744d9c8846d011760cc16e1a,True,OK
-03_000255,004_194.JPG,data/raw/Mestizos/Mestizos/004_194.JPG,Mestizos,3,1920,1280,3,.jpg,1020332,af04d1741ebc3e13ae3172521ec4fc3bcca6a7065abd95643d5ac7b8297f6790,True,OK
-03_000256,004_195.JPG,data/raw/Mestizos/Mestizos/004_195.JPG,Mestizos,3,1920,1280,3,.jpg,932997,f69ce28452d9f060de8f9a8531988438c212dcfbb851c591485d55316e9b81ae,True,OK
-03_000257,004_196.JPG,data/raw/Mestizos/Mestizos/004_196.JPG,Mestizos,3,1920,1280,3,.jpg,941121,63a453d66a458f496a426dc7aef112181b0cf0cf3d72c96a20ad68e9bfd3f8df,True,OK
-03_000258,004_197.JPG,data/raw/Mestizos/Mestizos/004_197.JPG,Mestizos,3,1920,1280,3,.jpg,974348,a2cb397e8f56ca8036d906e3207282de1ea619c598e4d51b905944556b5e867b,True,OK
-03_000259,004_198.JPG,data/raw/Mestizos/Mestizos/004_198.JPG,Mestizos,3,1920,1280,3,.jpg,921906,8741b8727030f64b0b31073b3dd3895b67eb16e2d0613f56a80eb510061d8fd1,True,OK
-03_000260,004_199.JPG,data/raw/Mestizos/Mestizos/004_199.JPG,Mestizos,3,1920,1280,3,.jpg,1094574,22893897b0484c3a98c72c8c07e1bf169ccf66b8fb209ac683c2be93e1fd88d5,True,OK
-03_000261,004_2.JPG,data/raw/Mestizos/Mestizos/004_2.JPG,Mestizos,3,1920,1280,3,.jpg,673468,6eb514c4623398e4d2d823e4b2029f81f38c5189b7371c2448cefcb29329194e,True,OK
-03_000262,004_20.JPG,data/raw/Mestizos/Mestizos/004_20.JPG,Mestizos,3,1920,1280,3,.jpg,681490,54fbcb908860359536a52620485fbd04b522f92261bd1caf1196c302a727cde6,True,OK
-03_000263,004_200.JPG,data/raw/Mestizos/Mestizos/004_200.JPG,Mestizos,3,1920,1280,3,.jpg,963575,c94f4448be3f6bece0c41298ae668e349f0c6ba788e3d56ba2f68da6fa7bf05c,True,OK
-03_000264,004_201.JPG,data/raw/Mestizos/Mestizos/004_201.JPG,Mestizos,3,1920,1280,3,.jpg,957350,83c7d942eb66f19108bee4a64456825ee799fb600cc2e7f1de17b67fe0103971,True,OK
-03_000265,004_202.JPG,data/raw/Mestizos/Mestizos/004_202.JPG,Mestizos,3,1920,1280,3,.jpg,960437,7fe4b7f47c2cc3f511a32484f86c6326213c6ebfbaeb04df855cd090337d4b03,True,OK
-03_000266,004_203.JPG,data/raw/Mestizos/Mestizos/004_203.JPG,Mestizos,3,1920,1280,3,.jpg,1002811,ccabc447b1808b2685f4830cff4ef27b476778cc0a94a4c515fcffdac8eed6e6,True,OK
-03_000267,004_204.JPG,data/raw/Mestizos/Mestizos/004_204.JPG,Mestizos,3,1920,1280,3,.jpg,972048,5c7fb9d231e344305c93fd46a150d36552da347f612308171ece60ac7bf8cdd4,True,OK
-03_000268,004_205.JPG,data/raw/Mestizos/Mestizos/004_205.JPG,Mestizos,3,1920,1280,3,.jpg,977590,7c1f3ba7659b88274b1e4969a9ea0b8f851ad67e326c45f80bea376376dbc2a7,True,OK
-03_000269,004_206.JPG,data/raw/Mestizos/Mestizos/004_206.JPG,Mestizos,3,1920,1280,3,.jpg,991357,2b52f6b8f82500bb99ffe368472dec52e6b76971030abaf7af4b65bad99baf3a,True,OK
-03_000270,004_207.JPG,data/raw/Mestizos/Mestizos/004_207.JPG,Mestizos,3,1920,1280,3,.jpg,1055658,03d4c62783ce745235d576cf4f95d2619fc869032b65b98dcd24687424729e26,True,OK
-03_000271,004_208.JPG,data/raw/Mestizos/Mestizos/004_208.JPG,Mestizos,3,1920,1280,3,.jpg,975164,258505149b459af1e6e1c889026e823433f1261fd911e684c940e05d603f1bf2,True,OK
-03_000272,004_209.JPG,data/raw/Mestizos/Mestizos/004_209.JPG,Mestizos,3,1920,1280,3,.jpg,958968,056ecb1dba6b71e9af7a42061c27c3792eda1f0efb2699817cce16bd138c57ef,True,OK
-03_000273,004_21.JPG,data/raw/Mestizos/Mestizos/004_21.JPG,Mestizos,3,1920,1280,3,.jpg,734440,6c6254b02b96b488385a7d9fc6ae2920d053874d8faeeec10a4a83b30fcb6cc1,True,OK
-03_000274,004_210.JPG,data/raw/Mestizos/Mestizos/004_210.JPG,Mestizos,3,1920,1280,3,.jpg,961533,b1a276f50e749cb25f4b739afd2c359034533ca5ca538d89fecdef2f140ac8b4,True,OK
-03_000275,004_211.JPG,data/raw/Mestizos/Mestizos/004_211.JPG,Mestizos,3,1920,1280,3,.jpg,972348,50e877a768bf29d161638fe9f91126a778b992121bf0d672e3a41e04e9a90876,True,OK
-03_000276,004_212.JPG,data/raw/Mestizos/Mestizos/004_212.JPG,Mestizos,3,1920,1280,3,.jpg,928179,dd3edb3cc72f0b8eb03a096f38a8f8f03cb16422ab9ea8a38bcc0877df5fd34b,True,OK
-03_000277,004_213.JPG,data/raw/Mestizos/Mestizos/004_213.JPG,Mestizos,3,1920,1280,3,.jpg,806976,f555ef5283ff6c0d5ae8f4a199435f0c077d1bcb22212dee32e74787e49edb94,True,OK
-03_000278,004_214.JPG,data/raw/Mestizos/Mestizos/004_214.JPG,Mestizos,3,1920,1280,3,.jpg,901867,af97d6a44c78e17efc0dc68e5015b73916c235147653e7c36a155051eee1e549,True,OK
-03_000279,004_215.JPG,data/raw/Mestizos/Mestizos/004_215.JPG,Mestizos,3,1920,1280,3,.jpg,839019,803c446fd1e05b39ce0ec10fdeee36aa97a0ddf14276d5e4a5bf3e0fad2f939b,True,OK
-03_000280,004_216.JPG,data/raw/Mestizos/Mestizos/004_216.JPG,Mestizos,3,1920,1280,3,.jpg,884094,6a381b53f752a5c571c43645f61789510532b21fe007f40f3f01f3b0970a125d,True,OK
-03_000281,004_217.JPG,data/raw/Mestizos/Mestizos/004_217.JPG,Mestizos,3,1920,1280,3,.jpg,951076,b5b9ed9b6e24558101d0c98137e4955dc78470e796d2a54366f2d051bd2ca2cd,True,OK
-03_000282,004_218.JPG,data/raw/Mestizos/Mestizos/004_218.JPG,Mestizos,3,1920,1280,3,.jpg,921228,9a5661f2cc070039bfc93121207bf86f9ad92f01ce2271918021980bcea038ac,True,OK
-03_000283,004_219.JPG,data/raw/Mestizos/Mestizos/004_219.JPG,Mestizos,3,1920,1280,3,.jpg,1020723,6ee91a6142411f7f6d767fd104893d24cc79ce611e78c9614668ad88ea0c77e0,True,OK
-03_000284,004_22.JPG,data/raw/Mestizos/Mestizos/004_22.JPG,Mestizos,3,1920,1280,3,.jpg,621855,d84b9dc2e8cbae560eac4a1d73c401936e41ec1f48c81e955d8757a6e8c2888b,True,OK
-03_000285,004_220.JPG,data/raw/Mestizos/Mestizos/004_220.JPG,Mestizos,3,1920,1280,3,.jpg,999106,f5fce9270e42db57bd391ee0a180038a897632e7b578cf1a6554ae976f5b352d,True,OK
-03_000286,004_221.JPG,data/raw/Mestizos/Mestizos/004_221.JPG,Mestizos,3,1920,1280,3,.jpg,1019180,214c08add354856239751aab6ba998797581f6f44328587f87de868c00400c66,True,OK
-03_000287,004_222.JPG,data/raw/Mestizos/Mestizos/004_222.JPG,Mestizos,3,1920,1280,3,.jpg,1060226,46ce71aaf139955e861db224f5d664bdf9756412566ef31667ece5bfd2fd7340,True,OK
-03_000288,004_223.JPG,data/raw/Mestizos/Mestizos/004_223.JPG,Mestizos,3,1920,1280,3,.jpg,788629,81f08d75a03f5e7582890df1c7f52b171eebfab22c0c684a20c9a98958f7e3ba,True,OK
-03_000289,004_224.JPG,data/raw/Mestizos/Mestizos/004_224.JPG,Mestizos,3,1920,1280,3,.jpg,960704,7cafebc887dfd9f145ef8ffc7feeb894905d8c09f79bdff05a8e9d42a58a28fa,True,OK
-03_000290,004_225.JPG,data/raw/Mestizos/Mestizos/004_225.JPG,Mestizos,3,1920,1280,3,.jpg,1013434,ad03185fa38644fcb7d6d7841d2b261d06890bed414cdc443ef0d3be976a6eb5,True,OK
-03_000291,004_226.JPG,data/raw/Mestizos/Mestizos/004_226.JPG,Mestizos,3,1920,1280,3,.jpg,979072,b3e56b6700d805a3e1fa7dfd51c1f4fcad9ae4802722736d62fb745450a09317,True,OK
-03_000292,004_227.JPG,data/raw/Mestizos/Mestizos/004_227.JPG,Mestizos,3,1920,1280,3,.jpg,939659,095d3df2535c82c41f824c58c2f91c25d40209b6c6b9d7fc41be16ce98179bb1,True,OK
-03_000293,004_228.JPG,data/raw/Mestizos/Mestizos/004_228.JPG,Mestizos,3,1920,1280,3,.jpg,951847,cf2c735736c309426f1bf30cbd0a0a702276f53a5b9d1b05db9266a0ccf89821,True,OK
-03_000294,004_229.JPG,data/raw/Mestizos/Mestizos/004_229.JPG,Mestizos,3,1920,1280,3,.jpg,655033,1471a6eb93f07526ee8e633bda669da2f217f0a70337bd37b5204c919987aa6f,True,OK
-03_000295,004_23.JPG,data/raw/Mestizos/Mestizos/004_23.JPG,Mestizos,3,1920,1280,3,.jpg,632600,a1cbef158293f58e141c38ba981745ad3b82375192cc2e2794b1a493a60ce8cd,True,OK
-03_000296,004_230.JPG,data/raw/Mestizos/Mestizos/004_230.JPG,Mestizos,3,1920,1280,3,.jpg,677674,77e50fb7ecbce8f2a56c1d061c7aef6e197433022f96f2b036b56a6e13274814,True,OK
-03_000297,004_231.JPG,data/raw/Mestizos/Mestizos/004_231.JPG,Mestizos,3,1920,1280,3,.jpg,744611,4878cb0666316fa8e45fc212829a702e5e2d7c244f7f7eaf1aa492376c1ea187,True,OK
-03_000298,004_232.JPG,data/raw/Mestizos/Mestizos/004_232.JPG,Mestizos,3,1920,1280,3,.jpg,713404,5036cf4d9470e8003081506a5696d12d7d2f9133d668ae1ad6a63fa866a197d6,True,OK
-03_000299,004_233.JPG,data/raw/Mestizos/Mestizos/004_233.JPG,Mestizos,3,1920,1280,3,.jpg,703111,166f94e3893414f5a5683e8cca136a2078eb5f14e605595aba2b4d9caa276ea5,True,OK
-03_000300,004_234.JPG,data/raw/Mestizos/Mestizos/004_234.JPG,Mestizos,3,1920,1280,3,.jpg,647993,682aede554327fae3fb2b2d7f782d5bb752316e42ccce38f3b81fbb2aea73bea,True,OK
-03_000301,004_235.JPG,data/raw/Mestizos/Mestizos/004_235.JPG,Mestizos,3,1920,1280,3,.jpg,842691,3474b648360f129d3eb677a23d37fd66ae8daaf4600c8d71d3d5ec7a52dfe9ec,True,OK
-03_000302,004_236.JPG,data/raw/Mestizos/Mestizos/004_236.JPG,Mestizos,3,1920,1280,3,.jpg,650020,4a28f0079709efbccc8d500bad059bfe981e0438433a91e6a060692ef4f7a963,True,OK
-03_000303,004_237.JPG,data/raw/Mestizos/Mestizos/004_237.JPG,Mestizos,3,1920,1280,3,.jpg,634977,16dcf0ceec9e978e5cb6a42212a2d3cbeccb14ae7aedb5279ce8c99dd83419ec,True,OK
-03_000304,004_238.JPG,data/raw/Mestizos/Mestizos/004_238.JPG,Mestizos,3,1920,1280,3,.jpg,662496,71f309942826c58fdaa3d69c93702d9ecca542129bb760887692d209f383ae45,True,OK
-03_000305,004_239.JPG,data/raw/Mestizos/Mestizos/004_239.JPG,Mestizos,3,1920,1280,3,.jpg,740860,b47a9af195916aa55c5528f69391560e8d1275451e8d79ad642c86a46e5288a2,True,OK
-03_000306,004_24.JPG,data/raw/Mestizos/Mestizos/004_24.JPG,Mestizos,3,1920,1280,3,.jpg,627743,40bc29f2cad9745b51f8d65e8dd731a2b1f8b0e295fefa960cdaa7f2fd8e60c3,True,OK
-03_000307,004_240.JPG,data/raw/Mestizos/Mestizos/004_240.JPG,Mestizos,3,1920,1280,3,.jpg,738154,abb78cb0f218601179acaf39674ca6c02db9f065fb83b43e174cdf618a046aa3,True,OK
-03_000308,004_241.JPG,data/raw/Mestizos/Mestizos/004_241.JPG,Mestizos,3,1920,1280,3,.jpg,661398,7565451fa0db0a9e29b6dbad66a03498c5472ecf4bb1732e8cc1eca06dbbc7bc,True,OK
-03_000309,004_242.JPG,data/raw/Mestizos/Mestizos/004_242.JPG,Mestizos,3,1920,1280,3,.jpg,781740,8460db0691895cb82644f6357adadcff8548b3c161c757f09b5d1f27ccd96a1b,True,OK
-03_000310,004_243.JPG,data/raw/Mestizos/Mestizos/004_243.JPG,Mestizos,3,1920,1280,3,.jpg,701136,518b621540aed82f4e10a8aa80c07c23646355f67d1d036aeb5cecc74aa88b38,True,OK
-03_000311,004_244.JPG,data/raw/Mestizos/Mestizos/004_244.JPG,Mestizos,3,1920,1280,3,.jpg,684402,4440fe6c3f64ccefbb984e898804ac6219c4f9680eaa9d10d31f7f054a869b5e,True,OK
-03_000312,004_245.JPG,data/raw/Mestizos/Mestizos/004_245.JPG,Mestizos,3,1920,1280,3,.jpg,1083765,777ac7d13f3699a0bdbc584232e8a2eff7a0cee16d56ab20f7230fffcdf7699e,True,OK
-03_000313,004_246.JPG,data/raw/Mestizos/Mestizos/004_246.JPG,Mestizos,3,1920,1280,3,.jpg,1058540,7577b3d018da44adb1bc1e87f34069af3281dbe657897fd3585665831e0afb6c,True,OK
-03_000314,004_247.JPG,data/raw/Mestizos/Mestizos/004_247.JPG,Mestizos,3,1920,1280,3,.jpg,1070038,8b27d861c46e9332b606b23bc3383ec3397911a9895bb5a191b30d04e4fdf48b,True,OK
-03_000315,004_248.JPG,data/raw/Mestizos/Mestizos/004_248.JPG,Mestizos,3,1920,1280,3,.jpg,948598,1f0047eaf7c3ed5653193029eccfeb89689ad5176d89c751f9e45f036987712e,True,OK
-03_000316,004_249.JPG,data/raw/Mestizos/Mestizos/004_249.JPG,Mestizos,3,1920,1280,3,.jpg,1025773,38a4c7609ab1919aadc06250679e051fb9cc0b59d2b4bd44d4bf1dc7c7ab6b50,True,OK
-03_000317,004_25.JPG,data/raw/Mestizos/Mestizos/004_25.JPG,Mestizos,3,1920,1280,3,.jpg,1002117,970e3d200683636f82ca39181e8e665d8bab76d08355f53a42129f8bead331ea,True,OK
-03_000318,004_250.JPG,data/raw/Mestizos/Mestizos/004_250.JPG,Mestizos,3,1920,1280,3,.jpg,1003575,ac7f64c0d1bcfa1cb23ca271322c45835669af1d7143157bb916ce7ab65f8592,True,OK
-03_000319,004_251.JPG,data/raw/Mestizos/Mestizos/004_251.JPG,Mestizos,3,1920,1280,3,.jpg,985440,492522caa2846b25d0a05ea455f0364149ffc436f94b851fd229744590bd75f2,True,OK
-03_000320,004_252.JPG,data/raw/Mestizos/Mestizos/004_252.JPG,Mestizos,3,1920,1280,3,.jpg,1032829,d20ac7fdcc79932b91317b7bc487905bfa8ba84563b87139d778f7d3d8a4dd05,True,OK
-03_000321,004_253.JPG,data/raw/Mestizos/Mestizos/004_253.JPG,Mestizos,3,1920,1280,3,.jpg,1107484,11485a4cb20f294a8562809fad75dc7aa348bc1b64f2e88eec1fbc56acd79596,True,OK
-03_000322,004_254.JPG,data/raw/Mestizos/Mestizos/004_254.JPG,Mestizos,3,1920,1280,3,.jpg,905422,59ab08b5de6bd8f783ca2b756b09760849b614181dd4e851ea223f6cba54f97c,True,OK
-03_000323,004_255.JPG,data/raw/Mestizos/Mestizos/004_255.JPG,Mestizos,3,1920,1280,3,.jpg,798833,bd7ba9738b4bd008d1055ccc59ad52793dc9da43c2674f3a5cef55472c1834c4,True,OK
-03_000324,004_256.JPG,data/raw/Mestizos/Mestizos/004_256.JPG,Mestizos,3,1920,1280,3,.jpg,914175,bb480bf7dbb1e109405ded2872850cd7814aade3754792b803e7d46597d47580,True,OK
-03_000325,004_257.JPG,data/raw/Mestizos/Mestizos/004_257.JPG,Mestizos,3,1920,1280,3,.jpg,596443,d89240f7eda1b6fc5b52f9fe8165e3eaf573577ae6e7dbc7b9969a6f3d4bd19d,True,OK
-03_000326,004_258.JPG,data/raw/Mestizos/Mestizos/004_258.JPG,Mestizos,3,1920,1280,3,.jpg,803268,5d7205bf2422154db1c58d2e4f8b5c7ec0c3c6f5ce8b366b4962642b48c9b849,True,OK
-03_000327,004_259.JPG,data/raw/Mestizos/Mestizos/004_259.JPG,Mestizos,3,1920,1280,3,.jpg,472012,96944b6a792fc013116cf0e54e1723f2e361e2895bd7734a838f2c3f6ab6165d,True,OK
-03_000328,004_26.JPG,data/raw/Mestizos/Mestizos/004_26.JPG,Mestizos,3,1920,1280,3,.jpg,778240,8a85ccec19ff8a353918fcbc8c0187b901eeed3926064b2aac8a507f8a762517,True,OK
-03_000329,004_260.JPG,data/raw/Mestizos/Mestizos/004_260.JPG,Mestizos,3,1920,1280,3,.jpg,326395,ffe1d98c00d3048e22fd28ffddebc119553ebae623218cadde2eb9b0e54ff4fb,True,OK
-03_000330,004_261.JPG,data/raw/Mestizos/Mestizos/004_261.JPG,Mestizos,3,1920,1280,3,.jpg,717964,8d643104551519a4a89598c4e69b12603bfa11c7a303a92614f6784eba31595a,True,OK
-03_000331,004_262.JPG,data/raw/Mestizos/Mestizos/004_262.JPG,Mestizos,3,1920,1280,3,.jpg,714058,2368a9a384b3cb77da70c00728c47d0f539764154072682e77fb55ffae23f765,True,OK
-03_000332,004_263.JPG,data/raw/Mestizos/Mestizos/004_263.JPG,Mestizos,3,1920,1280,3,.jpg,898222,0b5925566dfb06ef436faaa4bbe02a6c5f83cb94808ad64e87b85b9ea6c91689,True,OK
-03_000333,004_264.JPG,data/raw/Mestizos/Mestizos/004_264.JPG,Mestizos,3,1920,1280,3,.jpg,835706,e96e8183c925e717752bdb300a69309c9c7c2805ecf605204bce1a7ae2c9a10e,True,OK
-03_000334,004_265.JPG,data/raw/Mestizos/Mestizos/004_265.JPG,Mestizos,3,1920,1280,3,.jpg,829114,5c03ab30234eb83fc7e00ccf34144d6ad2efcf35d73dbcd64f0d18541cc3ea88,True,OK
-03_000335,004_266.JPG,data/raw/Mestizos/Mestizos/004_266.JPG,Mestizos,3,1920,1280,3,.jpg,849976,921f2a3d7486cb004ddcf4f52ec675118abdf8ecfbbfa33366eab3c65066be23,True,OK
-03_000336,004_267.JPG,data/raw/Mestizos/Mestizos/004_267.JPG,Mestizos,3,1920,1280,3,.jpg,956743,b5d0d1e2a815b631318f907e41d78783f487c15a516e36fbb3288ca42ea2b4d0,True,OK
-03_000337,004_268.JPG,data/raw/Mestizos/Mestizos/004_268.JPG,Mestizos,3,1920,1280,3,.jpg,1007446,817cc13839449cca19c43f617bc8858e500a241c8bce748ad966c11551c1d96b,True,OK
-03_000338,004_269.JPG,data/raw/Mestizos/Mestizos/004_269.JPG,Mestizos,3,1920,1280,3,.jpg,718636,93e2631a42397ada9a6e0c5b49396620d799374b8073e54887a89608bde6c64d,True,OK
-03_000339,004_27.JPG,data/raw/Mestizos/Mestizos/004_27.JPG,Mestizos,3,1920,1280,3,.jpg,818811,6a621dd3b2ee053f7037641b526ddff3724b42e7b642746b04b84ac308053c56,True,OK
-03_000340,004_270.JPG,data/raw/Mestizos/Mestizos/004_270.JPG,Mestizos,3,1920,1280,3,.jpg,914738,84a400bd49b3e802ac0a7e6143d9bbd3ac0bf8ffdc9716c4416cb70cb3a8004e,True,OK
-03_000341,004_271.JPG,data/raw/Mestizos/Mestizos/004_271.JPG,Mestizos,3,1920,1280,3,.jpg,765671,4fffeb67c33b1f4e9a8e1b26e5a0f25d5923e5380d982cc3a6778ef84b69302c,True,OK
-03_000342,004_272.JPG,data/raw/Mestizos/Mestizos/004_272.JPG,Mestizos,3,1920,1280,3,.jpg,880533,fcb52357023a73ddbd0dd2fb5d5e869ac8ce074b0596434ed336dce80a6de726,True,OK
-03_000343,004_273.JPG,data/raw/Mestizos/Mestizos/004_273.JPG,Mestizos,3,1920,1280,3,.jpg,772506,7ebc206ab5be38f76d9431444689724337bc4ff61db3269fdd3934396283268c,True,OK
-03_000344,004_274.JPG,data/raw/Mestizos/Mestizos/004_274.JPG,Mestizos,3,1920,1280,3,.jpg,793943,0caff1b9a05a7efd0a77f5c85b8903bacb5a32dc7712a3af4dc09e0189395bb4,True,OK
-03_000345,004_275.JPG,data/raw/Mestizos/Mestizos/004_275.JPG,Mestizos,3,1920,1280,3,.jpg,817604,8da1fbcede7ba4073eb2667bccef6f1f6c030a9142cdfbc90746812e78effad8,True,OK
-03_000346,004_276.JPG,data/raw/Mestizos/Mestizos/004_276.JPG,Mestizos,3,1920,1280,3,.jpg,841751,55ae4abd16637c930281f6c22471981c1c17dcc96d5fc9c1753b3b9ad4ef7df6,True,OK
-03_000347,004_277.JPG,data/raw/Mestizos/Mestizos/004_277.JPG,Mestizos,3,1920,1280,3,.jpg,749329,00f8feb7db0aac594cfd51a74d97158be5e5b2e4f812e8a33cd948813abf6fb1,True,OK
-03_000348,004_278.JPG,data/raw/Mestizos/Mestizos/004_278.JPG,Mestizos,3,1920,1280,3,.jpg,1011099,0b6b66703a73c911e0257ec48164e00ddb2410e0a9ff491993298646bee088fd,True,OK
-03_000349,004_279.JPG,data/raw/Mestizos/Mestizos/004_279.JPG,Mestizos,3,1920,1280,3,.jpg,845670,42a18ffe59e1c708bf293c72efecf1832e82062b97f55d6e3499533d7ac15cb8,True,OK
-03_000350,004_28.JPG,data/raw/Mestizos/Mestizos/004_28.JPG,Mestizos,3,1920,1280,3,.jpg,913223,9586c9713e2aa1b85ffe56a70559101fc159a0f6a3c9c7e58804c99ad94bba06,True,OK
-03_000351,004_280.JPG,data/raw/Mestizos/Mestizos/004_280.JPG,Mestizos,3,1920,1280,3,.jpg,663267,f53f2376bc49ce0e2de84e264183249e8cc94ffe1f183b46e411d64022f4df8a,True,OK
-03_000352,004_29.JPG,data/raw/Mestizos/Mestizos/004_29.JPG,Mestizos,3,1920,1280,3,.jpg,656541,1630e0076c55ed50aa26f8f90f27baed9834276af7498e833b1f96c6c6e28e74,True,OK
-03_000353,004_3.JPG,data/raw/Mestizos/Mestizos/004_3.JPG,Mestizos,3,1920,1280,3,.jpg,678847,5fab0a243fec785a49c379fec3a51a305186e32e5dc427f2b73417d05ef04f02,True,OK
-03_000354,004_30.JPG,data/raw/Mestizos/Mestizos/004_30.JPG,Mestizos,3,1920,1280,3,.jpg,671206,1da45f4da2afccd59a02210990d365d1fd74d8e575b97a654121bb5b60c29e2c,True,OK
-03_000355,004_31.JPG,data/raw/Mestizos/Mestizos/004_31.JPG,Mestizos,3,1920,1280,3,.jpg,835659,c5ba643e044eff8fd99eeed57064044de353d8274e2abcc8f94353322349d11a,True,OK
-03_000356,004_32.JPG,data/raw/Mestizos/Mestizos/004_32.JPG,Mestizos,3,1920,1280,3,.jpg,618130,c19f3dc5b250e8e3ee0a43e1f28fd7efb77d829c9d2e7e152fb52f200fb88e88,True,OK
-03_000357,004_33.JPG,data/raw/Mestizos/Mestizos/004_33.JPG,Mestizos,3,1920,1280,3,.jpg,1036062,61038e3ecd94365b74b581bc554b369ab4b47accce14fb42479b341de4d8a69d,True,OK
-03_000358,004_34.JPG,data/raw/Mestizos/Mestizos/004_34.JPG,Mestizos,3,1920,1280,3,.jpg,971574,4a4ff506c7ddba5d3eb9f836c14b9472c9684d5f94ad420a2ce41bcac7d21225,True,OK
-03_000359,004_35.JPG,data/raw/Mestizos/Mestizos/004_35.JPG,Mestizos,3,1920,1280,3,.jpg,713415,555be1531c0aa020d84129d79981d588e70bc5a7c40846e8b4095a456b2ebd5f,True,OK
-03_000360,004_36.JPG,data/raw/Mestizos/Mestizos/004_36.JPG,Mestizos,3,1920,1280,3,.jpg,668441,26af59bdcdcc657008693a2f035322c6144b26635f6b8cd0fb63d33a97c921a5,True,OK
-03_000361,004_37.JPG,data/raw/Mestizos/Mestizos/004_37.JPG,Mestizos,3,1920,1280,3,.jpg,814939,ce29575e8fc1c4979d82beb4c2bb69a2d3318c5a91f4177cf8226306215d2ef3,True,OK
-03_000362,004_38.JPG,data/raw/Mestizos/Mestizos/004_38.JPG,Mestizos,3,1920,1280,3,.jpg,1073397,8daad7bb8098e96c4805d5790ff0bde0bb5452af9a17cea753305eaf30cf798c,True,OK
-03_000363,004_39.JPG,data/raw/Mestizos/Mestizos/004_39.JPG,Mestizos,3,1920,1280,3,.jpg,764352,749f36ef8881810bddd272f05f6dd7365e9ea8411359c6e0f41c966b40ce4b8a,True,OK
-03_000364,004_4.JPG,data/raw/Mestizos/Mestizos/004_4.JPG,Mestizos,3,1920,1280,3,.jpg,719616,203c024dc05fcd6cc26969117cf4b4d51f666a9202a1c8ee31a39752fac42f9c,True,OK
-03_000365,004_40.JPG,data/raw/Mestizos/Mestizos/004_40.JPG,Mestizos,3,1920,1280,3,.jpg,732375,9fe38925db49f75e01fff3ec3a24e21437c14a83f5076525d634dd81b3efdc9e,True,OK
-03_000366,004_41.JPG,data/raw/Mestizos/Mestizos/004_41.JPG,Mestizos,3,1920,1280,3,.jpg,718079,f5a1205ec0246cfe8e89ac6e51008aa5fdcd4937ac2259363ffc1d15704bd699,True,OK
-03_000367,004_42.JPG,data/raw/Mestizos/Mestizos/004_42.JPG,Mestizos,3,1920,1280,3,.jpg,753257,a73a208eccae3936a38fa022865c32e94871c4e21fe914a0933aaa49c493036a,True,OK
-03_000368,004_43.JPG,data/raw/Mestizos/Mestizos/004_43.JPG,Mestizos,3,1920,1280,3,.jpg,779747,48a3e0e43953ae0615a304d11c12139238a27af8e8734b68ef20f5bf6e297a4b,True,OK
-03_000369,004_44.JPG,data/raw/Mestizos/Mestizos/004_44.JPG,Mestizos,3,1920,1280,3,.jpg,546477,555cdd71cc9c76802d93e4022dd1c4f4584328fa2ff0168bff6b6c6a5279d53b,True,OK
-03_000370,004_45.JPG,data/raw/Mestizos/Mestizos/004_45.JPG,Mestizos,3,1920,1280,3,.jpg,837539,cd3bef56df4276094ccd39740a6440b1627a7436866896ab427990fb5af3edc0,True,OK
-03_000371,004_46.JPG,data/raw/Mestizos/Mestizos/004_46.JPG,Mestizos,3,1920,1280,3,.jpg,720604,28b5607218afe5afc47d75a048800e4c89ff702f491fb43d574a1865528e7e70,True,OK
-03_000372,004_47.JPG,data/raw/Mestizos/Mestizos/004_47.JPG,Mestizos,3,1920,1280,3,.jpg,774545,0698bcb76a8cf52fe3d04fd4ec841e0d113a12502d319a9efed33931fb714b00,True,OK
-03_000373,004_48.JPG,data/raw/Mestizos/Mestizos/004_48.JPG,Mestizos,3,1920,1280,3,.jpg,763828,545742d58c956cfd5e33748d38907056c6aefc0e3d379da08e9ead7a9865009f,True,OK
-03_000374,004_49.JPG,data/raw/Mestizos/Mestizos/004_49.JPG,Mestizos,3,1920,1280,3,.jpg,760056,6e7de5bb5082bee4fa4d3f6289ce3db36e0182703af9869d1fb5ba6df14f45e1,True,OK
-03_000375,004_5.JPG,data/raw/Mestizos/Mestizos/004_5.JPG,Mestizos,3,1920,1280,3,.jpg,692747,c45669da4e1ef13f6c61403f680d3523441eb6d858ad167aa4b56f11e4103ebf,True,OK
-03_000376,004_50.JPG,data/raw/Mestizos/Mestizos/004_50.JPG,Mestizos,3,1920,1280,3,.jpg,759959,0c672253c135287ea2872db88012d7c90f6be0ab9140572f6c56f61bb56c9ff7,True,OK
-03_000377,004_51.JPG,data/raw/Mestizos/Mestizos/004_51.JPG,Mestizos,3,1920,1280,3,.jpg,730392,a9d43ca0e4291f421d209ed462dc5784d82917fcac47527cabb34099d5eaa1e2,True,OK
-03_000378,004_52.JPG,data/raw/Mestizos/Mestizos/004_52.JPG,Mestizos,3,1920,1280,3,.jpg,670760,ec151283bf32fec86ea545a0b43af2464695035b4231cee46edac4a0701592b1,True,OK
-03_000379,004_53.JPG,data/raw/Mestizos/Mestizos/004_53.JPG,Mestizos,3,1920,1280,3,.jpg,660820,8bfb1eb742417cb9d6226957816c76a6b051761206d334403beb9178bdd2acbe,True,OK
-03_000380,004_54.JPG,data/raw/Mestizos/Mestizos/004_54.JPG,Mestizos,3,1920,1280,3,.jpg,755754,e9a929a59430681af80d9abb4153a20d19782fcc2dc3fba3c59e7337e4b6af9d,True,OK
-03_000381,004_55.JPG,data/raw/Mestizos/Mestizos/004_55.JPG,Mestizos,3,1920,1280,3,.jpg,688093,827b126dcb4b0df26ef8eaeaf30f7951d5392f835e32aa9b764a606159d2110d,True,OK
-03_000382,004_56.JPG,data/raw/Mestizos/Mestizos/004_56.JPG,Mestizos,3,1920,1280,3,.jpg,696516,79280f34dd17ff144cdaf5681937743a7da8b1a2b26fd512a6fc67b4ef908340,True,OK
-03_000383,004_57.JPG,data/raw/Mestizos/Mestizos/004_57.JPG,Mestizos,3,1920,1280,3,.jpg,737204,2dc76ed73c18117ba953a18d105e085088beb3190852a1ea1beb2e4f1be5c013,True,OK
-03_000384,004_58.JPG,data/raw/Mestizos/Mestizos/004_58.JPG,Mestizos,3,1920,1280,3,.jpg,777563,e286575fad894de9f27ed0bba7abf638c0327b357f57a198898d614b2eb7523c,True,OK
-03_000385,004_59.JPG,data/raw/Mestizos/Mestizos/004_59.JPG,Mestizos,3,1920,1280,3,.jpg,808618,16a32e7053cc609e96fcade189ef6fcf6ed9a6ccc269f023994d732f070bab91,True,OK
-03_000386,004_6.JPG,data/raw/Mestizos/Mestizos/004_6.JPG,Mestizos,3,1920,1280,3,.jpg,766214,995692be152311888eddd5277d92d76b3767336649d67bae5604d452c4fbd3a9,True,OK
-03_000387,004_60.JPG,data/raw/Mestizos/Mestizos/004_60.JPG,Mestizos,3,1920,1280,3,.jpg,745669,b7dc25cc0ccd22edd4736212c44851c63c1c2a84e4dcb98b8622ef72654aa2de,True,OK
-03_000388,004_61.JPG,data/raw/Mestizos/Mestizos/004_61.JPG,Mestizos,3,1920,1280,3,.jpg,774537,b7c41b76ebec05a1fab1d3616b15948522cba8db5d43c1b00869e079bda9b5a6,True,OK
-03_000389,004_62.JPG,data/raw/Mestizos/Mestizos/004_62.JPG,Mestizos,3,1920,1280,3,.jpg,695017,d7cb57b4c47b83499bbba797c30cb6d77f80dd494ec3654c62919b197bd02068,True,OK
-03_000390,004_63.JPG,data/raw/Mestizos/Mestizos/004_63.JPG,Mestizos,3,1920,1280,3,.jpg,772823,afaeb2f0e03168cfcdbbebc3fe12fa84048df51e3294458fd7c263959cdc8efb,True,OK
-03_000391,004_64.JPG,data/raw/Mestizos/Mestizos/004_64.JPG,Mestizos,3,1920,1280,3,.jpg,1120972,883928889dd19b9244b49372652f3d5dd34fb48938f899844d6b5b084051a0de,True,OK
-03_000392,004_65.JPG,data/raw/Mestizos/Mestizos/004_65.JPG,Mestizos,3,1920,1280,3,.jpg,735012,2d2b5d5a2bb0e0716d1062900ec29d6c7d155fa54d19982795e1d99019c68281,True,OK
-03_000393,004_66.JPG,data/raw/Mestizos/Mestizos/004_66.JPG,Mestizos,3,1920,1280,3,.jpg,719486,061aeb1ee919a1a30c8b75183e0a6cf4d9af4ded3b1b6422dddeb782fc5b1c2f,True,OK
-03_000394,004_67.JPG,data/raw/Mestizos/Mestizos/004_67.JPG,Mestizos,3,1920,1280,3,.jpg,713222,d49630d51f330b7a11708fe33a56af7a0ca246f8bf261175a6af9a86201280b8,True,OK
-03_000395,004_68.JPG,data/raw/Mestizos/Mestizos/004_68.JPG,Mestizos,3,1920,1280,3,.jpg,678334,fa1ac56f5e4028aa4d0222897a80e35183190303353c6562f691195bd2fdbf41,True,OK
-03_000396,004_69.JPG,data/raw/Mestizos/Mestizos/004_69.JPG,Mestizos,3,1920,1280,3,.jpg,940010,8a9a63a2e6c7f8d16985207170a14d5de7adac250db1e02c072b99a0ce0985ec,True,OK
-03_000397,004_7.JPG,data/raw/Mestizos/Mestizos/004_7.JPG,Mestizos,3,1920,1280,3,.jpg,672491,88a66e693db4aaabe712efa5a65995254f1a60bf7d8680589dde1d24618005c7,True,OK
-03_000398,004_70.JPG,data/raw/Mestizos/Mestizos/004_70.JPG,Mestizos,3,1920,1280,3,.jpg,672774,346af77f029e0ae329469ce60949ada78a142d205cd9b736973cbb85462942ab,True,OK
-03_000399,004_71.JPG,data/raw/Mestizos/Mestizos/004_71.JPG,Mestizos,3,1920,1280,3,.jpg,719493,02ad91582b8068ff17c406537527f908b7709f021967164adbfc1f2f17593a5e,True,OK
-03_000400,004_72.JPG,data/raw/Mestizos/Mestizos/004_72.JPG,Mestizos,3,1920,1280,3,.jpg,1044780,ae8aa10349ee2aaecd8713cda5f0a242b4944f5d61307125f62dcca78c656e24,True,OK
-03_000401,004_73.JPG,data/raw/Mestizos/Mestizos/004_73.JPG,Mestizos,3,1920,1280,3,.jpg,745970,86402a342b924575a67b600995126983bcb402dc001f84747241337495bb2bcc,True,OK
-03_000402,004_74.JPG,data/raw/Mestizos/Mestizos/004_74.JPG,Mestizos,3,1920,1280,3,.jpg,655236,11c553bdc29be92a8abd05f0e4908a4563933c702b319902f4e90cf669a84b21,True,OK
-03_000403,004_75.JPG,data/raw/Mestizos/Mestizos/004_75.JPG,Mestizos,3,1920,1280,3,.jpg,1009621,5f528f0185cdac3736f592a2839330f8c9887e7dd99448280ce100d3c14bf043,True,OK
-03_000404,004_76.JPG,data/raw/Mestizos/Mestizos/004_76.JPG,Mestizos,3,1920,1280,3,.jpg,738589,bd40de04038faf9fa198c309fe2244175b40fea07f0682d1c3d71a03aba63ebc,True,OK
-03_000405,004_77.JPG,data/raw/Mestizos/Mestizos/004_77.JPG,Mestizos,3,1920,1280,3,.jpg,717187,85ad5b7bc53e7d151b0a7ec77f48a719ad537e86f729141ff77a209fdda7d27d,True,OK
-03_000406,004_78.JPG,data/raw/Mestizos/Mestizos/004_78.JPG,Mestizos,3,1920,1280,3,.jpg,736520,02ebf8565c0588bd3b33eae01ff9102258b834c110aa005e75eeed85e39c3976,True,OK
-03_000407,004_79.JPG,data/raw/Mestizos/Mestizos/004_79.JPG,Mestizos,3,1920,1280,3,.jpg,707305,0769a15d477c374681d46fa6f835a4fc0d2b72afeaff31046b0d18094108984f,True,OK
-03_000408,004_8.JPG,data/raw/Mestizos/Mestizos/004_8.JPG,Mestizos,3,1920,1280,3,.jpg,696794,7c9cfa5e86f250161fa4bc4796acba84d1ac232ab3ae1cce1fd6b7770d148137,True,OK
-03_000409,004_80.JPG,data/raw/Mestizos/Mestizos/004_80.JPG,Mestizos,3,1920,1280,3,.jpg,748846,8003a4068bab6fee759b65b4ed8d61fd6346c87ea1cdd9ecf2513747b203100c,True,OK
-03_000410,004_81.JPG,data/raw/Mestizos/Mestizos/004_81.JPG,Mestizos,3,1920,1280,3,.jpg,1024216,074674f67a6493f1f841873630800dc9dfd88de145bf580aae993c722a7f6ddf,True,OK
-03_000411,004_82.JPG,data/raw/Mestizos/Mestizos/004_82.JPG,Mestizos,3,1920,1280,3,.jpg,687502,d454d1e926f28f72b19be3d4dddc5f1b84c383d26efa1352daafcd15c4b88104,True,OK
-03_000412,004_83.JPG,data/raw/Mestizos/Mestizos/004_83.JPG,Mestizos,3,1920,1280,3,.jpg,698519,51f47618cdaa2881a922612afec1beb3937c2db366a0d4f2619af709dde013f2,True,OK
-03_000413,004_84.JPG,data/raw/Mestizos/Mestizos/004_84.JPG,Mestizos,3,1920,1280,3,.jpg,728921,7efab425f1266153b788f145a6162fda9d7e6721eaee803a826e410962cba352,True,OK
-03_000414,004_85.JPG,data/raw/Mestizos/Mestizos/004_85.JPG,Mestizos,3,1920,1280,3,.jpg,692090,21631b45479816ad11e2b9645f19fe1e34d6b001ed978b53b0918ca5b544af4e,True,OK
-03_000415,004_86.JPG,data/raw/Mestizos/Mestizos/004_86.JPG,Mestizos,3,1920,1280,3,.jpg,740629,386681996c53b41c54d9484e990b26ce0271c14907ce41f37cf8b1a585add08a,True,OK
-03_000416,004_87.jpg,data/raw/Mestizos/Mestizos/004_87.jpg,Mestizos,3,1920,1280,3,.jpg,208597,3ce7ea0187297c7eb73b693f3a0155ad65926cac5b721f14ed1bb4947449621c,True,OK
-03_000417,004_88.JPG,data/raw/Mestizos/Mestizos/004_88.JPG,Mestizos,3,1920,1280,3,.jpg,798612,ea186eb801caedbe0ebe5ec1d7114c34a5790922c3f9f72e0ee22ad975c63fe7,True,OK
-03_000418,004_89.JPG,data/raw/Mestizos/Mestizos/004_89.JPG,Mestizos,3,1920,1280,3,.jpg,704908,4f70bad50147415872e79969e21fe3d7f8aaabfba0ec90e476672ee2aaf486dc,True,OK
-03_000419,004_9.JPG,data/raw/Mestizos/Mestizos/004_9.JPG,Mestizos,3,1920,1280,3,.jpg,858478,c8d882d719c2da4ac85b52656a00362a8dabb5e4ba18d8a32c184ae37991b77f,True,OK
-03_000420,004_90.JPG,data/raw/Mestizos/Mestizos/004_90.JPG,Mestizos,3,1920,1280,3,.jpg,709796,5f234ad49c3b3dae922c6ca95748a76ca77ea4b0ad8cbe0bc7317f1db76fb728,True,OK
-03_000421,004_91.JPG,data/raw/Mestizos/Mestizos/004_91.JPG,Mestizos,3,1920,1280,3,.jpg,769910,6606d227d77e1301b7857921d2280f3e1c69d969ef4735ab57ec8af91a86cdcb,True,OK
-03_000422,004_92.JPG,data/raw/Mestizos/Mestizos/004_92.JPG,Mestizos,3,1920,1280,3,.jpg,822221,4cdf3ce0034a20fa3ed47b7ef3c92307efc595075b8663f149dc7a941e087161,True,OK
-03_000423,004_93.JPG,data/raw/Mestizos/Mestizos/004_93.JPG,Mestizos,3,1920,1280,3,.jpg,742301,aea021b89a8c7220089aa0cb9b3ec999e66e66fb57c1142149ad96e4f403109b,True,OK
-03_000424,004_94.JPG,data/raw/Mestizos/Mestizos/004_94.JPG,Mestizos,3,1920,1280,3,.jpg,834866,0666bea3fe8ccf91a344cce4f2befac372a0b6bda806e5e6623f26455a51e6c5,True,OK
-03_000425,004_95.JPG,data/raw/Mestizos/Mestizos/004_95.JPG,Mestizos,3,1920,1280,3,.jpg,783001,154a2b950f5305e5cd6b685fde8a732322bfa791003cac9c8a16589e89aeae8b,True,OK
-03_000426,004_96.JPG,data/raw/Mestizos/Mestizos/004_96.JPG,Mestizos,3,1920,1280,3,.jpg,1158020,dcdc46a02652a709d55b9b5152c00a94fc237d5664f5cc976e98e97784617268,True,OK
-03_000427,004_97.JPG,data/raw/Mestizos/Mestizos/004_97.JPG,Mestizos,3,1920,1280,3,.jpg,764085,5d15af2367aec67f230853eaaeefd1e0778fe8aae592337ba8b6c82e1eef4a0c,True,OK
-03_000428,004_98.jpg,data/raw/Mestizos/Mestizos/004_98.jpg,Mestizos,3,1920,1280,3,.jpg,224768,9aacddb6a550104300f153194ef8ba54d638b6e9919c8e24236b88288d79798c,True,OK
-03_000429,004_99.JPG,data/raw/Mestizos/Mestizos/004_99.JPG,Mestizos,3,1920,1280,3,.jpg,887655,bedc855ac55de375e3238f41865db83c7f2e4dad83a53a700981085813fa7912,True,OK
+image_id,filename,clase,label,width,height,channels,aspect_ratio,original_path
+1c2e0f308596b0c2,003_1.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_1.JPG
+45c3094e0f965c7d,003_10.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_10.JPG
+4ed79e639413c962,003_11.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_11.JPG
+7b9b2e2c6154c8cc,003_12.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_12.JPG
+61a8fb1f1b0fd4e1,003_13.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_13.JPG
+32eedba07a008190,003_14.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_14.JPG
+5ad42932e72f3e46,003_15.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_15.JPG
+b9b0d6ce78a1acce,003_16.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_16.JPG
+5a05f2af1541a5f4,003_17.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_17.JPG
+1163f13eb9aed862,003_18.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_18.JPG
+78f11812f7b7a98c,003_19.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_19.JPG
+405317cbc3e70a7e,003_2.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_2.JPG
+fe8375aa537c6119,003_20.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_20.JPG
+b3a58245840d84c6,003_21.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_21.JPG
+701f58b90a3ec20c,003_22.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_22.JPG
+997667c29ff33d00,003_23.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_23.JPG
+3b107780edf13d26,003_24.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_24.JPG
+57e4ada6c6e5cc1f,003_25.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_25.JPG
+6094befd69ee0926,003_26.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_26.JPG
+fd4465126782192a,003_27.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_27.JPG
+2d632793b20472e3,003_28.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_28.JPG
+59f49e9917c8f72e,003_29.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_29.JPG
+e655e28c5bbbeb9d,003_3.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_3.JPG
+27d51cdb1c21b1c4,003_30.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_30.JPG
+39039326a764aa0d,003_31.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_31.JPG
+fb172e4216117861,003_32.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_32.JPG
+15b1f7203b57db4f,003_33.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_33.JPG
+310ec117b4f1c8bd,003_34.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_34.JPG
+159313ba3719a2a8,003_35.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_35.JPG
+83c929466c8b552f,003_36.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_36.JPG
+a98cda1d2e7ae175,003_37.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_37.JPG
+c0bae369e2733627,003_38.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_38.JPG
+d6004eb68097b033,003_39.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_39.JPG
+873ce9942f55fc0b,003_4.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_4.JPG
+f2f50c87960334b8,003_40.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_40.JPG
+8a22c7c7d9bd10d9,003_41.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_41.JPG
+effa7cca2c545750,003_42.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_42.JPG
+ee718269323c1b8c,003_43.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_43.JPG
+1f65c8714b3febab,003_44.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_44.JPG
+8aa20b197b9fa357,003_45.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_45.JPG
+466eca5ad91866df,003_46.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_46.JPG
+a6fc24c0e60ffa84,003_47.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_47.JPG
+3d35c2434ba8f6ff,003_48.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_48.JPG
+822df47717fa87e2,003_49.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_49.JPG
+bfba20e23203848e,003_5.JPG,Afro-ecuadorians,0,1862,1280,3,1.4547,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_5.JPG
+64d5a830fda6d222,003_50.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_50.JPG
+cfbee245bba6af04,003_6.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_6.JPG
+1dc26dfc39919f09,003_7.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_7.JPG
+739e09e01ce0ec71,003_8.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_8.JPG
+1a6da9ce0aaa41da,003_9.JPG,Afro-ecuadorians,0,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_9.JPG
+4614b37b9f32dd8f,002_1.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_1.JPG
+07e51577501bb68a,002_10.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_10.JPG
+5e75e7d576e9a4a2,002_11.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_11.JPG
+03ff9e04d7a1e138,002_12.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_12.JPG
+20b4bb81350ae28b,002_13.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_13.JPG
+1e63d2e68c09408d,002_14.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_14.JPG
+eb27e1920fa36dca,002_15.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_15.JPG
+15feaed623feb785,002_16.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_16.JPG
+28a7ffe0ac39b2c6,002_17.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_17.JPG
+79a16dfc063c7c40,002_18.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_18.JPG
+e801302fa65c3fe4,002_19.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_19.JPG
+d3244b962bcd72ad,002_2.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_2.JPG
+eab1a1d67c5b251b,002_20.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_20.JPG
+ab0de1b53d879cd8,002_21.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_21.JPG
+649005b3ba326f6f,002_22.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_22.JPG
+bb0b0d3efcc64636,002_23.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_23.JPG
+4e5cbd81128bd353,002_24.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_24.JPG
+7c5f435c6b8a3008,002_25.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_25.JPG
+2350c377268ed7fa,002_26.jpg,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_26.jpg
+90aae504d0a35c9f,002_27.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_27.JPG
+a6b773cf03b2eddd,002_28.jpg,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_28.jpg
+995b6e835a1ac91b,002_29.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_29.JPG
+01c35c8c9590839a,002_3.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_3.JPG
+1daf24d0c73fabaa,002_30.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_30.JPG
+7bc84d3d62bf6956,002_31.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_31.JPG
+42464dc6eeed11a2,002_32.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_32.JPG
+4ec35c47f4bcc4f8,002_33.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_33.JPG
+df9d48b6370d9ee1,002_34.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_34.JPG
+4683b36b3075ddac,002_35.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_35.JPG
+74f64ef08db3f0ce,002_36.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_36.JPG
+a62db90c5d5c6091,002_37.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_37.JPG
+91791d680433da23,002_38.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_38.JPG
+490bf6d15d670b44,002_39.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_39.JPG
+5f3fd17b965ca0f0,002_4.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_4.JPG
+ccc0e8b1cc400c40,002_40.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_40.JPG
+79a08014965ea4ad,002_41.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_41.JPG
+ac5179d881fef3d5,002_42.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_42.JPG
+363829ece529339e,002_43.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_43.JPG
+d724be879ec29407,002_44.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_44.JPG
+4500e66cc7a636f1,002_45.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_45.JPG
+3f804f2c8f25ac36,002_46.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_46.JPG
+d7ef9d7f593a5de5,002_47.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_47.JPG
+0ae4cc7798c7cfde,002_48.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_48.JPG
+216c3e726f0ca59b,002_49.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_49.JPG
+5da450cb6224aaf4,002_5.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_5.JPG
+c6904a15aaeb03c2,002_50.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_50.JPG
+56eed79e5a979b84,002_6.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_6.JPG
+9a0ec85d80d3a37a,002_7.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_7.JPG
+d332b4a5d6c6fc5d,002_8.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_8.JPG
+52a73476ae8c96c9,002_9.JPG,European descendants,1,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_9.JPG
+23cf7b08edfedeb8,001_1.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_1.JPG
+2221b954ff7d4fb6,001_10.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_10.JPG
+986e99bab096819f,001_11.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_11.JPG
+7d158b7dfb8f7ad2,001_12.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_12.JPG
+e7d1dd4059cef4a2,001_13.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_13.JPG
+358d65ba50ee492d,001_14.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_14.JPG
+50c4ed5fffbc2a01,001_15.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_15.JPG
+1ca59dd79f7aba52,001_16.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_16.JPG
+1ef5741ed57d11e4,001_17.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_17.JPG
+4513c6f26a47270c,001_18.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_18.JPG
+a29c44514950e0bc,001_19.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_19.JPG
+e0987cffdc82bed0,001_2.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_2.JPG
+306e54eef48645b9,001_20.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_20.JPG
+74e137de81023a31,001_21.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_21.JPG
+16488ca2248efee7,001_22.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_22.JPG
+6c99d85d4356b990,001_23.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_23.JPG
+4f2481d822dc63bc,001_24.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_24.JPG
+86a5d636aa74f8c9,001_25.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_25.JPG
+cc876d148d615fd4,001_26.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_26.JPG
+df9ad0202ae4cf67,001_27.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_27.JPG
+45e2bc7924372047,001_28.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_28.JPG
+ab731618beb2eb70,001_29.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_29.JPG
+ef4e586a36542fd7,001_3.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_3.JPG
+9b5b63b6f3088673,001_30.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_30.JPG
+9189d1998e68d88f,001_31.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_31.JPG
+7bb3d7f58e3b1860,001_32.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_32.JPG
+b6c4cb3ddc008cee,001_33.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_33.JPG
+22199e68c4fe65f6,001_34.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_34.JPG
+1a04610d25c173f8,001_35.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_35.JPG
+51a5695163156515,001_36.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_36.JPG
+9ef3000454a0c035,001_37.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_37.JPG
+472c7b63caa37ccb,001_38.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_38.JPG
+cdd487a2fc58e18b,001_39.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_39.JPG
+257ac66ba2d3fc4e,001_4.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_4.JPG
+c353fe6c71ed2fa7,001_40.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_40.JPG
+c6521dd30732bb34,001_41.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_41.JPG
+8c65e7167357f375,001_42.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_42.JPG
+a6f70704b92645e7,001_43.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_43.JPG
+2bbe0ec5a94257fc,001_44.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_44.JPG
+a9928d1d52bde3aa,001_45.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_45.JPG
+f5f41e55be0ac38a,001_46.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_46.JPG
+f839f18fa1985a2d,001_47.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_47.JPG
+56d44bb5e1846f0d,001_48.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_48.JPG
+eb4757c09bd37cee,001_49.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_49.JPG
+8eca19e66d446c76,001_5.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_5.JPG
+73464981bb2865ed,001_50.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_50.JPG
+d5a397d6c323d4cc,001_6.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_6.JPG
+a3353cecc34d2555,001_7.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_7.JPG
+afcf1378ecf510ec,001_8.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_8.JPG
+958f090f614a380b,001_9.JPG,Indigenous,2,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_9.JPG
+2abb9615529a0f0a,004_1.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_1.JPG
+94f6d8ba09a90329,004_10.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_10.JPG
+4f5f2d308fabbf6c,004_100.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_100.JPG
+d9ae300d2f3093c0,004_101.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_101.JPG
+2de09fbdfcba341d,004_102.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_102.JPG
+5e15abed9cff3b65,004_103.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_103.JPG
+e2445eb0ab7913d9,004_104.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_104.JPG
+827b9f87a1d870dd,004_105.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_105.JPG
+41a47b6123adc797,004_106.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_106.JPG
+aea89244186d44da,004_107.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_107.JPG
+b944a7caa73347f0,004_108.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_108.JPG
+08bb894cebb366d9,004_109.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_109.JPG
+8f412cab4f67fd02,004_11.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_11.JPG
+2842f1b1d9f5e3dc,004_110.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_110.JPG
+64bcc32908ccbab1,004_111.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_111.JPG
+a5d9642f5524caca,004_112.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_112.JPG
+c5ddad19b91d3b3d,004_113.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_113.JPG
+6432103f172feb87,004_114.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_114.JPG
+49aa5cdb7d1cd61d,004_115.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_115.JPG
+bceadbf5d4036117,004_116.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_116.JPG
+e47f2412ec46c291,004_117.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_117.JPG
+6baa233270465985,004_118.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_118.JPG
+30baa45f417da394,004_119.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_119.JPG
+f7f4e8ef78fd8b3c,004_12.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_12.JPG
+7d97d2b9e1bbe6f9,004_120.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_120.JPG
+37febcc8642b8bca,004_121.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_121.JPG
+cf6e707bb561757c,004_122.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_122.JPG
+d35f1685553f8952,004_123.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_123.JPG
+36ac5e405e7a5cd8,004_124.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_124.JPG
+8684cf56a44045ac,004_125.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_125.JPG
+1062d646c5f99d35,004_126.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_126.JPG
+deb624c019e950ad,004_127.jpg,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_127.jpg
+72e0686f0fbf1827,004_128.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_128.JPG
+afc74ab5af6a4d8d,004_129.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_129.JPG
+a26af754dcea54cc,004_13.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_13.JPG
+2147ce2eb1afee19,004_130.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_130.JPG
+66512ca95aa191b7,004_131.jpg,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_131.jpg
+a43e31a6efdf06c2,004_132.jpg,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_132.jpg
+17560fa6849a65f0,004_133.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_133.JPG
+d45cba4216acab51,004_134.jpg,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_134.jpg
+448606a01609c44f,004_135.jpg,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_135.jpg
+16bab9cbf4e76b56,004_136.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_136.JPG
+6fd1e6a9fa9a210e,004_137.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_137.JPG
+0e7c4c1924768d9a,004_138.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_138.JPG
+edbe56c08f2e8f9d,004_139.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_139.JPG
+fa5bccca29bb7146,004_14.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_14.JPG
+7f3edc668cde7f0b,004_140.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_140.JPG
+fa8323f0008808a6,004_141.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_141.JPG
+caeca4e2a283d4cd,004_142.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_142.JPG
+2bce5f5daab1e5cf,004_143.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_143.JPG
+01bb309ca513bca9,004_144.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_144.JPG
+b60822045e4bee82,004_145.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_145.JPG
+b56dfca672c4405b,004_146.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_146.JPG
+21be5da2cf4076e2,004_147.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_147.JPG
+f625bc35093ecd9c,004_148.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_148.JPG
+8200dfd0d25553d2,004_149.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_149.JPG
+7fc495284635b128,004_15.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_15.JPG
+536f3097d2ea0170,004_150.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_150.JPG
+69b32a2b052e0c44,004_151.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_151.JPG
+fec5355384854f82,004_152.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_152.JPG
+ccaefd9fc2518de2,004_153.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_153.JPG
+4ae4103b176c78a1,004_154.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_154.JPG
+b2df75c83fc96a85,004_155.jpg,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_155.jpg
+eaaaf1737e5d9e0a,004_156.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_156.JPG
+4cc400db4f3c46dc,004_157.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_157.JPG
+7d1ca0e304ff96e8,004_158.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_158.JPG
+b1b8ede2ff79c785,004_159.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_159.JPG
+703207c776990e89,004_16.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_16.JPG
+53da0c5f44f47615,004_160.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_160.JPG
+874a81f00089f482,004_161.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_161.JPG
+36b814cdaeca6551,004_162.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_162.JPG
+61ee62ff5d9e1c1a,004_163.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_163.JPG
+09849a19bbf6a1a9,004_164.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_164.JPG
+84a2d09eb9a404c7,004_165.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_165.JPG
+7d4ff1d4f32c7986,004_166.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_166.JPG
+4d60e02770f10e7e,004_167.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_167.JPG
+562000b3b2ffcd02,004_168.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_168.JPG
+a43eaf8f97146de6,004_169.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_169.JPG
+14dd75713f367028,004_17.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_17.JPG
+19349dc2a66bce22,004_170.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_170.JPG
+e7a306b88ba9abc2,004_171.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_171.JPG
+02ec6754eb44b62f,004_172.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_172.JPG
+2edcea234e6f8457,004_173.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_173.JPG
+a8924d298f7c8c3e,004_174.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_174.JPG
+9374b2e8ff584cf4,004_175.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_175.JPG
+0d5b891a723b47c3,004_176.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_176.JPG
+355d5cea7312d9a5,004_177.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_177.JPG
+a67874177c827c7e,004_178.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_178.JPG
+04331df7dacd8636,004_179.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_179.JPG
+b43f33f390e8b7c1,004_18.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_18.JPG
+3f7bc4cbb5714af5,004_180.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_180.JPG
+439d0ccf6ab52004,004_181.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_181.JPG
+54c2c8a5a7dc8e46,004_182.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_182.JPG
+dc77eede9f1d4564,004_183.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_183.JPG
+b18f73b7553527ab,004_184.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_184.JPG
+f664f0970c5a2cb5,004_185.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_185.JPG
+27db1590f41cabfd,004_186.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_186.JPG
+d7adf724c18b4ee0,004_187.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_187.JPG
+418e3d3e8c91bb29,004_188.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_188.JPG
+a8bcfa685830e1e3,004_189.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_189.JPG
+42bc21205d130b16,004_19.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_19.JPG
+9545afeec3835edb,004_190.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_190.JPG
+c804cfef6420ff23,004_191.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_191.JPG
+e5a3b0afb9cc0102,004_192.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_192.JPG
+2d8a19195b3da734,004_193.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_193.JPG
+af04d1741ebc3e13,004_194.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_194.JPG
+f69ce28452d9f060,004_195.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_195.JPG
+63a453d66a458f49,004_196.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_196.JPG
+a2cb397e8f56ca80,004_197.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_197.JPG
+8741b8727030f64b,004_198.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_198.JPG
+22893897b0484c3a,004_199.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_199.JPG
+6eb514c4623398e4,004_2.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_2.JPG
+54fbcb9088603595,004_20.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_20.JPG
+c94f4448be3f6bec,004_200.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_200.JPG
+83c7d942eb66f191,004_201.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_201.JPG
+7fe4b7f47c2cc3f5,004_202.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_202.JPG
+ccabc447b1808b26,004_203.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_203.JPG
+5c7fb9d231e34430,004_204.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_204.JPG
+7c1f3ba7659b8827,004_205.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_205.JPG
+2b52f6b8f82500bb,004_206.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_206.JPG
+03d4c62783ce7452,004_207.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_207.JPG
+258505149b459af1,004_208.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_208.JPG
+056ecb1dba6b71e9,004_209.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_209.JPG
+6c6254b02b96b488,004_21.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_21.JPG
+b1a276f50e749cb2,004_210.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_210.JPG
+50e877a768bf29d1,004_211.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_211.JPG
+dd3edb3cc72f0b8e,004_212.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_212.JPG
+f555ef5283ff6c0d,004_213.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_213.JPG
+af97d6a44c78e17e,004_214.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_214.JPG
+803c446fd1e05b39,004_215.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_215.JPG
+6a381b53f752a5c5,004_216.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_216.JPG
+b5b9ed9b6e245581,004_217.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_217.JPG
+9a5661f2cc070039,004_218.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_218.JPG
+6ee91a6142411f7f,004_219.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_219.JPG
+d84b9dc2e8cbae56,004_22.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_22.JPG
+f5fce9270e42db57,004_220.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_220.JPG
+214c08add3548562,004_221.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_221.JPG
+46ce71aaf139955e,004_222.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_222.JPG
+81f08d75a03f5e75,004_223.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_223.JPG
+7cafebc887dfd9f1,004_224.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_224.JPG
+ad03185fa38644fc,004_225.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_225.JPG
+b3e56b6700d805a3,004_226.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_226.JPG
+095d3df2535c82c4,004_227.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_227.JPG
+cf2c735736c30942,004_228.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_228.JPG
+1471a6eb93f07526,004_229.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_229.JPG
+a1cbef158293f58e,004_23.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_23.JPG
+77e50fb7ecbce8f2,004_230.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_230.JPG
+4878cb0666316fa8,004_231.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_231.JPG
+5036cf4d9470e800,004_232.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_232.JPG
+166f94e3893414f5,004_233.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_233.JPG
+682aede554327fae,004_234.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_234.JPG
+3474b648360f129d,004_235.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_235.JPG
+4a28f0079709efbc,004_236.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_236.JPG
+16dcf0ceec9e978e,004_237.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_237.JPG
+71f309942826c58f,004_238.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_238.JPG
+b47a9af195916aa5,004_239.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_239.JPG
+40bc29f2cad9745b,004_24.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_24.JPG
+abb78cb0f2186011,004_240.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_240.JPG
+7565451fa0db0a9e,004_241.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_241.JPG
+8460db0691895cb8,004_242.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_242.JPG
+518b621540aed82f,004_243.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_243.JPG
+4440fe6c3f64ccef,004_244.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_244.JPG
+777ac7d13f3699a0,004_245.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_245.JPG
+7577b3d018da44ad,004_246.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_246.JPG
+8b27d861c46e9332,004_247.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_247.JPG
+1f0047eaf7c3ed56,004_248.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_248.JPG
+38a4c7609ab1919a,004_249.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_249.JPG
+970e3d200683636f,004_25.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_25.JPG
+ac7f64c0d1bcfa1c,004_250.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_250.JPG
+492522caa2846b25,004_251.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_251.JPG
+d20ac7fdcc79932b,004_252.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_252.JPG
+11485a4cb20f294a,004_253.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_253.JPG
+59ab08b5de6bd8f7,004_254.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_254.JPG
+bd7ba9738b4bd008,004_255.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_255.JPG
+bb480bf7dbb1e109,004_256.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_256.JPG
+d89240f7eda1b6fc,004_257.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_257.JPG
+5d7205bf2422154d,004_258.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_258.JPG
+96944b6a792fc013,004_259.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_259.JPG
+8a85ccec19ff8a35,004_26.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_26.JPG
+ffe1d98c00d3048e,004_260.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_260.JPG
+8d643104551519a4,004_261.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_261.JPG
+2368a9a384b3cb77,004_262.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_262.JPG
+0b5925566dfb06ef,004_263.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_263.JPG
+e96e8183c925e717,004_264.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_264.JPG
+5c03ab30234eb83f,004_265.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_265.JPG
+921f2a3d7486cb00,004_266.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_266.JPG
+b5d0d1e2a815b631,004_267.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_267.JPG
+817cc13839449cca,004_268.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_268.JPG
+93e2631a42397ada,004_269.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_269.JPG
+6a621dd3b2ee053f,004_27.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_27.JPG
+84a400bd49b3e802,004_270.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_270.JPG
+4fffeb67c33b1f4e,004_271.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_271.JPG
+fcb52357023a73dd,004_272.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_272.JPG
+7ebc206ab5be38f7,004_273.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_273.JPG
+0caff1b9a05a7efd,004_274.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_274.JPG
+8da1fbcede7ba407,004_275.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_275.JPG
+55ae4abd16637c93,004_276.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_276.JPG
+00f8feb7db0aac59,004_277.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_277.JPG
+0b6b66703a73c911,004_278.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_278.JPG
+42a18ffe59e1c708,004_279.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_279.JPG
+9586c9713e2aa1b8,004_28.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_28.JPG
+f53f2376bc49ce0e,004_280.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_280.JPG
+1630e0076c55ed50,004_29.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_29.JPG
+5fab0a243fec785a,004_3.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_3.JPG
+1da45f4da2afccd5,004_30.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_30.JPG
+c5ba643e044eff8f,004_31.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_31.JPG
+c19f3dc5b250e8e3,004_32.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_32.JPG
+61038e3ecd94365b,004_33.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_33.JPG
+4a4ff506c7ddba5d,004_34.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_34.JPG
+555be1531c0aa020,004_35.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_35.JPG
+26af59bdcdcc6570,004_36.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_36.JPG
+ce29575e8fc1c497,004_37.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_37.JPG
+8daad7bb8098e96c,004_38.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_38.JPG
+749f36ef8881810b,004_39.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_39.JPG
+203c024dc05fcd6c,004_4.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_4.JPG
+9fe38925db49f75e,004_40.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_40.JPG
+f5a1205ec0246cfe,004_41.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_41.JPG
+a73a208eccae3936,004_42.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_42.JPG
+48a3e0e43953ae06,004_43.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_43.JPG
+555cdd71cc9c7680,004_44.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_44.JPG
+cd3bef56df427609,004_45.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_45.JPG
+28b5607218afe5af,004_46.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_46.JPG
+0698bcb76a8cf52f,004_47.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_47.JPG
+545742d58c956cfd,004_48.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_48.JPG
+6e7de5bb5082bee4,004_49.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_49.JPG
+c45669da4e1ef13f,004_5.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_5.JPG
+0c672253c135287e,004_50.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_50.JPG
+a9d43ca0e4291f42,004_51.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_51.JPG
+ec151283bf32fec8,004_52.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_52.JPG
+8bfb1eb742417cb9,004_53.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_53.JPG
+e9a929a59430681a,004_54.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_54.JPG
+827b126dcb4b0df2,004_55.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_55.JPG
+79280f34dd17ff14,004_56.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_56.JPG
+2dc76ed73c18117b,004_57.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_57.JPG
+e286575fad894de9,004_58.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_58.JPG
+16a32e7053cc609e,004_59.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_59.JPG
+995692be15231188,004_6.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_6.JPG
+b7dc25cc0ccd22ed,004_60.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_60.JPG
+b7c41b76ebec05a1,004_61.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_61.JPG
+d7cb57b4c47b8349,004_62.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_62.JPG
+afaeb2f0e03168cf,004_63.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_63.JPG
+883928889dd19b92,004_64.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_64.JPG
+2d2b5d5a2bb0e071,004_65.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_65.JPG
+061aeb1ee919a1a3,004_66.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_66.JPG
+d49630d51f330b7a,004_67.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_67.JPG
+fa1ac56f5e4028aa,004_68.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_68.JPG
+8a9a63a2e6c7f8d1,004_69.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_69.JPG
+88a66e693db4aaab,004_7.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_7.JPG
+346af77f029e0ae3,004_70.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_70.JPG
+02ad91582b8068ff,004_71.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_71.JPG
+ae8aa10349ee2aae,004_72.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_72.JPG
+86402a342b924575,004_73.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_73.JPG
+11c553bdc29be92a,004_74.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_74.JPG
+5f528f0185cdac37,004_75.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_75.JPG
+bd40de04038faf9f,004_76.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_76.JPG
+85ad5b7bc53e7d15,004_77.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_77.JPG
+02ebf8565c0588bd,004_78.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_78.JPG
+0769a15d477c3746,004_79.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_79.JPG
+7c9cfa5e86f25016,004_8.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_8.JPG
+8003a4068bab6fee,004_80.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_80.JPG
+074674f67a6493f1,004_81.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_81.JPG
+d454d1e926f28f72,004_82.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_82.JPG
+51f47618cdaa2881,004_83.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_83.JPG
+7efab425f1266153,004_84.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_84.JPG
+21631b45479816ad,004_85.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_85.JPG
+386681996c53b41c,004_86.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_86.JPG
+3ce7ea0187297c7e,004_87.jpg,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_87.jpg
+ea186eb801caedbe,004_88.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_88.JPG
+4f70bad501474158,004_89.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_89.JPG
+c8d882d719c2da4a,004_9.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_9.JPG
+5f234ad49c3b3dae,004_90.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_90.JPG
+6606d227d77e1301,004_91.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_91.JPG
+4cdf3ce0034a20fa,004_92.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_92.JPG
+aea021b89a8c7220,004_93.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_93.JPG
+0666bea3fe8ccf91,004_94.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_94.JPG
+154a2b950f5305e5,004_95.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_95.JPG
+dcdc46a02652a709,004_96.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_96.JPG
+5d15af2367aec67f,004_97.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_97.JPG
+9aacddb6a5501043,004_98.jpg,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_98.jpg
+bedc855ac55de375,004_99.JPG,Mestizos,3,1920,1280,3,1.5,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_99.JPG
