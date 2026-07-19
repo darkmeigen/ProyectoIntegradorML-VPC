@@ -1,0 +1,4 @@
+Descriptor,N. de Características,Formato,Tiempo promedio (ms),Costo computacional,Tipo de representación
+Hu Moments,7,float32,0.3925,Bajo,Forma / Geometria
+HOG,8100,float32,22.7492,Alto,Forma / Gradientes
+Spatial LBP (4x4),160,float32,10.8826,Medio,Textura

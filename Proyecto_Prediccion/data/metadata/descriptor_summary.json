@@ -1,0 +1,32 @@
+{
+    "ejecucion": {
+        "total_imagenes_catalogadas": 430,
+        "exitosas": 430,
+        "omitidas": 0,
+        "errores": 0,
+        "tiempo_total_segundos": 30.33
+    },
+    "descriptores": {
+        "hu": {
+            "features_count": 7,
+            "mean_ms": 0.3925,
+            "std_ms": 0.0983,
+            "min_ms": 0.1416,
+            "max_ms": 0.9904
+        },
+        "hog": {
+            "features_count": 8100,
+            "mean_ms": 22.7492,
+            "std_ms": 4.4093,
+            "min_ms": 7.9966,
+            "max_ms": 37.2962
+        },
+        "lbp": {
+            "features_count": 160,
+            "mean_ms": 10.8826,
+            "std_ms": 2.3292,
+            "min_ms": 4.595,
+            "max_ms": 16.4222
+        }
+    }
+}
