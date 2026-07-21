@@ -1,0 +1,18 @@
+{
+    "descriptor": "hu",
+    "classifier": "svm",
+    "best_cv_score": 0.330559461609664,
+    "best_params": {
+        "params": "{'scaler': RobustScaler(), 'sampler': PassthroughSampler(), 'classifier__tol': 0.001, 'classifier__shrinking': True, 'classifier__kernel': 'linear', 'classifier__class_weight': 'balanced', 'classifier__C': np.float64(1.0)}"
+    },
+    "search_time": "not_available",
+    "model_size_mb": 0.03178119659423828,
+    "stability": {
+        "f1_macro_mean": 0.2957721573612765,
+        "f1_macro_std": 0.06248385356431916,
+        "f1_macro_min": 0.1805194805194805,
+        "f1_macro_max": 0.4159359938307306,
+        "balanced_accuracy_mean": 0.41741758241758237,
+        "accuracy_mean": 0.3130783242258652
+    }
+}

@@ -1,0 +1,24 @@
+{
+    "hu": {
+        "status": "PASSED",
+        "issues": [],
+        "rows": 430,
+        "features": 7
+    },
+    "hog": {
+        "status": "PASSED",
+        "issues": [],
+        "rows": 430,
+        "features": 8100
+    },
+    "lbp": {
+        "status": "PASSED",
+        "issues": [],
+        "rows": 430,
+        "features": 160
+    },
+    "split": {
+        "status": "PASSED",
+        "issues": []
+    }
+}

@@ -1,0 +1,175 @@
+# Bitácora Módulo CNN: Clasificación Multiclase con Transferencia de Aprendizaje
+
+## FASE CNN-1: Validación y Split de Datos
+**Fecha:** 2026-07-18
+**Objetivo:** Crear la estructura base, validar datos y generar partición estratificada.
+
+### Archivos Creados
+- `src/machine/cnn/create_split.py`
+- `data/metadata/split.csv`
+- `docs/CNN.txt` (este archivo)
+
+### Archivos Modificados
+- `requirements.txt` (agregados tensorflow, scikit-learn, seaborn)
+
+### Decisiones Técnicas
+- **Arquitectura:** Se aprueba el uso de VGG16 (ImageNet) + GlobalAveragePooling2D en Keras/TensorFlow 2.x para reducir el riesgo de sobreajuste.
+- **Paths:** Se modificó la columna `relative_path` en el split para guardar una ruta relativa portátil (ej. `Mestizos/Mestizos/004_134.jpg`) y el pipeline reconstruye dinámicamente la ruta física usando `pathlib` (raíz del proyecto + `data/raw/` + `relative_path`).
+- **Semilla:** Se utilizó `seed=42`.
+- **Métricas añadidas al plan:** Balanced Accuracy, Especificidad por clase y matrices de confusión en CSV/PNG.
+- **Tamaño y Tiempos:** Los registros de consumo serán exactos tras la ejecución, sin prometer estimaciones a priori.
+
+### Resultados de la Ejecución
+Se generó el archivo `split.csv` estratificado al 70/15/15 validando exactamente 4 clases y sin solapamiento de `image_id`.
+
+**Distribución por clase y partición:**
+- **Afro-ecuadorians:** 35 (Train), 8 (Validation), 7 (Test)
+- **European descendants:** 35 (Train), 7 (Validation), 8 (Test)
+- **Indigenous:** 35 (Train), 7 (Validation), 8 (Test)
+- **Mestizos:** 196 (Train), 42 (Validation), 42 (Test)
+
+Se comprobó la existencia de TensorFlow 2.x y Keras como framework estándar para la futura Fase 2. Sin embargo, en el entorno host actual (Windows con Python 3.14) no es posible instalar TensorFlow. 
+El split se encuentra congelado y será reutilizado por el resto de modelos.
+
+### Requerimiento de Entorno GPU
+- **ADVERTENCIA:** Se ejecutó `check_gpu.py` pero falló debido a que TensorFlow no soporta Python 3.14. 
+- **Entorno Recomendado:** Para la **Fase CNN-2**, se requiere ejecutar el proyecto dentro de **WSL2** o un entorno con **Python 3.11 o 3.12**.
+
+### Validación de Integridad de Duplicados
+Se ejecutó explícitamente el script `validate_split_sha.py`:
+- Dado que el catálogo no contiene duplicados en esta versión, no hubo solapamiento. Si se agregan duplicados en el futuro, el script garantiza que se alerten o mantengan agrupados.
+
+## FASE CNN-2 y CNN-3: Pipeline, Arquitectura VGG16 y Entrenamiento
+**Fecha:** 2026-07-18
+**Objetivo:** Crear el Data Pipeline (`tf.data`), definir la arquitectura con VGG16 (Transfer Learning) y preparar el script de entrenamiento en dos etapas.
+
+### Archivos Creados
+- `src/machine/cnn/data_pipeline.py`: Pipeline optimizado con augmentación de datos (Flip, Rotation, Translation, Zoom) y preprocesamiento específico de VGG16.
+- `src/machine/cnn/model.py`: Modelo base VGG16 + `GlobalAveragePooling2D` + `Dense(128)` + Dropout(0.4) + Softmax(4).
+- `src/machine/cnn/train_cnn.py`: Orquestador de entrenamiento con pesos balanceados, EarlyStopping, ModelCheckpoint y ReduceLROnPlateau.
+
+### Ejecución (Prueba de 1 Época)
+El código está configurado y preparado para ejecutar una prueba rápida de validación de pipeline mediante el flag `--test_run`:
+```bash
+python src/machine/cnn/train_cnn.py --test_run
+```
+*(Nota: La ejecución de la prueba corta fue realizada exitosamente usando Python 3.11 sobre CPU en Windows de forma automatizada)*.
+
+**Resultados de Validación (1 Época) - 2026-07-18:**
+- **Entorno de Ejecución:** `Python 3.11.9` a través del entorno virtual interno `venv/Scripts/python.exe`.
+- **Dispositivo Utilizado:** CPU (TensorFlow no dispone de soporte GPU nativo en Windows desde v2.11).
+- **Batch Size:** 16 (Establecido para prevenir cuellos de botella en memoria).
+- **Métricas Finales de Época 1:** 
+  - `loss`: 3.3504
+  - `accuracy`: 0.1395 (13.95%)
+  - `val_loss`: 4.0003
+  - `val_accuracy`: 0.0781 (7.81%)
+- **Tiempo Total (1 época):** ~16 segundos en CPU.
+- **Modelos Guardados:** 
+  - `best_model_stage1.keras`
+  - `final_model.keras` y `final_model.h5`
+- **Gestión de Rutas:** El pipeline usa `pathlib` para componer `RAW_DIR / relative_path` garantizando portabilidad real, sin reconstrucciones de cadenas absolutas ajenas, y comprueba estrictamente que las 430 rutas existan físicamente antes de entrenar.
+
+**Estado:** Pipeline validado de principio a fin (End-to-End). Listo para CNN-4 y CNN-5. Entrenamiento final pendiente de aprobación académica y ética.
+
+## Limitaciones Éticas y Restricciones de Uso
+
+Este modelo tiene como objetivo inferir el **grupo étnico a partir de rostros**, un atributo personal altamente sensible. Por ende, aplican las siguientes reglas estrictas e inquebrantables:
+- Las etiquetas y clases predicen grupos étnicos y son de naturaleza sensible.
+- El modelo es **exclusivamente experimental y con fines puramente académicos**.
+- **No debe utilizarse** bajo ningún motivo para determinar la identidad étnica real de personas.
+- **No debe desplegarse** como servicio público, aplicación web, ni integrarse en una API de acceso general.
+- **No debe probarse** con fotografías personales externas al dataset (ej. `juan.jpeg` o similares).
+- Todo uso de este modelo debe ir acompañado de documentación transparente sobre los sesgos existentes, originados en particular por el desbalance intrínseco del dataset suministrado.
+
+## FASE CNN-4 y CNN-5: Entrenamiento Final y Evaluación
+**Fecha:** 2026-07-19
+**Objetivo:** Ejecutar el entrenamiento completo (Feature Extraction + Fine-Tuning) y evaluar sobre el conjunto de test congelado.
+
+### Resultados del Entrenamiento (CPU, Python 3.11)
+El entrenamiento constó de dos etapas utilizando `class_weights` para mitigar el desbalance:
+- **Etapa 1 (Feature Extraction - Solo Dense):** 18 épocas. Tiempo: 295.4s.
+- **Etapa 2 (Fine-Tuning - Bloque 5 descongelado):** 10 épocas. Tiempo: 197.9s.
+- **Tiempo total de entrenamiento:** ~508.5s.
+- **Tamaño del modelo final (.keras):** 111.0 MB.
+
+### Métricas Finales en Conjunto de Test (65 imágenes)
+- **Accuracy Global:** 38.46%
+- **Balanced Accuracy:** 55.51%
+- **F1 Macro:** 45.63%
+- **Especificidad por Clase:**
+  - Afro-ecuadorians: 98.28%
+  - European descendants: 78.95%
+  - Indigenous: 59.65%
+  - Mestizos: 82.61%
+- **Tiempo Promedio de Inferencia:** ~0.146 segundos por imagen.
+
+### Análisis y Sesgos Detectados
+El modelo sufre notoriamente del desbalance severo original de los datos. A pesar de emplear `class_weights`, transfer learning (VGG16 ImageNet) y data augmentation, el accuracy es bajo en test (38.46%).
+La especificidad en Afro-ecuatorianos es muy alta (98.28%) porque la red es extremadamente conservadora y rara vez predice esa clase (bajos Falsos Positivos pero sesgo marcado contra la clase minoritaria).
+
+Estos resultados confirman las limitaciones éticas y técnicas esperadas y documentadas: el dataset es numéricamente insuficiente y está fuertemente desbalanceado, lo cual propaga sesgos inherentes a las predicciones. Este modelo no es apto para uso real y queda estrictamente confinado al contexto académico y de diagnóstico de sesgos.
+
+## FASE CNN-6: Experimentos de Balanceo (Validation)
+**Fecha:** 2026-07-19
+**Objetivo:** Comparar el uso de Balanced Batches (Oversampling) y Focal Loss frente al Baseline (Class Weights) usando exclusivamente el conjunto de Validación.
+
+### 1. Experimento B: Balanced Batches
+- **Estrategia:** Oversampling con `tf.data.Dataset.sample_from_datasets` (pesos iguales). Dataset separado por clase con repetición y mezcla.
+- **Configuración:** Semilla 42, Batch Size 16, Steps por época 49 (784 ejemplos). CPU. Keras 2.21.
+- **Distribución de Muestras (1 época):** Afro-ecuadorians: ~23.6%, European: ~24.4%, Indigenous: ~24.6%, Mestizos: ~27.4%.
+- **Entrenamiento:** 20 épocas en etapa 1 (~700s), 10 épocas en etapa 2 (~435s). Mejor checkpoint: etapa 2.
+- **Métricas Validation:**
+  - F1 Macro: 58.89%
+  - Balanced Accuracy: 57.74%
+  - Precision / Recall por clase:
+    - Afro-ecuadorians: P=100.0%, R=100.0%
+    - European: P=40.0%, R=28.57%
+    - Indigenous: P=33.33%, R=14.28%
+    - Mestizos: P=77.08%, R=88.10%
+
+### 2. Experimento C: Focal Loss
+- **Estrategia:** `CategoricalFocalCrossentropy` usando etiquetas one-hot.
+- **Configuración:** Semilla 42. Gamma 2.0. Alpha Vector calculado de la inversa de la frecuencia en train (normalizado): `[0.3146, 0.3146, 0.3146, 0.0561]`. CPU.
+- **Entrenamiento:** 20 épocas en etapa 1 (~311s), 10 épocas en etapa 2 (~179s). Mejor checkpoint: etapa 2.
+- **Métricas Validation:**
+  - F1 Macro: 39.68%
+  - Balanced Accuracy: 46.43%
+  - Precision / Recall por clase:
+    - Afro-ecuadorians: P=66.67%, R=100.0%
+    - European: P=20.0%, R=42.86%
+    - Indigenous: P=0.0%, R=0.0%
+    - Mestizos: P=64.29%, R=42.86%
+
+### 3. Comparación y Selección Final (Validation)
+Reglas de decisión:
+1. Mayor F1 macro.
+2. Mayor Balanced Accuracy.
+3. Mayor recall mínimo.
+4. Menor diferencia de recall.
+5. Mayor precision macro.
+
+| Experiment       | F1 Macro | Balanced Acc | Min Recall | Recall Diff | Precision Macro |
+|------------------|----------|--------------|------------|-------------|-----------------|
+| Baseline         | 0.5050   | 0.6488       | 0.3095     | 0.6905      | 0.5520          |
+| Balanced Batches | 0.5889   | 0.5774       | 0.1429     | 0.8571      | 0.6260          |
+| Focal Loss       | 0.3968   | 0.4643       | 0.0000     | 1.0000      | 0.3774          |
+
+**Modelo Ganador:** Balanced Batches (Alcanza el mayor F1 Macro global de 58.89% en validación, superando el 50.50% del baseline). Se detiene el flujo antes de evaluar al ganador en Test.
+
+ 
+ = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = 
+ F A S E   F I N A L :   E V A L U A C I � N   S O B R E   T E S T   ( B a l a n c e d   B a t c h e s ) 
+ = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = 
+ A c l a r a c i � n :   E l   c o n j u n t o   T e s t   y a   h a b � a   s i d o   e v a l u a d o   p r e v i a m e n t e   c o n   l a   C N N   b a s e l i n e .   S i n   e m b a r g o ,   n o   s e   u t i l i z �   p a r a   s e l e c c i o n a r   e n t r e   B a s e l i n e ,   B a l a n c e d   B a t c h e s   y   F o c a l   L o s s .   B a l a n c e d   B a t c h e s   f u e   e l e g i d o   e x c l u s i v a m e n t e   m e d i a n t e   V a l i d a t i o n . 
+ 
+ M � t r i c a s   F i n a l e s   e n   T e s t   ( 6 5   i m � g e n e s ) : 
+ -   F 1   M a c r o   =   0 . 5 5 8 8 
+ -   B a l a n c e d   A c c u r a c y   =   0 . 6 0 2 6 
+ -   A c c u r a c y   =   0 . 6 9 2 3 
+ -   R e c a l l   M � n i m o   =   0 . 1 2 5 
+ -   T i e m p o   I n f e r e n c i a   =   ~ 3 . 4 8 s 
+ -   T a m a � o   d e l   M o d e l o   =   1 1 0 . 9 9   M B 
+ 
+ L a   C N N   B a l a n c e d   B a t c h e s   s u p e r �   c o n t u n d e n t e m e n t e   a   l o s   m o d e l o s   c l � s i c o s   e n   t o d a s   l a s   m � t r i c a s   d e   r e n d i m i e n t o   ( F 1   y   B a l a n c e d   A c c u r a c y ) ,   v a l i d a n d o   l a   c a p a c i d a d   d e l   D e e p   L e a r n i n g   p a r a   m a n e j a r   e l   d e s b a l a n c e   m e d i a n t e   e l   u s o   d e   B a t c h e s   B a l a n c e a d o s   g e n e r a d o s   i n t e r n a m e n t e .  
+ 

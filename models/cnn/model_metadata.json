@@ -1,0 +1,54 @@
+{
+    "arquitectura": "VGG16_TransferLearning",
+    "input_shape": [
+        224,
+        224,
+        3
+    ],
+    "preprocesamiento": "vgg16.preprocess_input",
+    "augmentation_en_train": true,
+    "clases": [
+        "Afro-ecuadorians",
+        "European descendants",
+        "Indigenous",
+        "Mestizos"
+    ],
+    "pesos_de_clase": {
+        "0": 2.15,
+        "1": 2.15,
+        "2": 2.15,
+        "3": 0.38392857142857145
+    },
+    "dispositivo": "CPU",
+    "python_version": "3.11.9",
+    "tf_version": "2.21.0",
+    "batch_size": 16,
+    "parametros_totales": 14780868,
+    "epocas_etapa1": 18,
+    "epocas_etapa2": 10,
+    "tiempos_segundos": {
+        "etapa1": 295.41268277168274,
+        "etapa2": 197.9058096408844,
+        "total": 508.5504333972931
+    },
+    "ram_usada_gb": 12.354747772216797,
+    "tamano_archivos_mb": {
+        "final_model.keras": 110.99701499938965,
+        "final_model.h5": 110.9846420288086
+    },
+    "metricas_finales_test": {
+        "accuracy": 0.38461538461538464,
+        "balanced_accuracy": 0.5550595238095238,
+        "precision_macro": 0.5,
+        "recall_macro": 0.5550595238095238,
+        "f1_macro": 0.4563492063492064,
+        "specificity_per_class": {
+            "0": 0.9827586206896551,
+            "1": 0.7894736842105263,
+            "2": 0.5964912280701754,
+            "3": 0.8260869565217391
+        },
+        "inference_time_avg_sec": 0.14634133118849535,
+        "total_inference_time_sec": 9.512186527252197
+    }
+}

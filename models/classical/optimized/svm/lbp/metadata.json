@@ -1,0 +1,18 @@
+{
+    "descriptor": "lbp",
+    "classifier": "svm",
+    "best_cv_score": 0.391994097475299,
+    "best_params": {
+        "params": "{'sampler': RandomOverSampler(random_state=42), 'norm': Normalizer(), 'classifier__tol': 0.0001, 'classifier__shrinking': True, 'classifier__kernel': 'linear', 'classifier__class_weight': None, 'classifier__C': np.float64(0.01)}"
+    },
+    "search_time": "not_available",
+    "model_size_mb": 0.6461305618286133,
+    "stability": {
+        "f1_macro_mean": 0.406141371753382,
+        "f1_macro_std": 0.06087138903676885,
+        "f1_macro_min": 0.2979323308270676,
+        "f1_macro_max": 0.5032925407925408,
+        "balanced_accuracy_mean": 0.4178327228327229,
+        "accuracy_mean": 0.5227686703096539
+    }
+}

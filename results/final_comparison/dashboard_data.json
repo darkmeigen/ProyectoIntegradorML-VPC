@@ -1,0 +1,35 @@
+{
+    "status": "Experimentaci\u00f3n finalizada; pendiente dashboard, informe y presentaci\u00f3n",
+    "models": [
+        {
+            "name": "CNN Balanced Batches",
+            "family": "Deep Learning",
+            "accuracy": 0.6923076923076923,
+            "balanced_accuracy": 0.6026785714285714,
+            "f1_macro": 0.5588765809354045,
+            "minimum_recall": 0.125,
+            "inference_time_s": 3.483738422393799,
+            "model_size_mb": 110.99701499938965
+        },
+        {
+            "name": "HOG + Random Forest",
+            "family": "Classical ML",
+            "accuracy": 0.6153846153846154,
+            "balanced_accuracy": 0.46279761904761907,
+            "f1_macro": 0.46112221112221113,
+            "minimum_recall": 0.125,
+            "inference_time_s": 0.013726949691772461,
+            "model_size_mb": 1.5843181610107422
+        },
+        {
+            "name": "LBP + SVM",
+            "family": "Classical ML",
+            "accuracy": 0.5692307692307692,
+            "balanced_accuracy": 0.47470238095238093,
+            "f1_macro": 0.46054852320675105,
+            "minimum_recall": 0.0,
+            "inference_time_s": 0.0020072460174560547,
+            "model_size_mb": 0.6461305618286133
+        }
+    ]
+}

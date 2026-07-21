@@ -1,0 +1,21 @@
+{
+    "experimento": "Balanced Batches",
+    "seed": 42,
+    "tf_version": "2.21.0",
+    "dispositivo": "CPU",
+    "batch_size": 16,
+    "steps_per_epoch": 49,
+    "arquitectura": "VGG16_TransferLearning",
+    "learning_rates": {
+        "etapa1": 0.0001,
+        "etapa2": 1e-05
+    },
+    "epocas_etapa1": 20,
+    "epocas_etapa2": 10,
+    "mejor_checkpoint": "C:\\Users\\juanf\\OneDrive\\Desktop\\ProyectoIntegradorML-VCP\\models\\cnn\\experiments\\balanced_batches\\best_model_finetuned.keras",
+    "tiempos_segundos": {
+        "etapa1": 700.769695520401,
+        "etapa2": 435.47385263442993,
+        "total": 1137.2985260486603
+    }
+}

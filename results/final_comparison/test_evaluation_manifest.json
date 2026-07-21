@@ -1,0 +1,51 @@
+{
+    "timestamp": "2026-07-20T10:33:53.549768",
+    "python_version": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "environment": {
+        "pandas": "3.0.3",
+        "joblib": "1.5.3"
+    },
+    "models": {
+        "cnn_balanced_batches": {
+            "path": "models\\cnn\\experiments\\balanced_batches\\best_model_finetuned.keras",
+            "exists": true,
+            "size_mb": 110.99701499938965,
+            "sha256": "2f3a0c9d50541deddf0ed142b38aa327cba41ca4ad0f5a31a76b9a13e3615dfa"
+        },
+        "svm_lbp": {
+            "path": "models\\classical\\optimized\\finalists\\svm_finalist.joblib",
+            "exists": true,
+            "size_mb": 0.6461305618286133,
+            "sha256": "4dff034a1ed0e4665ee279d617369a957ea4e7f3643f6f0f6990bd18c678e5f2",
+            "descriptor": "lbp"
+        },
+        "random_forest_hog": {
+            "path": "models\\classical\\optimized\\finalists\\random_forest_finalist.joblib",
+            "exists": true,
+            "size_mb": 1.5843181610107422,
+            "sha256": "570b4b9f355c0a21193fc10811239720f4aba28de8f2099c316dbef4873eb60c",
+            "descriptor": "hog"
+        }
+    },
+    "data_integrity": {
+        "test_images_in_train": 0,
+        "test_size_total": 65,
+        "test_distribution": {
+            "Mestizos": 42,
+            "European descendants": 8,
+            "Indigenous": 8,
+            "Afro-ecuadorians": 7
+        },
+        "classes_order": [
+            0,
+            1,
+            2,
+            3
+        ]
+    },
+    "guarantees": {
+        "no_fit_executed": true,
+        "models_loaded_from_disk": true,
+        "models_frozen": true
+    }
+}

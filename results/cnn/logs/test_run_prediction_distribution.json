@@ -1,0 +1,11 @@
+{
+    "total_predictions": 64,
+    "accuracy": 0.078125,
+    "predictions_by_class": {
+        "0": 1,
+        "1": 25,
+        "2": 36,
+        "3": 2
+    },
+    "most_predicted_class": 2
+}

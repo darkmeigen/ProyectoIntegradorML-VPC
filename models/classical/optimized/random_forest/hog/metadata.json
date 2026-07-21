@@ -1,0 +1,18 @@
+{
+    "descriptor": "hog",
+    "classifier": "random_forest",
+    "best_cv_score": 0.4371678468460719,
+    "best_params": {
+        "params": "{'selector__k': 512, 'sampler': PassthroughSampler(), 'classifier__n_estimators': 200, 'classifier__min_samples_split': 2, 'classifier__min_samples_leaf': 1, 'classifier__max_samples': None, 'classifier__max_features': 0.25, 'classifier__max_depth': None, 'classifier__criterion': 'log_loss', 'classifier__class_weight': 'balanced', 'classifier__bootstrap': True}"
+    },
+    "search_time": "not_available",
+    "model_size_mb": 1.5843181610107422,
+    "stability": {
+        "f1_macro_mean": 0.3783654036701473,
+        "f1_macro_std": 0.0720451856439476,
+        "f1_macro_min": 0.2956521739130435,
+        "f1_macro_max": 0.5559440559440559,
+        "balanced_accuracy_mean": 0.37486263736263736,
+        "accuracy_mean": 0.6247905282331512
+    }
+}

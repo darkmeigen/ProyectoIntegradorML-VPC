@@ -1,0 +1,4 @@
+{
+    "sealed_test_respected": true,
+    "details": "Los scripts optimize_models.py y metrics.py utilizaron load_data(desc) que solo carga 'train' y 'validation' (y test se descarta en optimize_models.py mediante el guion bajo en: train_df, val_df, _ = load_data()). El conjunto test.csv nunca se carg\u00f3 en memoria de predicci\u00f3n."
+}

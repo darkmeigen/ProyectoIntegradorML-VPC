@@ -1,0 +1,18 @@
+{
+    "descriptor": "lbp",
+    "classifier": "random_forest",
+    "best_cv_score": 0.3604701838819054,
+    "best_params": {
+        "params": "{'selector__k': 64, 'sampler': PassthroughSampler(), 'classifier__n_estimators': 1000, 'classifier__min_samples_split': 5, 'classifier__min_samples_leaf': 2, 'classifier__max_samples': 0.9, 'classifier__max_features': 'sqrt', 'classifier__max_depth': 15, 'classifier__criterion': 'log_loss', 'classifier__class_weight': 'balanced', 'classifier__bootstrap': True}"
+    },
+    "search_time": "not_available",
+    "model_size_mb": 7.690916061401367,
+    "stability": {
+        "f1_macro_mean": 0.3659560379394335,
+        "f1_macro_std": 0.0666895563974494,
+        "f1_macro_min": 0.2719886702444842,
+        "f1_macro_max": 0.4836654309545876,
+        "balanced_accuracy_mean": 0.3814239926739926,
+        "accuracy_mean": 0.6113114754098359
+    }
+}

@@ -1,0 +1,4 @@
+descriptor,num_features,constant_features,has_negative,note,l1_norm_mean,l2_norm_mean
+hu,7,0,True,Posible signed-log aplicado,,
+hog,8100,0,,Riesgo de alta dimensionalidad (8100 >> 301),,
+lbp,160,0,,No normalizado,15.999999996759302,2.127743699599277

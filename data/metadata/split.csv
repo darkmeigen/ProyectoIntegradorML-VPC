@@ -1,0 +1,431 @@
+image_id,relative_path,original_path,class_name,class_id,split
+d45cba4216acab51,Mestizos/Mestizos/004_134.jpg,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_134.jpg,Mestizos,3,train
+bd40de04038faf9f,Mestizos/Mestizos/004_76.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_76.JPG,Mestizos,3,train
+c6904a15aaeb03c2,European descendants/European descendants/002_50.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_50.JPG,European descendants,1,train
+6c6254b02b96b488,Mestizos/Mestizos/004_21.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_21.JPG,Mestizos,3,train
+fa5bccca29bb7146,Mestizos/Mestizos/004_14.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_14.JPG,Mestizos,3,train
+7c5f435c6b8a3008,European descendants/European descendants/002_25.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_25.JPG,European descendants,1,train
+d3244b962bcd72ad,European descendants/European descendants/002_2.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_2.JPG,European descendants,1,train
+22893897b0484c3a,Mestizos/Mestizos/004_199.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_199.JPG,Mestizos,3,train
+cc876d148d615fd4,Indigenous/Indigenous/001_26.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_26.JPG,Indigenous,2,train
+b1a276f50e749cb2,Mestizos/Mestizos/004_210.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_210.JPG,Mestizos,3,train
+f5a1205ec0246cfe,Mestizos/Mestizos/004_41.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_41.JPG,Mestizos,3,train
+ab731618beb2eb70,Indigenous/Indigenous/001_29.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_29.JPG,Indigenous,2,train
+0caff1b9a05a7efd,Mestizos/Mestizos/004_274.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_274.JPG,Mestizos,3,train
+a29c44514950e0bc,Indigenous/Indigenous/001_19.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_19.JPG,Indigenous,2,train
+49aa5cdb7d1cd61d,Mestizos/Mestizos/004_115.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_115.JPG,Mestizos,3,train
+3b107780edf13d26,Afro-ecuadorians/Afro-ecuadorians/003_24.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_24.JPG,Afro-ecuadorians,0,train
+5d15af2367aec67f,Mestizos/Mestizos/004_97.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_97.JPG,Mestizos,3,train
+5fab0a243fec785a,Mestizos/Mestizos/004_3.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_3.JPG,Mestizos,3,train
+4cc400db4f3c46dc,Mestizos/Mestizos/004_157.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_157.JPG,Mestizos,3,train
+5c03ab30234eb83f,Mestizos/Mestizos/004_265.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_265.JPG,Mestizos,3,train
+91791d680433da23,European descendants/European descendants/002_38.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_38.JPG,European descendants,1,train
+9a5661f2cc070039,Mestizos/Mestizos/004_218.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_218.JPG,Mestizos,3,train
+0ae4cc7798c7cfde,European descendants/European descendants/002_48.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_48.JPG,European descendants,1,train
+bb480bf7dbb1e109,Mestizos/Mestizos/004_256.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_256.JPG,Mestizos,3,train
+a5d9642f5524caca,Mestizos/Mestizos/004_112.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_112.JPG,Mestizos,3,train
+883928889dd19b92,Mestizos/Mestizos/004_64.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_64.JPG,Mestizos,3,train
+8daad7bb8098e96c,Mestizos/Mestizos/004_38.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_38.JPG,Mestizos,3,train
+358d65ba50ee492d,Indigenous/Indigenous/001_14.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_14.JPG,Indigenous,2,train
+45e2bc7924372047,Indigenous/Indigenous/001_28.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_28.JPG,Indigenous,2,train
+45c3094e0f965c7d,Afro-ecuadorians/Afro-ecuadorians/003_10.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_10.JPG,Afro-ecuadorians,0,train
+dcdc46a02652a709,Mestizos/Mestizos/004_96.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_96.JPG,Mestizos,3,train
+f69ce28452d9f060,Mestizos/Mestizos/004_195.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_195.JPG,Mestizos,3,train
+749f36ef8881810b,Mestizos/Mestizos/004_39.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_39.JPG,Mestizos,3,train
+c94f4448be3f6bec,Mestizos/Mestizos/004_200.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_200.JPG,Mestizos,3,train
+306e54eef48645b9,Indigenous/Indigenous/001_20.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_20.JPG,Indigenous,2,train
+a8bcfa685830e1e3,Mestizos/Mestizos/004_189.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_189.JPG,Mestizos,3,train
+7d158b7dfb8f7ad2,Indigenous/Indigenous/001_12.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_12.JPG,Indigenous,2,train
+64bcc32908ccbab1,Mestizos/Mestizos/004_111.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_111.JPG,Mestizos,3,train
+04331df7dacd8636,Mestizos/Mestizos/004_179.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_179.JPG,Mestizos,3,train
+a67874177c827c7e,Mestizos/Mestizos/004_178.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_178.JPG,Mestizos,3,train
+2de09fbdfcba341d,Mestizos/Mestizos/004_102.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_102.JPG,Mestizos,3,train
+7c1f3ba7659b8827,Mestizos/Mestizos/004_205.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_205.JPG,Mestizos,3,train
+4500e66cc7a636f1,European descendants/European descendants/002_45.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_45.JPG,European descendants,1,train
+061aeb1ee919a1a3,Mestizos/Mestizos/004_66.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_66.JPG,Mestizos,3,train
+0b6b66703a73c911,Mestizos/Mestizos/004_278.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_278.JPG,Mestizos,3,train
+995b6e835a1ac91b,European descendants/European descendants/002_29.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_29.JPG,European descendants,1,train
+20b4bb81350ae28b,European descendants/European descendants/002_13.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_13.JPG,European descendants,1,train
+1c2e0f308596b0c2,Afro-ecuadorians/Afro-ecuadorians/003_1.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_1.JPG,Afro-ecuadorians,0,train
+bedc855ac55de375,Mestizos/Mestizos/004_99.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_99.JPG,Mestizos,3,train
+4f70bad501474158,Mestizos/Mestizos/004_89.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_89.JPG,Mestizos,3,train
+16dcf0ceec9e978e,Mestizos/Mestizos/004_237.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_237.JPG,Mestizos,3,train
+4878cb0666316fa8,Mestizos/Mestizos/004_231.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_231.JPG,Mestizos,3,train
+5d7205bf2422154d,Mestizos/Mestizos/004_258.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_258.JPG,Mestizos,3,train
+649005b3ba326f6f,European descendants/European descendants/002_22.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_22.JPG,European descendants,1,train
+c6521dd30732bb34,Indigenous/Indigenous/001_41.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_41.JPG,Indigenous,2,train
+a26af754dcea54cc,Mestizos/Mestizos/004_13.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_13.JPG,Mestizos,3,train
+79a16dfc063c7c40,European descendants/European descendants/002_18.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_18.JPG,European descendants,1,train
+ccaefd9fc2518de2,Mestizos/Mestizos/004_153.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_153.JPG,Mestizos,3,train
+41a47b6123adc797,Mestizos/Mestizos/004_106.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_106.JPG,Mestizos,3,train
+c8d882d719c2da4a,Mestizos/Mestizos/004_9.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_9.JPG,Mestizos,3,train
+fe8375aa537c6119,Afro-ecuadorians/Afro-ecuadorians/003_20.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_20.JPG,Afro-ecuadorians,0,train
+2abb9615529a0f0a,Mestizos/Mestizos/004_1.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_1.JPG,Mestizos,3,train
+7d97d2b9e1bbe6f9,Mestizos/Mestizos/004_120.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_120.JPG,Mestizos,3,train
+96944b6a792fc013,Mestizos/Mestizos/004_259.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_259.JPG,Mestizos,3,train
+1f0047eaf7c3ed56,Mestizos/Mestizos/004_248.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_248.JPG,Mestizos,3,train
+11c553bdc29be92a,Mestizos/Mestizos/004_74.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_74.JPG,Mestizos,3,train
+b6c4cb3ddc008cee,Indigenous/Indigenous/001_33.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_33.JPG,Indigenous,2,train
+b43f33f390e8b7c1,Mestizos/Mestizos/004_18.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_18.JPG,Mestizos,3,train
+7b9b2e2c6154c8cc,Afro-ecuadorians/Afro-ecuadorians/003_12.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_12.JPG,Afro-ecuadorians,0,train
+5a05f2af1541a5f4,Afro-ecuadorians/Afro-ecuadorians/003_17.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_17.JPG,Afro-ecuadorians,0,train
+5f3fd17b965ca0f0,European descendants/European descendants/002_4.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_4.JPG,European descendants,1,train
+8741b8727030f64b,Mestizos/Mestizos/004_198.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_198.JPG,Mestizos,3,train
+cfbee245bba6af04,Afro-ecuadorians/Afro-ecuadorians/003_6.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_6.JPG,Afro-ecuadorians,0,train
+36b814cdaeca6551,Mestizos/Mestizos/004_162.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_162.JPG,Mestizos,3,train
+8eca19e66d446c76,Indigenous/Indigenous/001_5.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_5.JPG,Indigenous,2,train
+28b5607218afe5af,Mestizos/Mestizos/004_46.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_46.JPG,Mestizos,3,train
+777ac7d13f3699a0,Mestizos/Mestizos/004_245.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_245.JPG,Mestizos,3,train
+dc77eede9f1d4564,Mestizos/Mestizos/004_183.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_183.JPG,Mestizos,3,train
+970e3d200683636f,Mestizos/Mestizos/004_25.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_25.JPG,Mestizos,3,train
+827b126dcb4b0df2,Mestizos/Mestizos/004_55.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_55.JPG,Mestizos,3,train
+3f7bc4cbb5714af5,Mestizos/Mestizos/004_180.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_180.JPG,Mestizos,3,train
+d89240f7eda1b6fc,Mestizos/Mestizos/004_257.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_257.JPG,Mestizos,3,train
+405317cbc3e70a7e,Afro-ecuadorians/Afro-ecuadorians/003_2.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_2.JPG,Afro-ecuadorians,0,train
+f5fce9270e42db57,Mestizos/Mestizos/004_220.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_220.JPG,Mestizos,3,train
+fec5355384854f82,Mestizos/Mestizos/004_152.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_152.JPG,Mestizos,3,train
+9b5b63b6f3088673,Indigenous/Indigenous/001_30.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_30.JPG,Indigenous,2,train
+739e09e01ce0ec71,Afro-ecuadorians/Afro-ecuadorians/003_8.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_8.JPG,Afro-ecuadorians,0,train
+5e75e7d576e9a4a2,European descendants/European descendants/002_11.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_11.JPG,European descendants,1,train
+6baa233270465985,Mestizos/Mestizos/004_118.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_118.JPG,Mestizos,3,train
+a6b773cf03b2eddd,European descendants/European descendants/002_28.jpg,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_28.jpg,European descendants,1,train
+84a2d09eb9a404c7,Mestizos/Mestizos/004_165.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_165.JPG,Mestizos,3,train
+d7ef9d7f593a5de5,European descendants/European descendants/002_47.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_47.JPG,European descendants,1,train
+9545afeec3835edb,Mestizos/Mestizos/004_190.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_190.JPG,Mestizos,3,train
+81f08d75a03f5e75,Mestizos/Mestizos/004_223.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_223.JPG,Mestizos,3,train
+86a5d636aa74f8c9,Indigenous/Indigenous/001_25.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_25.JPG,Indigenous,2,train
+a98cda1d2e7ae175,Afro-ecuadorians/Afro-ecuadorians/003_37.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_37.JPG,Afro-ecuadorians,0,train
+4440fe6c3f64ccef,Mestizos/Mestizos/004_244.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_244.JPG,Mestizos,3,train
+c5ddad19b91d3b3d,Mestizos/Mestizos/004_113.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_113.JPG,Mestizos,3,train
+4fffeb67c33b1f4e,Mestizos/Mestizos/004_271.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_271.JPG,Mestizos,3,train
+958f090f614a380b,Indigenous/Indigenous/001_9.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_9.JPG,Indigenous,2,train
+ef4e586a36542fd7,Indigenous/Indigenous/001_3.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_3.JPG,Indigenous,2,train
+997667c29ff33d00,Afro-ecuadorians/Afro-ecuadorians/003_23.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_23.JPG,Afro-ecuadorians,0,train
+40bc29f2cad9745b,Mestizos/Mestizos/004_24.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_24.JPG,Mestizos,3,train
+16488ca2248efee7,Indigenous/Indigenous/001_22.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_22.JPG,Indigenous,2,train
+83c7d942eb66f191,Mestizos/Mestizos/004_201.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_201.JPG,Mestizos,3,train
+61038e3ecd94365b,Mestizos/Mestizos/004_33.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_33.JPG,Mestizos,3,train
+ae8aa10349ee2aae,Mestizos/Mestizos/004_72.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_72.JPG,Mestizos,3,train
+6fd1e6a9fa9a210e,Mestizos/Mestizos/004_137.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_137.JPG,Mestizos,3,train
+caeca4e2a283d4cd,Mestizos/Mestizos/004_142.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_142.JPG,Mestizos,3,train
+6eb514c4623398e4,Mestizos/Mestizos/004_2.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_2.JPG,Mestizos,3,train
+26af59bdcdcc6570,Mestizos/Mestizos/004_36.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_36.JPG,Mestizos,3,train
+74e137de81023a31,Indigenous/Indigenous/001_21.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_21.JPG,Indigenous,2,train
+4d60e02770f10e7e,Mestizos/Mestizos/004_167.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_167.JPG,Mestizos,3,train
+eab1a1d67c5b251b,European descendants/European descendants/002_20.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_20.JPG,European descendants,1,train
+16a32e7053cc609e,Mestizos/Mestizos/004_59.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_59.JPG,Mestizos,3,train
+bb0b0d3efcc64636,European descendants/European descendants/002_23.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_23.JPG,European descendants,1,train
+37febcc8642b8bca,Mestizos/Mestizos/004_121.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_121.JPG,Mestizos,3,train
+83c929466c8b552f,Afro-ecuadorians/Afro-ecuadorians/003_36.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_36.JPG,Afro-ecuadorians,0,train
+363829ece529339e,European descendants/European descendants/002_43.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_43.JPG,European descendants,1,train
+7565451fa0db0a9e,Mestizos/Mestizos/004_241.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_241.JPG,Mestizos,3,train
+02ec6754eb44b62f,Mestizos/Mestizos/004_172.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_172.JPG,Mestizos,3,train
+4614b37b9f32dd8f,European descendants/European descendants/002_1.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_1.JPG,European descendants,1,train
+817cc13839449cca,Mestizos/Mestizos/004_268.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_268.JPG,Mestizos,3,train
+2221b954ff7d4fb6,Indigenous/Indigenous/001_10.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_10.JPG,Indigenous,2,train
+b47a9af195916aa5,Mestizos/Mestizos/004_239.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_239.JPG,Mestizos,3,train
+aea89244186d44da,Mestizos/Mestizos/004_107.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_107.JPG,Mestizos,3,train
+ccabc447b1808b26,Mestizos/Mestizos/004_203.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_203.JPG,Mestizos,3,train
+a9d43ca0e4291f42,Mestizos/Mestizos/004_51.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_51.JPG,Mestizos,3,train
+6606d227d77e1301,Mestizos/Mestizos/004_91.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_91.JPG,Mestizos,3,train
+ce29575e8fc1c497,Mestizos/Mestizos/004_37.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_37.JPG,Mestizos,3,train
+7ebc206ab5be38f7,Mestizos/Mestizos/004_273.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_273.JPG,Mestizos,3,train
+57e4ada6c6e5cc1f,Afro-ecuadorians/Afro-ecuadorians/003_25.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_25.JPG,Afro-ecuadorians,0,train
+f625bc35093ecd9c,Mestizos/Mestizos/004_148.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_148.JPG,Mestizos,3,train
+bfba20e23203848e,Afro-ecuadorians/Afro-ecuadorians/003_5.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_5.JPG,Afro-ecuadorians,0,train
+15b1f7203b57db4f,Afro-ecuadorians/Afro-ecuadorians/003_33.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_33.JPG,Afro-ecuadorians,0,train
+166f94e3893414f5,Mestizos/Mestizos/004_233.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_233.JPG,Mestizos,3,train
+fa8323f0008808a6,Mestizos/Mestizos/004_141.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_141.JPG,Mestizos,3,train
+439d0ccf6ab52004,Mestizos/Mestizos/004_181.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_181.JPG,Mestizos,3,train
+5e15abed9cff3b65,Mestizos/Mestizos/004_103.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_103.JPG,Mestizos,3,train
+5036cf4d9470e800,Mestizos/Mestizos/004_232.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_232.JPG,Mestizos,3,train
+54c2c8a5a7dc8e46,Mestizos/Mestizos/004_182.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_182.JPG,Mestizos,3,train
+19349dc2a66bce22,Mestizos/Mestizos/004_170.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_170.JPG,Mestizos,3,train
+01c35c8c9590839a,European descendants/European descendants/002_3.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_3.JPG,European descendants,1,train
+7fc495284635b128,Mestizos/Mestizos/004_15.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_15.JPG,Mestizos,3,train
+cd3bef56df427609,Mestizos/Mestizos/004_45.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_45.JPG,Mestizos,3,train
+1daf24d0c73fabaa,European descendants/European descendants/002_30.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_30.JPG,European descendants,1,train
+afaeb2f0e03168cf,Mestizos/Mestizos/004_63.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_63.JPG,Mestizos,3,train
+490bf6d15d670b44,European descendants/European descendants/002_39.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_39.JPG,European descendants,1,train
+21631b45479816ad,Mestizos/Mestizos/004_85.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_85.JPG,Mestizos,3,train
+c0bae369e2733627,Afro-ecuadorians/Afro-ecuadorians/003_38.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_38.JPG,Afro-ecuadorians,0,train
+deb624c019e950ad,Mestizos/Mestizos/004_127.jpg,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_127.jpg,Mestizos,3,train
+8a85ccec19ff8a35,Mestizos/Mestizos/004_26.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_26.JPG,Mestizos,3,train
+a8924d298f7c8c3e,Mestizos/Mestizos/004_174.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_174.JPG,Mestizos,3,train
+cf2c735736c30942,Mestizos/Mestizos/004_228.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_228.JPG,Mestizos,3,train
+b944a7caa73347f0,Mestizos/Mestizos/004_108.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_108.JPG,Mestizos,3,train
+1062d646c5f99d35,Mestizos/Mestizos/004_126.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_126.JPG,Mestizos,3,train
+4513c6f26a47270c,Indigenous/Indigenous/001_18.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_18.JPG,Indigenous,2,train
+7bc84d3d62bf6956,European descendants/European descendants/002_31.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_31.JPG,European descendants,1,train
+72e0686f0fbf1827,Mestizos/Mestizos/004_128.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_128.JPG,Mestizos,3,train
+310ec117b4f1c8bd,Afro-ecuadorians/Afro-ecuadorians/003_34.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_34.JPG,Afro-ecuadorians,0,train
+d6004eb68097b033,Afro-ecuadorians/Afro-ecuadorians/003_39.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_39.JPG,Afro-ecuadorians,0,train
+27db1590f41cabfd,Mestizos/Mestizos/004_186.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_186.JPG,Mestizos,3,train
+59ab08b5de6bd8f7,Mestizos/Mestizos/004_254.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_254.JPG,Mestizos,3,train
+d84b9dc2e8cbae56,Mestizos/Mestizos/004_22.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_22.JPG,Mestizos,3,train
+c5ba643e044eff8f,Mestizos/Mestizos/004_31.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_31.JPG,Mestizos,3,train
+1dc26dfc39919f09,Afro-ecuadorians/Afro-ecuadorians/003_7.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_7.JPG,Afro-ecuadorians,0,train
+386681996c53b41c,Mestizos/Mestizos/004_86.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_86.JPG,Mestizos,3,train
+682aede554327fae,Mestizos/Mestizos/004_234.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_234.JPG,Mestizos,3,train
+09849a19bbf6a1a9,Mestizos/Mestizos/004_164.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_164.JPG,Mestizos,3,train
+a73a208eccae3936,Mestizos/Mestizos/004_42.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_42.JPG,Mestizos,3,train
+3f804f2c8f25ac36,European descendants/European descendants/002_46.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_46.JPG,European descendants,1,train
+9586c9713e2aa1b8,Mestizos/Mestizos/004_28.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_28.JPG,Mestizos,3,train
+a6fc24c0e60ffa84,Afro-ecuadorians/Afro-ecuadorians/003_47.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_47.JPG,Afro-ecuadorians,0,train
+32eedba07a008190,Afro-ecuadorians/Afro-ecuadorians/003_14.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_14.JPG,Afro-ecuadorians,0,train
+ad03185fa38644fc,Mestizos/Mestizos/004_225.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_225.JPG,Mestizos,3,train
+4a4ff506c7ddba5d,Mestizos/Mestizos/004_34.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_34.JPG,Mestizos,3,train
+7cafebc887dfd9f1,Mestizos/Mestizos/004_224.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_224.JPG,Mestizos,3,train
+ee718269323c1b8c,Afro-ecuadorians/Afro-ecuadorians/003_43.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_43.JPG,Afro-ecuadorians,0,train
+2edcea234e6f8457,Mestizos/Mestizos/004_173.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_173.JPG,Mestizos,3,train
+eaaaf1737e5d9e0a,Mestizos/Mestizos/004_156.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_156.JPG,Mestizos,3,train
+d724be879ec29407,European descendants/European descendants/002_44.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_44.JPG,European descendants,1,train
+d454d1e926f28f72,Mestizos/Mestizos/004_82.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_82.JPG,Mestizos,3,train
+6432103f172feb87,Mestizos/Mestizos/004_114.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_114.JPG,Mestizos,3,train
+7d4ff1d4f32c7986,Mestizos/Mestizos/004_166.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_166.JPG,Mestizos,3,train
+74f64ef08db3f0ce,European descendants/European descendants/002_36.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_36.JPG,European descendants,1,train
+a6f70704b92645e7,Indigenous/Indigenous/001_43.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_43.JPG,Indigenous,2,train
+9aacddb6a5501043,Mestizos/Mestizos/004_98.jpg,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_98.jpg,Mestizos,3,train
+b5b9ed9b6e245581,Mestizos/Mestizos/004_217.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_217.JPG,Mestizos,3,train
+a2cb397e8f56ca80,Mestizos/Mestizos/004_197.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_197.JPG,Mestizos,3,train
+2368a9a384b3cb77,Mestizos/Mestizos/004_262.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_262.JPG,Mestizos,3,train
+b2df75c83fc96a85,Mestizos/Mestizos/004_155.jpg,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_155.jpg,Mestizos,3,train
+1163f13eb9aed862,Afro-ecuadorians/Afro-ecuadorians/003_18.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_18.JPG,Afro-ecuadorians,0,train
+2bce5f5daab1e5cf,Mestizos/Mestizos/004_143.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_143.JPG,Mestizos,3,train
+61ee62ff5d9e1c1a,Mestizos/Mestizos/004_163.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_163.JPG,Mestizos,3,train
+bceadbf5d4036117,Mestizos/Mestizos/004_116.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_116.JPG,Mestizos,3,train
+51a5695163156515,Indigenous/Indigenous/001_36.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_36.JPG,Indigenous,2,train
+7c9cfa5e86f25016,Mestizos/Mestizos/004_8.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_8.JPG,Mestizos,3,train
+874a81f00089f482,Mestizos/Mestizos/004_161.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_161.JPG,Mestizos,3,train
+b18f73b7553527ab,Mestizos/Mestizos/004_184.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_184.JPG,Mestizos,3,train
+14dd75713f367028,Mestizos/Mestizos/004_17.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_17.JPG,Mestizos,3,train
+73464981bb2865ed,Indigenous/Indigenous/001_50.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_50.JPG,Indigenous,2,train
+84a400bd49b3e802,Mestizos/Mestizos/004_270.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_270.JPG,Mestizos,3,train
+562000b3b2ffcd02,Mestizos/Mestizos/004_168.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_168.JPG,Mestizos,3,train
+d9ae300d2f3093c0,Mestizos/Mestizos/004_101.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_101.JPG,Mestizos,3,train
+a1cbef158293f58e,Mestizos/Mestizos/004_23.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_23.JPG,Mestizos,3,train
+8bfb1eb742417cb9,Mestizos/Mestizos/004_53.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_53.JPG,Mestizos,3,train
+472c7b63caa37ccb,Indigenous/Indigenous/001_38.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_38.JPG,Indigenous,2,train
+fb172e4216117861,Afro-ecuadorians/Afro-ecuadorians/003_32.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_32.JPG,Afro-ecuadorians,0,train
+d5a397d6c323d4cc,Indigenous/Indigenous/001_6.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_6.JPG,Indigenous,2,train
+df9ad0202ae4cf67,Indigenous/Indigenous/001_27.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_27.JPG,Indigenous,2,train
+59f49e9917c8f72e,Afro-ecuadorians/Afro-ecuadorians/003_29.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_29.JPG,Afro-ecuadorians,0,train
+c45669da4e1ef13f,Mestizos/Mestizos/004_5.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_5.JPG,Mestizos,3,train
+2350c377268ed7fa,European descendants/European descendants/002_26.jpg,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_26.jpg,European descendants,1,train
+23cf7b08edfedeb8,Indigenous/Indigenous/001_1.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_1.JPG,Indigenous,2,train
+8a9a63a2e6c7f8d1,Mestizos/Mestizos/004_69.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_69.JPG,Mestizos,3,train
+1da45f4da2afccd5,Mestizos/Mestizos/004_30.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_30.JPG,Mestizos,3,train
+873ce9942f55fc0b,Afro-ecuadorians/Afro-ecuadorians/003_4.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_4.JPG,Afro-ecuadorians,0,train
+e801302fa65c3fe4,European descendants/European descendants/002_19.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_19.JPG,European descendants,1,train
+5da450cb6224aaf4,European descendants/European descendants/002_5.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_5.JPG,European descendants,1,train
+eb4757c09bd37cee,Indigenous/Indigenous/001_49.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_49.JPG,Indigenous,2,train
+ac7f64c0d1bcfa1c,Mestizos/Mestizos/004_250.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_250.JPG,Mestizos,3,train
+8da1fbcede7ba407,Mestizos/Mestizos/004_275.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_275.JPG,Mestizos,3,train
+ac5179d881fef3d5,European descendants/European descendants/002_42.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_42.JPG,European descendants,1,train
+d332b4a5d6c6fc5d,European descendants/European descendants/002_8.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_8.JPG,European descendants,1,train
+61a8fb1f1b0fd4e1,Afro-ecuadorians/Afro-ecuadorians/003_13.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_13.JPG,Afro-ecuadorians,0,train
+986e99bab096819f,Indigenous/Indigenous/001_11.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_11.JPG,Indigenous,2,train
+af04d1741ebc3e13,Mestizos/Mestizos/004_194.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_194.JPG,Mestizos,3,train
+30baa45f417da394,Mestizos/Mestizos/004_119.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_119.JPG,Mestizos,3,train
+518b621540aed82f,Mestizos/Mestizos/004_243.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_243.JPG,Mestizos,3,train
+154a2b950f5305e5,Mestizos/Mestizos/004_95.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_95.JPG,Mestizos,3,train
+effa7cca2c545750,Afro-ecuadorians/Afro-ecuadorians/003_42.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_42.JPG,Afro-ecuadorians,0,train
+8200dfd0d25553d2,Mestizos/Mestizos/004_149.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_149.JPG,Mestizos,3,train
+46ce71aaf139955e,Mestizos/Mestizos/004_222.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_222.JPG,Mestizos,3,train
+5f234ad49c3b3dae,Mestizos/Mestizos/004_90.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_90.JPG,Mestizos,3,train
+0698bcb76a8cf52f,Mestizos/Mestizos/004_47.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_47.JPG,Mestizos,3,train
+2842f1b1d9f5e3dc,Mestizos/Mestizos/004_110.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_110.JPG,Mestizos,3,train
+56d44bb5e1846f0d,Indigenous/Indigenous/001_48.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_48.JPG,Indigenous,2,train
+3ce7ea0187297c7e,Mestizos/Mestizos/004_87.jpg,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_87.jpg,Mestizos,3,train
+38a4c7609ab1919a,Mestizos/Mestizos/004_249.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_249.JPG,Mestizos,3,train
+258505149b459af1,Mestizos/Mestizos/004_208.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_208.JPG,Mestizos,3,train
+16bab9cbf4e76b56,Mestizos/Mestizos/004_136.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_136.JPG,Mestizos,3,train
+4cdf3ce0034a20fa,Mestizos/Mestizos/004_92.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_92.JPG,Mestizos,3,train
+8aa20b197b9fa357,Afro-ecuadorians/Afro-ecuadorians/003_45.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_45.JPG,Afro-ecuadorians,0,train
+6c99d85d4356b990,Indigenous/Indigenous/001_23.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_23.JPG,Indigenous,2,train
+f2f50c87960334b8,Afro-ecuadorians/Afro-ecuadorians/003_40.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_40.JPG,Afro-ecuadorians,0,train
+5ad42932e72f3e46,Afro-ecuadorians/Afro-ecuadorians/003_15.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_15.JPG,Afro-ecuadorians,0,train
+64d5a830fda6d222,Afro-ecuadorians/Afro-ecuadorians/003_50.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_50.JPG,Afro-ecuadorians,0,train
+b7c41b76ebec05a1,Mestizos/Mestizos/004_61.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_61.JPG,Mestizos,3,train
+418e3d3e8c91bb29,Mestizos/Mestizos/004_188.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_188.JPG,Mestizos,3,train
+995692be15231188,Mestizos/Mestizos/004_6.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_6.JPG,Mestizos,3,train
+85ad5b7bc53e7d15,Mestizos/Mestizos/004_77.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_77.JPG,Mestizos,3,train
+7577b3d018da44ad,Mestizos/Mestizos/004_246.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_246.JPG,Mestizos,3,train
+dd3edb3cc72f0b8e,Mestizos/Mestizos/004_212.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_212.JPG,Mestizos,3,train
+afc74ab5af6a4d8d,Mestizos/Mestizos/004_129.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_129.JPG,Mestizos,3,train
+66512ca95aa191b7,Mestizos/Mestizos/004_131.jpg,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_131.jpg,Mestizos,3,train
+b3e56b6700d805a3,Mestizos/Mestizos/004_226.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_226.JPG,Mestizos,3,train
+827b9f87a1d870dd,Mestizos/Mestizos/004_105.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_105.JPG,Mestizos,3,train
+7f3edc668cde7f0b,Mestizos/Mestizos/004_140.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_140.JPG,Mestizos,3,train
+555cdd71cc9c7680,Mestizos/Mestizos/004_44.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_44.JPG,Mestizos,3,train
+074674f67a6493f1,Mestizos/Mestizos/004_81.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_81.JPG,Mestizos,3,train
+fd4465126782192a,Afro-ecuadorians/Afro-ecuadorians/003_27.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_27.JPG,Afro-ecuadorians,0,train
+bd7ba9738b4bd008,Mestizos/Mestizos/004_255.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_255.JPG,Mestizos,3,train
+39039326a764aa0d,Afro-ecuadorians/Afro-ecuadorians/003_31.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_31.JPG,Afro-ecuadorians,0,train
+cf6e707bb561757c,Mestizos/Mestizos/004_122.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_122.JPG,Mestizos,3,train
+2b52f6b8f82500bb,Mestizos/Mestizos/004_206.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_206.JPG,Mestizos,3,train
+8c65e7167357f375,Indigenous/Indigenous/001_42.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_42.JPG,Indigenous,2,train
+56eed79e5a979b84,European descendants/European descendants/002_6.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_6.JPG,European descendants,1,train
+fcb52357023a73dd,Mestizos/Mestizos/004_272.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_272.JPG,Mestizos,3,train
+7efab425f1266153,Mestizos/Mestizos/004_84.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_84.JPG,Mestizos,3,train
+4a28f0079709efbc,Mestizos/Mestizos/004_236.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_236.JPG,Mestizos,3,train
+7bb3d7f58e3b1860,Indigenous/Indigenous/001_32.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_32.JPG,Indigenous,2,train
+a62db90c5d5c6091,European descendants/European descendants/002_37.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_37.JPG,European descendants,1,train
+51f47618cdaa2881,Mestizos/Mestizos/004_83.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_83.JPG,Mestizos,3,train
+55ae4abd16637c93,Mestizos/Mestizos/004_276.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_276.JPG,Mestizos,3,train
+536f3097d2ea0170,Mestizos/Mestizos/004_150.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_150.JPG,Mestizos,3,train
+a9928d1d52bde3aa,Indigenous/Indigenous/001_45.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_45.JPG,Indigenous,2,train
+346af77f029e0ae3,Mestizos/Mestizos/004_70.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_70.JPG,Mestizos,3,train
+a43eaf8f97146de6,Mestizos/Mestizos/004_169.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_169.JPG,Mestizos,3,train
+1a04610d25c173f8,Indigenous/Indigenous/001_35.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_35.JPG,Indigenous,2,train
+86402a342b924575,Mestizos/Mestizos/004_73.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_73.JPG,Mestizos,3,train
+b7dc25cc0ccd22ed,Mestizos/Mestizos/004_60.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_60.JPG,Mestizos,3,train
+4683b36b3075ddac,European descendants/European descendants/002_35.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_35.JPG,European descendants,1,train
+9374b2e8ff584cf4,Mestizos/Mestizos/004_175.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_175.JPG,Mestizos,3,train
+b1b8ede2ff79c785,Mestizos/Mestizos/004_159.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_159.JPG,Mestizos,3,train
+e2445eb0ab7913d9,Mestizos/Mestizos/004_104.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_104.JPG,Mestizos,3,train
+abb78cb0f2186011,Mestizos/Mestizos/004_240.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_240.JPG,Mestizos,3,train
+9189d1998e68d88f,Indigenous/Indigenous/001_31.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_31.JPG,Indigenous,2,train
+52a73476ae8c96c9,European descendants/European descendants/002_9.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_9.JPG,European descendants,1,train
+2d8a19195b3da734,Mestizos/Mestizos/004_193.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_193.JPG,Mestizos,3,train
+f53f2376bc49ce0e,Mestizos/Mestizos/004_280.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_280.JPG,Mestizos,3,train
+9ef3000454a0c035,Indigenous/Indigenous/001_37.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_37.JPG,Indigenous,2,train
+203c024dc05fcd6c,Mestizos/Mestizos/004_4.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_4.JPG,Mestizos,3,train
+e47f2412ec46c291,Mestizos/Mestizos/004_117.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_117.JPG,Mestizos,3,train
+b3a58245840d84c6,Afro-ecuadorians/Afro-ecuadorians/003_21.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_21.JPG,Afro-ecuadorians,0,train
+93e2631a42397ada,Mestizos/Mestizos/004_269.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_269.JPG,Mestizos,3,train
+4ec35c47f4bcc4f8,European descendants/European descendants/002_33.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_33.JPG,European descendants,1,train
+8d643104551519a4,Mestizos/Mestizos/004_261.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_261.JPG,Mestizos,3,train
+fa1ac56f5e4028aa,Mestizos/Mestizos/004_68.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_68.JPG,Mestizos,3,train
+e5a3b0afb9cc0102,Mestizos/Mestizos/004_192.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_192.JPG,Mestizos,3,train
+448606a01609c44f,Mestizos/Mestizos/004_135.jpg,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_135.jpg,Mestizos,3,train
+8684cf56a44045ac,Mestizos/Mestizos/004_125.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_125.JPG,Mestizos,3,train
+88a66e693db4aaab,Mestizos/Mestizos/004_7.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_7.JPG,Mestizos,3,validation
+7d1ca0e304ff96e8,Mestizos/Mestizos/004_158.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_158.JPG,Mestizos,3,validation
+e7a306b88ba9abc2,Mestizos/Mestizos/004_171.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_171.JPG,Mestizos,3,validation
+4ae4103b176c78a1,Mestizos/Mestizos/004_154.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_154.JPG,Mestizos,3,validation
+c353fe6c71ed2fa7,Indigenous/Indigenous/001_40.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_40.JPG,Indigenous,2,validation
+8003a4068bab6fee,Mestizos/Mestizos/004_80.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_80.JPG,Mestizos,3,validation
+703207c776990e89,Mestizos/Mestizos/004_16.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_16.JPG,Mestizos,3,validation
+50c4ed5fffbc2a01,Indigenous/Indigenous/001_15.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_15.JPG,Indigenous,2,validation
+cdd487a2fc58e18b,Indigenous/Indigenous/001_39.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_39.JPG,Indigenous,2,validation
+0b5925566dfb06ef,Mestizos/Mestizos/004_263.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_263.JPG,Mestizos,3,validation
+e0987cffdc82bed0,Indigenous/Indigenous/001_2.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_2.JPG,Indigenous,2,validation
+921f2a3d7486cb00,Mestizos/Mestizos/004_266.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_266.JPG,Mestizos,3,validation
+8a22c7c7d9bd10d9,Afro-ecuadorians/Afro-ecuadorians/003_41.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_41.JPG,Afro-ecuadorians,0,validation
+3474b648360f129d,Mestizos/Mestizos/004_235.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_235.JPG,Mestizos,3,validation
+f664f0970c5a2cb5,Mestizos/Mestizos/004_185.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_185.JPG,Mestizos,3,validation
+803c446fd1e05b39,Mestizos/Mestizos/004_215.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_215.JPG,Mestizos,3,validation
+214c08add3548562,Mestizos/Mestizos/004_221.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_221.JPG,Mestizos,3,validation
+d35f1685553f8952,Mestizos/Mestizos/004_123.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_123.JPG,Mestizos,3,validation
+48a3e0e43953ae06,Mestizos/Mestizos/004_43.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_43.JPG,Mestizos,3,validation
+c804cfef6420ff23,Mestizos/Mestizos/004_191.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_191.JPG,Mestizos,3,validation
+4f5f2d308fabbf6c,Mestizos/Mestizos/004_100.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_100.JPG,Mestizos,3,validation
+df9d48b6370d9ee1,European descendants/European descendants/002_34.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_34.JPG,European descendants,1,validation
+22199e68c4fe65f6,Indigenous/Indigenous/001_34.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_34.JPG,Indigenous,2,validation
+095d3df2535c82c4,Mestizos/Mestizos/004_227.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_227.JPG,Mestizos,3,validation
+eb27e1920fa36dca,European descendants/European descendants/002_15.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_15.JPG,European descendants,1,validation
+466eca5ad91866df,Afro-ecuadorians/Afro-ecuadorians/003_46.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_46.JPG,Afro-ecuadorians,0,validation
+4f2481d822dc63bc,Indigenous/Indigenous/001_24.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_24.JPG,Indigenous,2,validation
+42bc21205d130b16,Mestizos/Mestizos/004_19.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_19.JPG,Mestizos,3,validation
+8b27d861c46e9332,Mestizos/Mestizos/004_247.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_247.JPG,Mestizos,3,validation
+07e51577501bb68a,European descendants/European descendants/002_10.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_10.JPG,European descendants,1,validation
+1f65c8714b3febab,Afro-ecuadorians/Afro-ecuadorians/003_44.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_44.JPG,Afro-ecuadorians,0,validation
+2147ce2eb1afee19,Mestizos/Mestizos/004_130.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_130.JPG,Mestizos,3,validation
+a3353cecc34d2555,Indigenous/Indigenous/001_7.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_7.JPG,Indigenous,2,validation
+2d632793b20472e3,Afro-ecuadorians/Afro-ecuadorians/003_28.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_28.JPG,Afro-ecuadorians,0,validation
+42a18ffe59e1c708,Mestizos/Mestizos/004_279.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_279.JPG,Mestizos,3,validation
+0e7c4c1924768d9a,Mestizos/Mestizos/004_138.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_138.JPG,Mestizos,3,validation
+355d5cea7312d9a5,Mestizos/Mestizos/004_177.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_177.JPG,Mestizos,3,validation
+e96e8183c925e717,Mestizos/Mestizos/004_264.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_264.JPG,Mestizos,3,validation
+94f6d8ba09a90329,Mestizos/Mestizos/004_10.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_10.JPG,Mestizos,3,validation
+d7cb57b4c47b8349,Mestizos/Mestizos/004_62.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_62.JPG,Mestizos,3,validation
+f555ef5283ff6c0d,Mestizos/Mestizos/004_213.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_213.JPG,Mestizos,3,validation
+21be5da2cf4076e2,Mestizos/Mestizos/004_147.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_147.JPG,Mestizos,3,validation
+50e877a768bf29d1,Mestizos/Mestizos/004_211.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_211.JPG,Mestizos,3,validation
+6094befd69ee0926,Afro-ecuadorians/Afro-ecuadorians/003_26.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_26.JPG,Afro-ecuadorians,0,validation
+d20ac7fdcc79932b,Mestizos/Mestizos/004_252.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_252.JPG,Mestizos,3,validation
+0666bea3fe8ccf91,Mestizos/Mestizos/004_94.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_94.JPG,Mestizos,3,validation
+9fe38925db49f75e,Mestizos/Mestizos/004_40.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_40.JPG,Mestizos,3,validation
+216c3e726f0ca59b,European descendants/European descendants/002_49.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_49.JPG,European descendants,1,validation
+0769a15d477c3746,Mestizos/Mestizos/004_79.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_79.JPG,Mestizos,3,validation
+b60822045e4bee82,Mestizos/Mestizos/004_145.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_145.JPG,Mestizos,3,validation
+77e50fb7ecbce8f2,Mestizos/Mestizos/004_230.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_230.JPG,Mestizos,3,validation
+79a08014965ea4ad,European descendants/European descendants/002_41.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_41.JPG,European descendants,1,validation
+42464dc6eeed11a2,European descendants/European descendants/002_32.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_32.JPG,European descendants,1,validation
+ec151283bf32fec8,Mestizos/Mestizos/004_52.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_52.JPG,Mestizos,3,validation
+02ebf8565c0588bd,Mestizos/Mestizos/004_78.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_78.JPG,Mestizos,3,validation
+d7adf724c18b4ee0,Mestizos/Mestizos/004_187.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_187.JPG,Mestizos,3,validation
+1630e0076c55ed50,Mestizos/Mestizos/004_29.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_29.JPG,Mestizos,3,validation
+555be1531c0aa020,Mestizos/Mestizos/004_35.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_35.JPG,Mestizos,3,validation
+27d51cdb1c21b1c4,Afro-ecuadorians/Afro-ecuadorians/003_30.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_30.JPG,Afro-ecuadorians,0,validation
+e655e28c5bbbeb9d,Afro-ecuadorians/Afro-ecuadorians/003_3.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_3.JPG,Afro-ecuadorians,0,validation
+701f58b90a3ec20c,Afro-ecuadorians/Afro-ecuadorians/003_22.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_22.JPG,Afro-ecuadorians,0,validation
+4e5cbd81128bd353,European descendants/European descendants/002_24.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_24.JPG,European descendants,1,validation
+63a453d66a458f49,Mestizos/Mestizos/004_196.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_196.JPG,Mestizos,3,validation
+a43e31a6efdf06c2,Mestizos/Mestizos/004_132.jpg,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_132.jpg,Mestizos,3,validation
+aea021b89a8c7220,Mestizos/Mestizos/004_93.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_93.JPG,Mestizos,3,test
+0c672253c135287e,Mestizos/Mestizos/004_50.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_50.JPG,Mestizos,3,test
+36ac5e405e7a5cd8,Mestizos/Mestizos/004_124.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_124.JPG,Mestizos,3,test
+69b32a2b052e0c44,Mestizos/Mestizos/004_151.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_151.JPG,Mestizos,3,test
+79280f34dd17ff14,Mestizos/Mestizos/004_56.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_56.JPG,Mestizos,3,test
+00f8feb7db0aac59,Mestizos/Mestizos/004_277.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_277.JPG,Mestizos,3,test
+ab0de1b53d879cd8,European descendants/European descendants/002_21.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_21.JPG,European descendants,1,test
+1e63d2e68c09408d,European descendants/European descendants/002_14.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_14.JPG,European descendants,1,test
+9a0ec85d80d3a37a,European descendants/European descendants/002_7.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_7.JPG,European descendants,1,test
+6e7de5bb5082bee4,Mestizos/Mestizos/004_49.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_49.JPG,Mestizos,3,test
+492522caa2846b25,Mestizos/Mestizos/004_251.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_251.JPG,Mestizos,3,test
+03ff9e04d7a1e138,European descendants/European descendants/002_12.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_12.JPG,European descendants,1,test
+c19f3dc5b250e8e3,Mestizos/Mestizos/004_32.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_32.JPG,Mestizos,3,test
+e7d1dd4059cef4a2,Indigenous/Indigenous/001_13.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_13.JPG,Indigenous,2,test
+ccc0e8b1cc400c40,European descendants/European descendants/002_40.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_40.JPG,European descendants,1,test
+edbe56c08f2e8f9d,Mestizos/Mestizos/004_139.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_139.JPG,Mestizos,3,test
+5c7fb9d231e34430,Mestizos/Mestizos/004_204.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_204.JPG,Mestizos,3,test
+4ed79e639413c962,Afro-ecuadorians/Afro-ecuadorians/003_11.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_11.JPG,Afro-ecuadorians,0,test
+2bbe0ec5a94257fc,Indigenous/Indigenous/001_44.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_44.JPG,Indigenous,2,test
+af97d6a44c78e17e,Mestizos/Mestizos/004_214.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_214.JPG,Mestizos,3,test
+e286575fad894de9,Mestizos/Mestizos/004_58.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_58.JPG,Mestizos,3,test
+2dc76ed73c18117b,Mestizos/Mestizos/004_57.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_57.JPG,Mestizos,3,test
+1ef5741ed57d11e4,Indigenous/Indigenous/001_17.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_17.JPG,Indigenous,2,test
+5f528f0185cdac37,Mestizos/Mestizos/004_75.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_75.JPG,Mestizos,3,test
+02ad91582b8068ff,Mestizos/Mestizos/004_71.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_71.JPG,Mestizos,3,test
+7fe4b7f47c2cc3f5,Mestizos/Mestizos/004_202.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_202.JPG,Mestizos,3,test
+15feaed623feb785,European descendants/European descendants/002_16.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_16.JPG,European descendants,1,test
+8460db0691895cb8,Mestizos/Mestizos/004_242.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_242.JPG,Mestizos,3,test
+1471a6eb93f07526,Mestizos/Mestizos/004_229.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_229.JPG,Mestizos,3,test
+257ac66ba2d3fc4e,Indigenous/Indigenous/001_4.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_4.JPG,Indigenous,2,test
+71f309942826c58f,Mestizos/Mestizos/004_238.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_238.JPG,Mestizos,3,test
+f5f41e55be0ac38a,Indigenous/Indigenous/001_46.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_46.JPG,Indigenous,2,test
+545742d58c956cfd,Mestizos/Mestizos/004_48.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_48.JPG,Mestizos,3,test
+78f11812f7b7a98c,Afro-ecuadorians/Afro-ecuadorians/003_19.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_19.JPG,Afro-ecuadorians,0,test
+01bb309ca513bca9,Mestizos/Mestizos/004_144.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_144.JPG,Mestizos,3,test
+056ecb1dba6b71e9,Mestizos/Mestizos/004_209.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_209.JPG,Mestizos,3,test
+90aae504d0a35c9f,European descendants/European descendants/002_27.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_27.JPG,European descendants,1,test
+b9b0d6ce78a1acce,Afro-ecuadorians/Afro-ecuadorians/003_16.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_16.JPG,Afro-ecuadorians,0,test
+53da0c5f44f47615,Mestizos/Mestizos/004_160.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_160.JPG,Mestizos,3,test
+3d35c2434ba8f6ff,Afro-ecuadorians/Afro-ecuadorians/003_48.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_48.JPG,Afro-ecuadorians,0,test
+ffe1d98c00d3048e,Mestizos/Mestizos/004_260.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_260.JPG,Mestizos,3,test
+0d5b891a723b47c3,Mestizos/Mestizos/004_176.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_176.JPG,Mestizos,3,test
+6ee91a6142411f7f,Mestizos/Mestizos/004_219.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_219.JPG,Mestizos,3,test
+1ca59dd79f7aba52,Indigenous/Indigenous/001_16.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_16.JPG,Indigenous,2,test
+1a6da9ce0aaa41da,Afro-ecuadorians/Afro-ecuadorians/003_9.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_9.JPG,Afro-ecuadorians,0,test
+2d2b5d5a2bb0e071,Mestizos/Mestizos/004_65.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_65.JPG,Mestizos,3,test
+08bb894cebb366d9,Mestizos/Mestizos/004_109.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_109.JPG,Mestizos,3,test
+8f412cab4f67fd02,Mestizos/Mestizos/004_11.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_11.JPG,Mestizos,3,test
+f839f18fa1985a2d,Indigenous/Indigenous/001_47.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_47.JPG,Indigenous,2,test
+b5d0d1e2a815b631,Mestizos/Mestizos/004_267.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_267.JPG,Mestizos,3,test
+6a621dd3b2ee053f,Mestizos/Mestizos/004_27.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_27.JPG,Mestizos,3,test
+54fbcb9088603595,Mestizos/Mestizos/004_20.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_20.JPG,Mestizos,3,test
+6a381b53f752a5c5,Mestizos/Mestizos/004_216.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_216.JPG,Mestizos,3,test
+afcf1378ecf510ec,Indigenous/Indigenous/001_8.JPG,C:\Users\Christian\Downloads\8266730\Indigenous\Indigenous\001_8.JPG,Indigenous,2,test
+ea186eb801caedbe,Mestizos/Mestizos/004_88.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_88.JPG,Mestizos,3,test
+d49630d51f330b7a,Mestizos/Mestizos/004_67.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_67.JPG,Mestizos,3,test
+03d4c62783ce7452,Mestizos/Mestizos/004_207.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_207.JPG,Mestizos,3,test
+822df47717fa87e2,Afro-ecuadorians/Afro-ecuadorians/003_49.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_49.JPG,Afro-ecuadorians,0,test
+159313ba3719a2a8,Afro-ecuadorians/Afro-ecuadorians/003_35.JPG,C:\Users\Christian\Downloads\8266730\Afro-ecuadorians\Afro-ecuadorians\003_35.JPG,Afro-ecuadorians,0,test
+f7f4e8ef78fd8b3c,Mestizos/Mestizos/004_12.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_12.JPG,Mestizos,3,test
+28a7ffe0ac39b2c6,European descendants/European descendants/002_17.JPG,C:\Users\Christian\Downloads\8266730\European descendants\European descendants\002_17.JPG,European descendants,1,test
+11485a4cb20f294a,Mestizos/Mestizos/004_253.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_253.JPG,Mestizos,3,test
+17560fa6849a65f0,Mestizos/Mestizos/004_133.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_133.JPG,Mestizos,3,test
+e9a929a59430681a,Mestizos/Mestizos/004_54.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_54.JPG,Mestizos,3,test
+b56dfca672c4405b,Mestizos/Mestizos/004_146.JPG,C:\Users\Christian\Downloads\8266730\Mestizos\Mestizos\004_146.JPG,Mestizos,3,test

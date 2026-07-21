@@ -1,0 +1,62 @@
+{
+    "accuracy": 0.171875,
+    "balanced_accuracy": 0.2261904761904762,
+    "precision_macro": 0.2049062049062049,
+    "recall_macro": 0.2261904761904762,
+    "f1_macro": 0.1652253668763103,
+    "f1_weighted": 0.1789422824947589,
+    "class_metrics": {
+        "0": {
+            "class_name": "Afro-ecuadorians",
+            "precision": 0.14285714285714285,
+            "recall_sensitivity": 0.5,
+            "specificity": 0.5714285714183673,
+            "f1": 0.2222222222222222,
+            "tp": 4,
+            "fp": 24,
+            "fn": 4,
+            "tn": 32,
+            "real_count": 8,
+            "pred_count": 28
+        },
+        "1": {
+            "class_name": "European",
+            "precision": 0.2222222222222222,
+            "recall_sensitivity": 0.2857142857142857,
+            "specificity": 0.8771929824407511,
+            "f1": 0.25,
+            "tp": 2,
+            "fp": 7,
+            "fn": 5,
+            "tn": 50,
+            "real_count": 7,
+            "pred_count": 9
+        },
+        "2": {
+            "class_name": "Indigenous",
+            "precision": 0.0,
+            "recall_sensitivity": 0.0,
+            "specificity": 0.7192982456014159,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 16,
+            "fn": 7,
+            "tn": 41,
+            "real_count": 7,
+            "pred_count": 16
+        },
+        "3": {
+            "class_name": "Mestizos",
+            "precision": 0.45454545454545453,
+            "recall_sensitivity": 0.11904761904761904,
+            "specificity": 0.7272727272396694,
+            "f1": 0.18867924528301888,
+            "tp": 5,
+            "fp": 6,
+            "fn": 37,
+            "tn": 16,
+            "real_count": 42,
+            "pred_count": 11
+        }
+    }
+}

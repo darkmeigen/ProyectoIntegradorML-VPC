@@ -1,0 +1,50 @@
+{
+    "hog_svm": {
+        "descriptor": "hog",
+        "classifier": "svm",
+        "status": "failed",
+        "start_time": "2026-07-20 10:08:47",
+        "end_time": "2026-07-20 10:09:07",
+        "error": "Object of type PassthroughSampler is not JSON serializable"
+    },
+    "lbp_svm": {
+        "descriptor": "lbp",
+        "classifier": "svm",
+        "status": "failed",
+        "start_time": "2026-07-20 10:09:10",
+        "end_time": "2026-07-20 10:09:14",
+        "error": "Object of type RandomOverSampler is not JSON serializable"
+    },
+    "hu_svm": {
+        "descriptor": "hu",
+        "classifier": "svm",
+        "status": "failed",
+        "start_time": "2026-07-20 10:09:17",
+        "end_time": "2026-07-20 10:09:31",
+        "error": "Object of type RobustScaler is not JSON serializable"
+    },
+    "lbp_random_forest": {
+        "descriptor": "lbp",
+        "classifier": "random_forest",
+        "status": "failed",
+        "start_time": "2026-07-20 10:09:33",
+        "end_time": "2026-07-20 10:09:59",
+        "error": "Object of type PassthroughSampler is not JSON serializable"
+    },
+    "hu_random_forest": {
+        "descriptor": "hu",
+        "classifier": "random_forest",
+        "status": "failed",
+        "start_time": "2026-07-20 10:10:02",
+        "end_time": "2026-07-20 10:10:14",
+        "error": "Object of type PassthroughSampler is not JSON serializable"
+    },
+    "hog_random_forest": {
+        "descriptor": "hog",
+        "classifier": "random_forest",
+        "status": "failed",
+        "start_time": "2026-07-20 10:10:18",
+        "end_time": "2026-07-20 10:11:35",
+        "error": "Object of type PassthroughSampler is not JSON serializable"
+    }
+}

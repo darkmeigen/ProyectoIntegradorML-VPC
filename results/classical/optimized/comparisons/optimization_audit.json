@@ -1,0 +1,59 @@
+{
+    "run_state_audit": {
+        "all_expected_present": true,
+        "all_completed": false,
+        "no_debug_in_run_state": true
+    },
+    "cv_audit": {
+        "hog_svm": {
+            "n_iter_executed": 20,
+            "cv_folds_present": true,
+            "best_score_matches": true
+        },
+        "lbp_svm": {
+            "n_iter_executed": 20,
+            "cv_folds_present": true,
+            "best_score_matches": true
+        },
+        "hu_svm": {
+            "n_iter_executed": 20,
+            "cv_folds_present": true,
+            "best_score_matches": true
+        },
+        "lbp_random_forest": {
+            "n_iter_executed": 20,
+            "cv_folds_present": true,
+            "best_score_matches": true
+        },
+        "hu_random_forest": {
+            "n_iter_executed": 20,
+            "cv_folds_present": true,
+            "best_score_matches": true
+        },
+        "hog_random_forest": {
+            "n_iter_executed": 20,
+            "cv_folds_present": true,
+            "best_score_matches": true
+        }
+    },
+    "stability_audit": {
+        "hog_svm": {
+            "total_scores": 15
+        },
+        "lbp_svm": {
+            "total_scores": 15
+        },
+        "hu_svm": {
+            "total_scores": 15
+        },
+        "lbp_random_forest": {
+            "total_scores": 15
+        },
+        "hu_random_forest": {
+            "total_scores": 15
+        },
+        "hog_random_forest": {
+            "total_scores": 15
+        }
+    }
+}

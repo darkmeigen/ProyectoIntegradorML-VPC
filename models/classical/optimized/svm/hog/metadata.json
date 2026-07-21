@@ -1,0 +1,18 @@
+{
+    "descriptor": "hog",
+    "classifier": "svm",
+    "best_cv_score": 0.3783274029341444,
+    "best_params": {
+        "params": "{'sampler': PassthroughSampler(), 'pca__whiten': True, 'pca__n_components': 128, 'classifier__tol': 0.0001, 'classifier__shrinking': False, 'classifier__kernel': 'linear', 'classifier__class_weight': 'balanced', 'classifier__C': np.float64(0.1)}"
+    },
+    "search_time": "not_available",
+    "model_size_mb": 8.489895820617676,
+    "stability": {
+        "f1_macro_mean": 0.3627879570773086,
+        "f1_macro_std": 0.043547257407095606,
+        "f1_macro_min": 0.2925361155698234,
+        "f1_macro_max": 0.4384606938954765,
+        "balanced_accuracy_mean": 0.35894078144078134,
+        "accuracy_mean": 0.6445719489981784
+    }
+}

@@ -164,3 +164,5 @@ data/raw_archives/Afro-ecuadorians.rar
 data/raw_archives/European descendants.rar
 data/raw_archives/Indigenous.rar
 data/raw_archives/Mestizos.rar
+*.keras
+*.h5

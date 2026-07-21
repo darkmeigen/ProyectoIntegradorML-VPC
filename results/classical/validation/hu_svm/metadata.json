@@ -1,0 +1,9 @@
+{
+    "best_params": {
+        "classifier__kernel": "rbf",
+        "classifier__gamma": "0.001",
+        "classifier__C": "1000.0"
+    },
+    "search_time": 3.3996925354003906,
+    "best_cv_score": 0.34040819493492025
+}

@@ -1,0 +1,12 @@
+{
+    "best_params": {
+        "classifier__splitter": "best",
+        "classifier__min_samples_split": "5",
+        "classifier__min_samples_leaf": "2",
+        "classifier__max_features": "None",
+        "classifier__max_depth": "10",
+        "classifier__criterion": "gini"
+    },
+    "search_time": 3.0242035388946533,
+    "best_cv_score": 0.29126934709752417
+}

@@ -1,0 +1,50 @@
+[
+    {
+        "class_id": 0,
+        "class_name": "Afro-ecuadorians",
+        "softmax_index": 0,
+        "splits": {
+            "train": 35,
+            "validation": 8,
+            "test": 7,
+            "total_in_catalog": 0
+        },
+        "mapping_validation": "OK"
+    },
+    {
+        "class_id": 1,
+        "class_name": "European descendants",
+        "softmax_index": 1,
+        "splits": {
+            "train": 35,
+            "validation": 7,
+            "test": 8,
+            "total_in_catalog": 0
+        },
+        "mapping_validation": "OK"
+    },
+    {
+        "class_id": 2,
+        "class_name": "Indigenous",
+        "softmax_index": 2,
+        "splits": {
+            "train": 35,
+            "validation": 7,
+            "test": 8,
+            "total_in_catalog": 0
+        },
+        "mapping_validation": "OK"
+    },
+    {
+        "class_id": 3,
+        "class_name": "Mestizos",
+        "softmax_index": 3,
+        "splits": {
+            "train": 196,
+            "validation": 42,
+            "test": 42,
+            "total_in_catalog": 0
+        },
+        "mapping_validation": "OK"
+    }
+]

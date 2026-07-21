@@ -1,0 +1,9 @@
+{
+    "shape_224x224x3": true,
+    "labels_between_0_and_3": true,
+    "output_shape_batchx4": true,
+    "softmax_sums_1": true,
+    "train_uses_augmentation": true,
+    "val_test_no_augmentation": true,
+    "preprocess_input_applied_once": true
+}

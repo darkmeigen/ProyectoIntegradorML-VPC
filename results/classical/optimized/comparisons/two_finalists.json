@@ -1,0 +1,28 @@
+{
+    "svm": {
+        "descriptor": "lbp",
+        "classifier": "svm",
+        "best_cv_f1_macro": 0.391994097475299,
+        "cv_std_f1_macro": 0.0608713890367688,
+        "validation_accuracy": 0.484375,
+        "validation_balanced_accuracy": 0.4166666666666666,
+        "validation_f1_macro": 0.3540097396909925,
+        "minimum_class_recall": 0.0,
+        "recall_difference": 1.0,
+        "training_time_seconds": "not_available",
+        "model_size_mb": 0.6461305618286133
+    },
+    "random_forest": {
+        "descriptor": "hog",
+        "classifier": "random_forest",
+        "best_cv_f1_macro": 0.4371678468460719,
+        "cv_std_f1_macro": 0.0720451856439476,
+        "validation_accuracy": 0.6875,
+        "validation_balanced_accuracy": 0.4434523809523809,
+        "validation_f1_macro": 0.4208498648726352,
+        "minimum_class_recall": 0.0,
+        "recall_difference": 0.8809523809523809,
+        "training_time_seconds": "not_available",
+        "model_size_mb": 1.5843181610107422
+    }
+}

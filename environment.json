@@ -1,0 +1,15 @@
+{
+    "python_local": "3.11.9",
+    "python_colab_expected": "3.11.x",
+    "os_local": "Windows",
+    "architecture_local": "64bit",
+    "dependencies": {
+        "scikit-learn": "1.9.0",
+        "numpy": "2.4.6",
+        "scipy": "1.17.1",
+        "imbalanced-learn": "0.14.2",
+        "joblib": "1.5.3",
+        "pandas": "3.0.3"
+    },
+    "note": "Entornos alineados para maximizar compatibilidad, sujetos a validación de carga e inferencia en Windows"
+}

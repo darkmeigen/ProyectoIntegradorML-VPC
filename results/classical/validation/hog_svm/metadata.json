@@ -1,0 +1,8 @@
+{
+    "best_params": {
+        "classifier__kernel": "linear",
+        "classifier__C": "100.0"
+    },
+    "search_time": 13.607072353363037,
+    "best_cv_score": 0.35488474916822854
+}

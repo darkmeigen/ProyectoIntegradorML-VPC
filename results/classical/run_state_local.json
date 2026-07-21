@@ -1,0 +1,44 @@
+{
+    "runs": {
+        "hu_random_forest": {
+            "status": "COMPLETED",
+            "f1_val": 0.22714891041162227
+        },
+        "hu_svm": {
+            "status": "COMPLETED",
+            "f1_val": 0.1652253668763103
+        },
+        "hu_decision_tree": {
+            "status": "COMPLETED",
+            "f1_val": 0.23268398268398266
+        },
+        "hu_mlp": {
+            "status": "COMPLETED",
+            "f1_val": 0.31435837245696396
+        },
+        "lbp_random_forest": {
+            "status": "COMPLETED",
+            "f1_val": 0.3402325581395349
+        },
+        "lbp_svm": {
+            "status": "COMPLETED",
+            "f1_val": 0.36049382716049383
+        },
+        "lbp_decision_tree": {
+            "status": "COMPLETED",
+            "f1_val": 0.2821895424836601
+        },
+        "lbp_mlp": {
+            "status": "COMPLETED",
+            "f1_val": 0.4125080231065469
+        },
+        "hog_svm": {
+            "status": "COMPLETED",
+            "f1_val": 0.31950354609929077
+        },
+        "hog_decision_tree": {
+            "status": "COMPLETED",
+            "f1_val": 0.255213196389667
+        }
+    }
+}

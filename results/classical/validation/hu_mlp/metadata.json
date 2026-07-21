@@ -1,0 +1,12 @@
+{
+    "best_params": {
+        "classifier__learning_rate_init": "0.001",
+        "classifier__learning_rate": "adaptive",
+        "classifier__hidden_layer_sizes": "(128, 64)",
+        "classifier__batch_size": "32",
+        "classifier__alpha": "0.1",
+        "classifier__activation": "relu"
+    },
+    "search_time": 39.295026540756226,
+    "best_cv_score": 0.3378696458026145
+}

@@ -1,0 +1,28 @@
+{
+    "experimento": "Focal Loss",
+    "seed": 42,
+    "tf_version": "2.21.0",
+    "dispositivo": "CPU",
+    "batch_size": 16,
+    "arquitectura": "VGG16_TransferLearning",
+    "loss_fn": "CategoricalFocalCrossentropy",
+    "gamma": 2.0,
+    "alpha_vector": [
+        0.31460674157303375,
+        0.31460674157303375,
+        0.31460674157303375,
+        0.05617977528089888
+    ],
+    "learning_rates": {
+        "etapa1": 0.0001,
+        "etapa2": 1e-05
+    },
+    "epocas_etapa1": 20,
+    "epocas_etapa2": 10,
+    "mejor_checkpoint": "C:\\Users\\juanf\\OneDrive\\Desktop\\ProyectoIntegradorML-VCP\\models\\cnn\\experiments\\focal_loss\\best_model_finetuned.keras",
+    "tiempos_segundos": {
+        "etapa1": 311.042902469635,
+        "etapa2": 179.4606807231903,
+        "total": 491.6972825527191
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "best_params": {
+        "classifier__splitter": "best",
+        "classifier__min_samples_split": "10",
+        "classifier__min_samples_leaf": "4",
+        "classifier__max_features": "sqrt",
+        "classifier__max_depth": "None",
+        "classifier__criterion": "entropy"
+    },
+    "search_time": 3.298511505126953,
+    "best_cv_score": 0.3099735562643612
+}
