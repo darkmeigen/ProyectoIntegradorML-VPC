@@ -5,7 +5,8 @@ Esta aplicación web permite explorar y probar los modelos de Machine Learning d
 ## Características
 
 - **Exploración de Modelos Clásicos:** Visualiza resultados, hiperparámetros y matrices de confusión para todos los modelos base y optimizados (HOG, LBP, Hu Moments).
-- **Inferencia S.A.M. (Sistema de Aprendizaje Multiclase):** Carga de imágenes en tiempo real y clasificación con la red neuronal convolucional VGG16 ajustada.
+- **Inferencia S.A.M. v1 (Sistema de Aprendizaje Multiclase):** Carga de imágenes en tiempo real y clasificación con la red neuronal convolucional VGG16 ajustada.
+- **Experimento S.A.M. v2 (Face Crop):** Integra la inferencia mediante un pipeline en dos etapas (detección MTCNN, recorte con padding REFLECT y clasificación v2), permitiendo auditar la regresión frente al entrenamiento y evaluar la robustez al contexto visual.
 - **Comparación de Modelos:** Permite la comparación visual de métricas y matrices contra la red S.A.M.
 - **Pipeline de Visión por Computador:** Explicación técnica de las capas de preprocesamiento requeridas por cada familia de modelos.
 - **Docker-ready:** Arquitectura aislada de solo lectura, desplegable a través de Docker Compose con proxy reverso Nginx.

@@ -5,8 +5,9 @@ from fastapi.responses import FileResponse
 from pathlib import Path
 from datetime import datetime
 
-from routes import models, prediction, vision
+from routes import models, prediction, vision, temp_assets
 from services.model_registry import registry_service
+from services.temp_assets_service import temp_assets as temp_assets_cache
 from config import RESULTS_DIR
 
 app = FastAPI(title="Proyecto Integrador ML-VCP API")
@@ -23,20 +24,38 @@ app.add_middleware(
 app.include_router(models.router, prefix="/api")
 app.include_router(prediction.router, prefix="/api")
 app.include_router(vision.router, prefix="/api")
+app.include_router(temp_assets.router, prefix="/api")
 
 @app.get("/api/health")
 async def health_check():
-    sam_status = "no cargado"
-    if registry_service.sam_loaded:
-        sam_status = "cargado y listo"
-    elif registry_service.sam_error:
-        sam_status = f"error: {registry_service.sam_error}"
+    # Check SAM v1
+    sam_v1_info = registry_service.get_model_info("sam_seed_52")
+    sam_v1_status = {
+        "registered": sam_v1_info is not None,
+        "loaded": registry_service.sam_loaded,
+        "inference_available": sam_v1_info.get("inference_available", False) if sam_v1_info else False
+    }
+    
+    # Check SAM v2
+    sam_v2_info = registry_service.get_model_info("sam_v2_face_crop")
+    sam_v2_status = {
+        "registered": sam_v2_info is not None,
+        "loaded": getattr(registry_service, 'sam_v2_loaded', False),
+        "inference_available": sam_v2_info.get("inference_available", False) if sam_v2_info else False,
+        "audit_status": sam_v2_info.get("inference_audit_status", "pending") if sam_v2_info else "pending"
+    }
+    
+    mtcnn_status = {
+        "loaded": getattr(registry_service, 'mtcnn_loaded', False)
+    }
         
     return {
-        "status": "API activa",
+        "api": "online",
+        "sam_v1": sam_v1_status,
+        "sam_v2": sam_v2_status,
+        "mtcnn": mtcnn_status,
+        "temporary_crop_cache": temp_assets_cache.get_stats(),
         "version": "1.0.0",
-        "registry_loaded": bool(registry_service.registry),
-        "sam_model_status": sam_status,
         "server_time": datetime.utcnow().isoformat()
     }
 

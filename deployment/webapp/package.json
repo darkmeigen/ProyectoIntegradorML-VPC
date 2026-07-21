@@ -1,0 +1,11 @@
+{
+  "name": "ml-vcp-webapp",
+  "version": "1.0.0",
+  "description": "WebApp for ML-VCP Project",
+  "scripts": {
+    "start": "node scripts/start.js",
+    "dev": "node scripts/start.js"
+  },
+  "author": "",
+  "license": "ISC"
+}

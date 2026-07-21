@@ -149,5 +149,51 @@
     "confusion_matrix_path": "results/classical/optimized/confusion_matrices/hu_random_forest_cm.png",
     "disabled_reason": "El extractor completo de Hu Moments no está integrado en la WebApp.",
     "dataset": "Validation"
+  },
+  "sam_v2_face_crop": {
+    "name": "S.A.M. v2 — Face Crop",
+    "short_name": "S.A.M. v2",
+    "family": "cnn",
+    "architecture": "VGG16",
+    "version": "face_crop",
+    "status": "experiment_not_selected",
+    "display_enabled": true,
+    "analysis_available": true,
+    "comparison_available": true,
+    "inference_available": true,
+    "inference_audit_status": "passed",
+    "default_model": false,
+    "artifact": "results/cnn/experiments/sam_v2_face_crop/seed_62/stage_2_best.keras",
+    "sha256": "54ae5a8bdaa5fb57a8c81728338b536147ce1f9c485f36baf7f3b51e4873cc97",
+    "selected_seed": 62,
+    "selected_stage": "Etapa 2",
+    "selected_epoch": 4,
+    "metrics_path": "results/cnn/experiments/sam_v2_face_crop/final_comparison/metrics_by_seed.csv",
+    "aggregated_metrics_path": "results/cnn/experiments/sam_v2_face_crop/final_comparison/aggregated_metrics.csv",
+    "comparison_path": "results/cnn/experiments/sam_v2_face_crop/final_comparison/sam_v1_vs_sam_v2.csv",
+    "confusion_matrix_path": "results/cnn/experiments/sam_v2_face_crop/comparison/best_seed_confusion_matrix.png",
+    "context_robustness_path": "results/cnn/experiments/sam_v2_face_crop/context_robustness/context_robustness_metrics.csv",
+    "external_comparison_path": "results/cnn/experiments/sam_v2_face_crop/external_comparison/external_evaluation.json",
+    "crop_manifest_path": "data/processed/sam_v2_face_crop/crop_manifest.csv",
+    "crop_pipeline_config_path": "results/cnn/experiments/sam_v2_face_crop/crop_pipeline_config.json",
+    "crop_statistics_path": "results/cnn/experiments/sam_v2_face_crop/crop_statistics_by_class.csv",
+    "audit_test_path": "results/cnn/experiments/sam_v2_face_crop/final_comparison/audit_test_not_consulted.json",
+    "class_order": [
+      "Afro-ecuadorians",
+      "European descendants",
+      "Indigenous",
+      "Mestizos"
+    ],
+    "input_size": [
+      224,
+      224
+    ],
+    "face_detector": "MTCNN",
+    "crop_margin": 0.2,
+    "padding_mode": "REFLECT",
+    "resize_method": "tensorflow_bilinear",
+    "preprocessing": "vgg16",
+    "selected_for_production": false,
+    "inference_disabled_reason": "La WebApp no reprodujo exactamente el pipeline oficial de S.A.M. v2."
   }
 }

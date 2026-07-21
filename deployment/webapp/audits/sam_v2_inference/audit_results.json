@@ -1,0 +1,1742 @@
+{
+  "status": "passed",
+  "total_images": 64,
+  "matches": 64,
+  "max_diff": 0.0,
+  "match_percentage": 100.0,
+  "criteria": {
+    "all_argmax_match": true,
+    "diff_under_1e_4": true,
+    "images_count_64": true
+  },
+  "details": [
+    {
+      "image": "004_7.JPG",
+      "real_class": "Mestizos",
+      "argmax_official": "European descendants",
+      "argmax_service": "European descendants",
+      "argmax_endpoint": "European descendants",
+      "probs_official": {
+        "Afro-ecuadorians": 0.07885461300611496,
+        "European descendants": 0.4906308948993683,
+        "Indigenous": 0.0918654203414917,
+        "Mestizos": 0.33864909410476685
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.07885461300611496,
+        "European descendants": 0.4906308948993683,
+        "Indigenous": 0.0918654203414917,
+        "Mestizos": 0.33864909410476685
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.07885461300611496,
+        "European descendants": 0.4906308948993683,
+        "Indigenous": 0.0918654203414917,
+        "Mestizos": 0.33864909410476685
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "004_158.JPG",
+      "real_class": "Mestizos",
+      "argmax_official": "Mestizos",
+      "argmax_service": "Mestizos",
+      "argmax_endpoint": "Mestizos",
+      "probs_official": {
+        "Afro-ecuadorians": 0.22146032750606537,
+        "European descendants": 0.11469779163599014,
+        "Indigenous": 0.13863179087638855,
+        "Mestizos": 0.5252100825309753
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.22146032750606537,
+        "European descendants": 0.11469779163599014,
+        "Indigenous": 0.13863179087638855,
+        "Mestizos": 0.5252100825309753
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.22146032750606537,
+        "European descendants": 0.11469779163599014,
+        "Indigenous": 0.13863179087638855,
+        "Mestizos": 0.5252100825309753
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "004_171.JPG",
+      "real_class": "Mestizos",
+      "argmax_official": "Mestizos",
+      "argmax_service": "Mestizos",
+      "argmax_endpoint": "Mestizos",
+      "probs_official": {
+        "Afro-ecuadorians": 0.09448464214801788,
+        "European descendants": 0.3065968155860901,
+        "Indigenous": 0.19377155601978302,
+        "Mestizos": 0.4051470160484314
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.09448464214801788,
+        "European descendants": 0.3065968155860901,
+        "Indigenous": 0.19377155601978302,
+        "Mestizos": 0.4051470160484314
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.09448464214801788,
+        "European descendants": 0.3065968155860901,
+        "Indigenous": 0.19377155601978302,
+        "Mestizos": 0.4051470160484314
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "004_154.JPG",
+      "real_class": "Mestizos",
+      "argmax_official": "Indigenous",
+      "argmax_service": "Indigenous",
+      "argmax_endpoint": "Indigenous",
+      "probs_official": {
+        "Afro-ecuadorians": 0.07944415509700775,
+        "European descendants": 0.13486815989017487,
+        "Indigenous": 0.4812714159488678,
+        "Mestizos": 0.3044162690639496
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.07944415509700775,
+        "European descendants": 0.13486815989017487,
+        "Indigenous": 0.4812714159488678,
+        "Mestizos": 0.3044162690639496
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.07944415509700775,
+        "European descendants": 0.13486815989017487,
+        "Indigenous": 0.4812714159488678,
+        "Mestizos": 0.3044162690639496
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "001_40.JPG",
+      "real_class": "Indigenous",
+      "argmax_official": "Indigenous",
+      "argmax_service": "Indigenous",
+      "argmax_endpoint": "Indigenous",
+      "probs_official": {
+        "Afro-ecuadorians": 0.28662461042404175,
+        "European descendants": 0.17208783328533173,
+        "Indigenous": 0.3074030578136444,
+        "Mestizos": 0.2338845282793045
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.28662461042404175,
+        "European descendants": 0.17208783328533173,
+        "Indigenous": 0.3074030578136444,
+        "Mestizos": 0.2338845282793045
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.28662461042404175,
+        "European descendants": 0.17208783328533173,
+        "Indigenous": 0.3074030578136444,
+        "Mestizos": 0.2338845282793045
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "004_80.JPG",
+      "real_class": "Mestizos",
+      "argmax_official": "Mestizos",
+      "argmax_service": "Mestizos",
+      "argmax_endpoint": "Mestizos",
+      "probs_official": {
+        "Afro-ecuadorians": 0.2889871597290039,
+        "European descendants": 0.17509658634662628,
+        "Indigenous": 0.16604597866535187,
+        "Mestizos": 0.3698703348636627
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.2889871597290039,
+        "European descendants": 0.17509658634662628,
+        "Indigenous": 0.16604597866535187,
+        "Mestizos": 0.3698703348636627
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.2889871597290039,
+        "European descendants": 0.17509658634662628,
+        "Indigenous": 0.16604597866535187,
+        "Mestizos": 0.3698703348636627
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "004_16.JPG",
+      "real_class": "Mestizos",
+      "argmax_official": "European descendants",
+      "argmax_service": "European descendants",
+      "argmax_endpoint": "European descendants",
+      "probs_official": {
+        "Afro-ecuadorians": 0.138997420668602,
+        "European descendants": 0.3791632652282715,
+        "Indigenous": 0.2278047353029251,
+        "Mestizos": 0.2540346086025238
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.138997420668602,
+        "European descendants": 0.3791632652282715,
+        "Indigenous": 0.2278047353029251,
+        "Mestizos": 0.2540346086025238
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.138997420668602,
+        "European descendants": 0.3791632652282715,
+        "Indigenous": 0.2278047353029251,
+        "Mestizos": 0.2540346086025238
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "001_15.JPG",
+      "real_class": "Indigenous",
+      "argmax_official": "Mestizos",
+      "argmax_service": "Mestizos",
+      "argmax_endpoint": "Mestizos",
+      "probs_official": {
+        "Afro-ecuadorians": 0.21380428969860077,
+        "European descendants": 0.19291208684444427,
+        "Indigenous": 0.26568326354026794,
+        "Mestizos": 0.32760030031204224
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.21380428969860077,
+        "European descendants": 0.19291208684444427,
+        "Indigenous": 0.26568326354026794,
+        "Mestizos": 0.32760030031204224
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.21380428969860077,
+        "European descendants": 0.19291208684444427,
+        "Indigenous": 0.26568326354026794,
+        "Mestizos": 0.32760030031204224
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "001_39.JPG",
+      "real_class": "Indigenous",
+      "argmax_official": "Afro-ecuadorians",
+      "argmax_service": "Afro-ecuadorians",
+      "argmax_endpoint": "Afro-ecuadorians",
+      "probs_official": {
+        "Afro-ecuadorians": 0.7631158828735352,
+        "European descendants": 0.05471809580922127,
+        "Indigenous": 0.05807416886091232,
+        "Mestizos": 0.12409179657697678
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.7631158828735352,
+        "European descendants": 0.05471809580922127,
+        "Indigenous": 0.05807416886091232,
+        "Mestizos": 0.12409179657697678
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.7631158828735352,
+        "European descendants": 0.05471809580922127,
+        "Indigenous": 0.05807416886091232,
+        "Mestizos": 0.12409179657697678
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "004_263.JPG",
+      "real_class": "Mestizos",
+      "argmax_official": "European descendants",
+      "argmax_service": "European descendants",
+      "argmax_endpoint": "European descendants",
+      "probs_official": {
+        "Afro-ecuadorians": 0.14504876732826233,
+        "European descendants": 0.4680514931678772,
+        "Indigenous": 0.19634388387203217,
+        "Mestizos": 0.19055593013763428
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.14504876732826233,
+        "European descendants": 0.4680514931678772,
+        "Indigenous": 0.19634388387203217,
+        "Mestizos": 0.19055593013763428
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.14504876732826233,
+        "European descendants": 0.4680514931678772,
+        "Indigenous": 0.19634388387203217,
+        "Mestizos": 0.19055593013763428
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "001_2.JPG",
+      "real_class": "Indigenous",
+      "argmax_official": "Mestizos",
+      "argmax_service": "Mestizos",
+      "argmax_endpoint": "Mestizos",
+      "probs_official": {
+        "Afro-ecuadorians": 0.043335482478141785,
+        "European descendants": 0.18944492936134338,
+        "Indigenous": 0.23488391935825348,
+        "Mestizos": 0.532335638999939
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.043335482478141785,
+        "European descendants": 0.18944492936134338,
+        "Indigenous": 0.23488391935825348,
+        "Mestizos": 0.532335638999939
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.043335482478141785,
+        "European descendants": 0.18944492936134338,
+        "Indigenous": 0.23488391935825348,
+        "Mestizos": 0.532335638999939
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "004_266.JPG",
+      "real_class": "Mestizos",
+      "argmax_official": "Mestizos",
+      "argmax_service": "Mestizos",
+      "argmax_endpoint": "Mestizos",
+      "probs_official": {
+        "Afro-ecuadorians": 0.13650870323181152,
+        "European descendants": 0.11645481735467911,
+        "Indigenous": 0.356731116771698,
+        "Mestizos": 0.3903052806854248
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.13650870323181152,
+        "European descendants": 0.11645481735467911,
+        "Indigenous": 0.356731116771698,
+        "Mestizos": 0.3903052806854248
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.13650870323181152,
+        "European descendants": 0.11645481735467911,
+        "Indigenous": 0.356731116771698,
+        "Mestizos": 0.3903052806854248
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "003_41.JPG",
+      "real_class": "Afro-ecuadorians",
+      "argmax_official": "Afro-ecuadorians",
+      "argmax_service": "Afro-ecuadorians",
+      "argmax_endpoint": "Afro-ecuadorians",
+      "probs_official": {
+        "Afro-ecuadorians": 0.8498843312263489,
+        "European descendants": 0.08622495085000992,
+        "Indigenous": 0.037895508110523224,
+        "Mestizos": 0.025995226576924324
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.8498843312263489,
+        "European descendants": 0.08622495085000992,
+        "Indigenous": 0.037895508110523224,
+        "Mestizos": 0.025995226576924324
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.8498843312263489,
+        "European descendants": 0.08622495085000992,
+        "Indigenous": 0.037895508110523224,
+        "Mestizos": 0.025995226576924324
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "004_235.JPG",
+      "real_class": "Mestizos",
+      "argmax_official": "Indigenous",
+      "argmax_service": "Indigenous",
+      "argmax_endpoint": "Indigenous",
+      "probs_official": {
+        "Afro-ecuadorians": 0.06471097469329834,
+        "European descendants": 0.09072945266962051,
+        "Indigenous": 0.6768330335617065,
+        "Mestizos": 0.1677265167236328
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.06471097469329834,
+        "European descendants": 0.09072945266962051,
+        "Indigenous": 0.6768330335617065,
+        "Mestizos": 0.1677265167236328
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.06471097469329834,
+        "European descendants": 0.09072945266962051,
+        "Indigenous": 0.6768330335617065,
+        "Mestizos": 0.1677265167236328
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "004_185.JPG",
+      "real_class": "Mestizos",
+      "argmax_official": "Indigenous",
+      "argmax_service": "Indigenous",
+      "argmax_endpoint": "Indigenous",
+      "probs_official": {
+        "Afro-ecuadorians": 0.17702588438987732,
+        "European descendants": 0.22758831083774567,
+        "Indigenous": 0.2990921139717102,
+        "Mestizos": 0.2962937355041504
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.17702588438987732,
+        "European descendants": 0.22758831083774567,
+        "Indigenous": 0.2990921139717102,
+        "Mestizos": 0.2962937355041504
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.17702588438987732,
+        "European descendants": 0.22758831083774567,
+        "Indigenous": 0.2990921139717102,
+        "Mestizos": 0.2962937355041504
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "004_215.JPG",
+      "real_class": "Mestizos",
+      "argmax_official": "European descendants",
+      "argmax_service": "European descendants",
+      "argmax_endpoint": "European descendants",
+      "probs_official": {
+        "Afro-ecuadorians": 0.1336795538663864,
+        "European descendants": 0.36083754897117615,
+        "Indigenous": 0.24912132322788239,
+        "Mestizos": 0.25636157393455505
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.1336795538663864,
+        "European descendants": 0.36083754897117615,
+        "Indigenous": 0.24912132322788239,
+        "Mestizos": 0.25636157393455505
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.1336795538663864,
+        "European descendants": 0.36083754897117615,
+        "Indigenous": 0.24912132322788239,
+        "Mestizos": 0.25636157393455505
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "004_221.JPG",
+      "real_class": "Mestizos",
+      "argmax_official": "Afro-ecuadorians",
+      "argmax_service": "Afro-ecuadorians",
+      "argmax_endpoint": "Afro-ecuadorians",
+      "probs_official": {
+        "Afro-ecuadorians": 0.43276160955429077,
+        "European descendants": 0.2132251113653183,
+        "Indigenous": 0.13797038793563843,
+        "Mestizos": 0.21604295074939728
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.43276160955429077,
+        "European descendants": 0.2132251113653183,
+        "Indigenous": 0.13797038793563843,
+        "Mestizos": 0.21604295074939728
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.43276160955429077,
+        "European descendants": 0.2132251113653183,
+        "Indigenous": 0.13797038793563843,
+        "Mestizos": 0.21604295074939728
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "004_123.JPG",
+      "real_class": "Mestizos",
+      "argmax_official": "Mestizos",
+      "argmax_service": "Mestizos",
+      "argmax_endpoint": "Mestizos",
+      "probs_official": {
+        "Afro-ecuadorians": 0.07726973295211792,
+        "European descendants": 0.29229870438575745,
+        "Indigenous": 0.16941750049591064,
+        "Mestizos": 0.4610140919685364
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.07726973295211792,
+        "European descendants": 0.29229870438575745,
+        "Indigenous": 0.16941750049591064,
+        "Mestizos": 0.4610140919685364
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.07726973295211792,
+        "European descendants": 0.29229870438575745,
+        "Indigenous": 0.16941750049591064,
+        "Mestizos": 0.4610140919685364
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "004_43.JPG",
+      "real_class": "Mestizos",
+      "argmax_official": "European descendants",
+      "argmax_service": "European descendants",
+      "argmax_endpoint": "European descendants",
+      "probs_official": {
+        "Afro-ecuadorians": 0.23792403936386108,
+        "European descendants": 0.3046186566352844,
+        "Indigenous": 0.23148095607757568,
+        "Mestizos": 0.22597633302211761
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.23792403936386108,
+        "European descendants": 0.3046186566352844,
+        "Indigenous": 0.23148095607757568,
+        "Mestizos": 0.22597633302211761
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.23792403936386108,
+        "European descendants": 0.3046186566352844,
+        "Indigenous": 0.23148095607757568,
+        "Mestizos": 0.22597633302211761
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "004_191.JPG",
+      "real_class": "Mestizos",
+      "argmax_official": "European descendants",
+      "argmax_service": "European descendants",
+      "argmax_endpoint": "European descendants",
+      "probs_official": {
+        "Afro-ecuadorians": 0.13258570432662964,
+        "European descendants": 0.5034854412078857,
+        "Indigenous": 0.025834908708930016,
+        "Mestizos": 0.33809390664100647
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.13258570432662964,
+        "European descendants": 0.5034854412078857,
+        "Indigenous": 0.025834908708930016,
+        "Mestizos": 0.33809390664100647
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.13258570432662964,
+        "European descendants": 0.5034854412078857,
+        "Indigenous": 0.025834908708930016,
+        "Mestizos": 0.33809390664100647
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "004_100.JPG",
+      "real_class": "Mestizos",
+      "argmax_official": "Mestizos",
+      "argmax_service": "Mestizos",
+      "argmax_endpoint": "Mestizos",
+      "probs_official": {
+        "Afro-ecuadorians": 0.09978566318750381,
+        "European descendants": 0.07325471937656403,
+        "Indigenous": 0.18201807141304016,
+        "Mestizos": 0.644941508769989
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.09978566318750381,
+        "European descendants": 0.07325471937656403,
+        "Indigenous": 0.18201807141304016,
+        "Mestizos": 0.644941508769989
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.09978566318750381,
+        "European descendants": 0.07325471937656403,
+        "Indigenous": 0.18201807141304016,
+        "Mestizos": 0.644941508769989
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "002_34.JPG",
+      "real_class": "European descendants",
+      "argmax_official": "European descendants",
+      "argmax_service": "European descendants",
+      "argmax_endpoint": "European descendants",
+      "probs_official": {
+        "Afro-ecuadorians": 0.07064495235681534,
+        "European descendants": 0.5240463018417358,
+        "Indigenous": 0.10977914184331894,
+        "Mestizos": 0.2955295741558075
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.07064495235681534,
+        "European descendants": 0.5240463018417358,
+        "Indigenous": 0.10977914184331894,
+        "Mestizos": 0.2955295741558075
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.07064495235681534,
+        "European descendants": 0.5240463018417358,
+        "Indigenous": 0.10977914184331894,
+        "Mestizos": 0.2955295741558075
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "001_34.JPG",
+      "real_class": "Indigenous",
+      "argmax_official": "Indigenous",
+      "argmax_service": "Indigenous",
+      "argmax_endpoint": "Indigenous",
+      "probs_official": {
+        "Afro-ecuadorians": 0.12943878769874573,
+        "European descendants": 0.20681051909923553,
+        "Indigenous": 0.44018661975860596,
+        "Mestizos": 0.22356419265270233
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.12943878769874573,
+        "European descendants": 0.20681051909923553,
+        "Indigenous": 0.44018661975860596,
+        "Mestizos": 0.22356419265270233
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.12943878769874573,
+        "European descendants": 0.20681051909923553,
+        "Indigenous": 0.44018661975860596,
+        "Mestizos": 0.22356419265270233
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "004_227.JPG",
+      "real_class": "Mestizos",
+      "argmax_official": "Afro-ecuadorians",
+      "argmax_service": "Afro-ecuadorians",
+      "argmax_endpoint": "Afro-ecuadorians",
+      "probs_official": {
+        "Afro-ecuadorians": 0.40254902839660645,
+        "European descendants": 0.22287680208683014,
+        "Indigenous": 0.12584184110164642,
+        "Mestizos": 0.2487323135137558
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.40254902839660645,
+        "European descendants": 0.22287680208683014,
+        "Indigenous": 0.12584184110164642,
+        "Mestizos": 0.2487323135137558
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.40254902839660645,
+        "European descendants": 0.22287680208683014,
+        "Indigenous": 0.12584184110164642,
+        "Mestizos": 0.2487323135137558
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "002_15.JPG",
+      "real_class": "European descendants",
+      "argmax_official": "European descendants",
+      "argmax_service": "European descendants",
+      "argmax_endpoint": "European descendants",
+      "probs_official": {
+        "Afro-ecuadorians": 0.061539411544799805,
+        "European descendants": 0.49465829133987427,
+        "Indigenous": 0.09934639930725098,
+        "Mestizos": 0.3444559574127197
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.061539411544799805,
+        "European descendants": 0.49465829133987427,
+        "Indigenous": 0.09934639930725098,
+        "Mestizos": 0.3444559574127197
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.061539411544799805,
+        "European descendants": 0.49465829133987427,
+        "Indigenous": 0.09934639930725098,
+        "Mestizos": 0.3444559574127197
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "003_46.JPG",
+      "real_class": "Afro-ecuadorians",
+      "argmax_official": "Afro-ecuadorians",
+      "argmax_service": "Afro-ecuadorians",
+      "argmax_endpoint": "Afro-ecuadorians",
+      "probs_official": {
+        "Afro-ecuadorians": 0.7085103988647461,
+        "European descendants": 0.10776771605014801,
+        "Indigenous": 0.10531247407197952,
+        "Mestizos": 0.0784093514084816
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.7085103988647461,
+        "European descendants": 0.10776771605014801,
+        "Indigenous": 0.10531247407197952,
+        "Mestizos": 0.0784093514084816
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.7085103988647461,
+        "European descendants": 0.10776771605014801,
+        "Indigenous": 0.10531247407197952,
+        "Mestizos": 0.0784093514084816
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "001_24.JPG",
+      "real_class": "Indigenous",
+      "argmax_official": "Indigenous",
+      "argmax_service": "Indigenous",
+      "argmax_endpoint": "Indigenous",
+      "probs_official": {
+        "Afro-ecuadorians": 0.0412764810025692,
+        "European descendants": 0.10260897129774094,
+        "Indigenous": 0.5472722053527832,
+        "Mestizos": 0.30884242057800293
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.0412764810025692,
+        "European descendants": 0.10260897129774094,
+        "Indigenous": 0.5472722053527832,
+        "Mestizos": 0.30884242057800293
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.0412764810025692,
+        "European descendants": 0.10260897129774094,
+        "Indigenous": 0.5472722053527832,
+        "Mestizos": 0.30884242057800293
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "004_19.JPG",
+      "real_class": "Mestizos",
+      "argmax_official": "Mestizos",
+      "argmax_service": "Mestizos",
+      "argmax_endpoint": "Mestizos",
+      "probs_official": {
+        "Afro-ecuadorians": 0.10733820497989655,
+        "European descendants": 0.26973170042037964,
+        "Indigenous": 0.28298333287239075,
+        "Mestizos": 0.33994683623313904
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.10733820497989655,
+        "European descendants": 0.26973170042037964,
+        "Indigenous": 0.28298333287239075,
+        "Mestizos": 0.33994683623313904
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.10733820497989655,
+        "European descendants": 0.26973170042037964,
+        "Indigenous": 0.28298333287239075,
+        "Mestizos": 0.33994683623313904
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "004_247.JPG",
+      "real_class": "Mestizos",
+      "argmax_official": "Afro-ecuadorians",
+      "argmax_service": "Afro-ecuadorians",
+      "argmax_endpoint": "Afro-ecuadorians",
+      "probs_official": {
+        "Afro-ecuadorians": 0.570950984954834,
+        "European descendants": 0.11573275923728943,
+        "Indigenous": 0.022573640570044518,
+        "Mestizos": 0.29074257612228394
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.570950984954834,
+        "European descendants": 0.11573275923728943,
+        "Indigenous": 0.022573640570044518,
+        "Mestizos": 0.29074257612228394
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.570950984954834,
+        "European descendants": 0.11573275923728943,
+        "Indigenous": 0.022573640570044518,
+        "Mestizos": 0.29074257612228394
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "002_10.JPG",
+      "real_class": "European descendants",
+      "argmax_official": "European descendants",
+      "argmax_service": "European descendants",
+      "argmax_endpoint": "European descendants",
+      "probs_official": {
+        "Afro-ecuadorians": 0.08223287016153336,
+        "European descendants": 0.3957135081291199,
+        "Indigenous": 0.2623477578163147,
+        "Mestizos": 0.2597058415412903
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.08223287016153336,
+        "European descendants": 0.3957135081291199,
+        "Indigenous": 0.2623477578163147,
+        "Mestizos": 0.2597058415412903
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.08223287016153336,
+        "European descendants": 0.3957135081291199,
+        "Indigenous": 0.2623477578163147,
+        "Mestizos": 0.2597058415412903
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "003_44.JPG",
+      "real_class": "Afro-ecuadorians",
+      "argmax_official": "Afro-ecuadorians",
+      "argmax_service": "Afro-ecuadorians",
+      "argmax_endpoint": "Afro-ecuadorians",
+      "probs_official": {
+        "Afro-ecuadorians": 0.6545611023902893,
+        "European descendants": 0.2193746268749237,
+        "Indigenous": 0.06443589925765991,
+        "Mestizos": 0.0616283155977726
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.6545611023902893,
+        "European descendants": 0.2193746268749237,
+        "Indigenous": 0.06443589925765991,
+        "Mestizos": 0.0616283155977726
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.6545611023902893,
+        "European descendants": 0.2193746268749237,
+        "Indigenous": 0.06443589925765991,
+        "Mestizos": 0.0616283155977726
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "004_130.JPG",
+      "real_class": "Mestizos",
+      "argmax_official": "Indigenous",
+      "argmax_service": "Indigenous",
+      "argmax_endpoint": "Indigenous",
+      "probs_official": {
+        "Afro-ecuadorians": 0.1506662368774414,
+        "European descendants": 0.08270053565502167,
+        "Indigenous": 0.5609010457992554,
+        "Mestizos": 0.20573215186595917
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.1506662368774414,
+        "European descendants": 0.08270053565502167,
+        "Indigenous": 0.5609010457992554,
+        "Mestizos": 0.20573215186595917
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.1506662368774414,
+        "European descendants": 0.08270053565502167,
+        "Indigenous": 0.5609010457992554,
+        "Mestizos": 0.20573215186595917
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "001_7.JPG",
+      "real_class": "Indigenous",
+      "argmax_official": "Afro-ecuadorians",
+      "argmax_service": "Afro-ecuadorians",
+      "argmax_endpoint": "Afro-ecuadorians",
+      "probs_official": {
+        "Afro-ecuadorians": 0.9286268949508667,
+        "European descendants": 0.007623639889061451,
+        "Indigenous": 0.019435185939073563,
+        "Mestizos": 0.04431428015232086
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.9286268949508667,
+        "European descendants": 0.007623639889061451,
+        "Indigenous": 0.019435185939073563,
+        "Mestizos": 0.04431428015232086
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.9286268949508667,
+        "European descendants": 0.007623639889061451,
+        "Indigenous": 0.019435185939073563,
+        "Mestizos": 0.04431428015232086
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "003_28.JPG",
+      "real_class": "Afro-ecuadorians",
+      "argmax_official": "Afro-ecuadorians",
+      "argmax_service": "Afro-ecuadorians",
+      "argmax_endpoint": "Afro-ecuadorians",
+      "probs_official": {
+        "Afro-ecuadorians": 0.9999998807907104,
+        "European descendants": 9.625917130051675e-08,
+        "Indigenous": 3.9764014303500517e-10,
+        "Mestizos": 1.515902403603775e-09
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.9999998807907104,
+        "European descendants": 9.625917130051675e-08,
+        "Indigenous": 3.9764014303500517e-10,
+        "Mestizos": 1.515902403603775e-09
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.9999998807907104,
+        "European descendants": 9.625917130051675e-08,
+        "Indigenous": 3.9764014303500517e-10,
+        "Mestizos": 1.515902403603775e-09
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "004_279.JPG",
+      "real_class": "Mestizos",
+      "argmax_official": "European descendants",
+      "argmax_service": "European descendants",
+      "argmax_endpoint": "European descendants",
+      "probs_official": {
+        "Afro-ecuadorians": 0.028393235057592392,
+        "European descendants": 0.8931804895401001,
+        "Indigenous": 0.019959712401032448,
+        "Mestizos": 0.05846656858921051
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.028393235057592392,
+        "European descendants": 0.8931804895401001,
+        "Indigenous": 0.019959712401032448,
+        "Mestizos": 0.05846656858921051
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.028393235057592392,
+        "European descendants": 0.8931804895401001,
+        "Indigenous": 0.019959712401032448,
+        "Mestizos": 0.05846656858921051
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "004_138.JPG",
+      "real_class": "Mestizos",
+      "argmax_official": "European descendants",
+      "argmax_service": "European descendants",
+      "argmax_endpoint": "European descendants",
+      "probs_official": {
+        "Afro-ecuadorians": 0.06296414136886597,
+        "European descendants": 0.5636674761772156,
+        "Indigenous": 0.19614727795124054,
+        "Mestizos": 0.1772211492061615
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.06296414136886597,
+        "European descendants": 0.5636674761772156,
+        "Indigenous": 0.19614727795124054,
+        "Mestizos": 0.1772211492061615
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.06296414136886597,
+        "European descendants": 0.5636674761772156,
+        "Indigenous": 0.19614727795124054,
+        "Mestizos": 0.1772211492061615
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "004_177.JPG",
+      "real_class": "Mestizos",
+      "argmax_official": "Indigenous",
+      "argmax_service": "Indigenous",
+      "argmax_endpoint": "Indigenous",
+      "probs_official": {
+        "Afro-ecuadorians": 0.0214835237711668,
+        "European descendants": 0.0550123006105423,
+        "Indigenous": 0.7291209697723389,
+        "Mestizos": 0.19438320398330688
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.0214835237711668,
+        "European descendants": 0.0550123006105423,
+        "Indigenous": 0.7291209697723389,
+        "Mestizos": 0.19438320398330688
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.0214835237711668,
+        "European descendants": 0.0550123006105423,
+        "Indigenous": 0.7291209697723389,
+        "Mestizos": 0.19438320398330688
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "004_264.JPG",
+      "real_class": "Mestizos",
+      "argmax_official": "Mestizos",
+      "argmax_service": "Mestizos",
+      "argmax_endpoint": "Mestizos",
+      "probs_official": {
+        "Afro-ecuadorians": 0.06871335953474045,
+        "European descendants": 0.26935142278671265,
+        "Indigenous": 0.26449406147003174,
+        "Mestizos": 0.3974410891532898
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.06871335953474045,
+        "European descendants": 0.26935142278671265,
+        "Indigenous": 0.26449406147003174,
+        "Mestizos": 0.3974410891532898
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.06871335953474045,
+        "European descendants": 0.26935142278671265,
+        "Indigenous": 0.26449406147003174,
+        "Mestizos": 0.3974410891532898
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "004_10.JPG",
+      "real_class": "Mestizos",
+      "argmax_official": "Mestizos",
+      "argmax_service": "Mestizos",
+      "argmax_endpoint": "Mestizos",
+      "probs_official": {
+        "Afro-ecuadorians": 0.14577403664588928,
+        "European descendants": 0.30087992548942566,
+        "Indigenous": 0.24187973141670227,
+        "Mestizos": 0.3114663362503052
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.14577403664588928,
+        "European descendants": 0.30087992548942566,
+        "Indigenous": 0.24187973141670227,
+        "Mestizos": 0.3114663362503052
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.14577403664588928,
+        "European descendants": 0.30087992548942566,
+        "Indigenous": 0.24187973141670227,
+        "Mestizos": 0.3114663362503052
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "004_62.JPG",
+      "real_class": "Mestizos",
+      "argmax_official": "Mestizos",
+      "argmax_service": "Mestizos",
+      "argmax_endpoint": "Mestizos",
+      "probs_official": {
+        "Afro-ecuadorians": 0.10749340802431107,
+        "European descendants": 0.2898895740509033,
+        "Indigenous": 0.0895424410700798,
+        "Mestizos": 0.5130745768547058
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.10749340802431107,
+        "European descendants": 0.2898895740509033,
+        "Indigenous": 0.0895424410700798,
+        "Mestizos": 0.5130745768547058
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.10749340802431107,
+        "European descendants": 0.2898895740509033,
+        "Indigenous": 0.0895424410700798,
+        "Mestizos": 0.5130745768547058
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "004_213.JPG",
+      "real_class": "Mestizos",
+      "argmax_official": "Indigenous",
+      "argmax_service": "Indigenous",
+      "argmax_endpoint": "Indigenous",
+      "probs_official": {
+        "Afro-ecuadorians": 0.08289628475904465,
+        "European descendants": 0.20088955760002136,
+        "Indigenous": 0.3585887849330902,
+        "Mestizos": 0.35762545466423035
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.08289628475904465,
+        "European descendants": 0.20088955760002136,
+        "Indigenous": 0.3585887849330902,
+        "Mestizos": 0.35762545466423035
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.08289628475904465,
+        "European descendants": 0.20088955760002136,
+        "Indigenous": 0.3585887849330902,
+        "Mestizos": 0.35762545466423035
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "004_147.JPG",
+      "real_class": "Mestizos",
+      "argmax_official": "Afro-ecuadorians",
+      "argmax_service": "Afro-ecuadorians",
+      "argmax_endpoint": "Afro-ecuadorians",
+      "probs_official": {
+        "Afro-ecuadorians": 0.3479311168193817,
+        "European descendants": 0.20407739281654358,
+        "Indigenous": 0.10028238594532013,
+        "Mestizos": 0.34770911931991577
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.3479311168193817,
+        "European descendants": 0.20407739281654358,
+        "Indigenous": 0.10028238594532013,
+        "Mestizos": 0.34770911931991577
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.3479311168193817,
+        "European descendants": 0.20407739281654358,
+        "Indigenous": 0.10028238594532013,
+        "Mestizos": 0.34770911931991577
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "004_211.JPG",
+      "real_class": "Mestizos",
+      "argmax_official": "European descendants",
+      "argmax_service": "European descendants",
+      "argmax_endpoint": "European descendants",
+      "probs_official": {
+        "Afro-ecuadorians": 0.12063831090927124,
+        "European descendants": 0.385959655046463,
+        "Indigenous": 0.15992091596126556,
+        "Mestizos": 0.3334810137748718
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.12063831090927124,
+        "European descendants": 0.385959655046463,
+        "Indigenous": 0.15992091596126556,
+        "Mestizos": 0.3334810137748718
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.12063831090927124,
+        "European descendants": 0.385959655046463,
+        "Indigenous": 0.15992091596126556,
+        "Mestizos": 0.3334810137748718
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "003_26.JPG",
+      "real_class": "Afro-ecuadorians",
+      "argmax_official": "Afro-ecuadorians",
+      "argmax_service": "Afro-ecuadorians",
+      "argmax_endpoint": "Afro-ecuadorians",
+      "probs_official": {
+        "Afro-ecuadorians": 0.9995657801628113,
+        "European descendants": 0.00037530268309637904,
+        "Indigenous": 4.547110802377574e-05,
+        "Mestizos": 1.3374498848861549e-05
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.9995657801628113,
+        "European descendants": 0.00037530268309637904,
+        "Indigenous": 4.547110802377574e-05,
+        "Mestizos": 1.3374498848861549e-05
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.9995657801628113,
+        "European descendants": 0.00037530268309637904,
+        "Indigenous": 4.547110802377574e-05,
+        "Mestizos": 1.3374498848861549e-05
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "004_252.JPG",
+      "real_class": "Mestizos",
+      "argmax_official": "Mestizos",
+      "argmax_service": "Mestizos",
+      "argmax_endpoint": "Mestizos",
+      "probs_official": {
+        "Afro-ecuadorians": 0.14580769836902618,
+        "European descendants": 0.25545787811279297,
+        "Indigenous": 0.28834980726242065,
+        "Mestizos": 0.310384601354599
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.14580769836902618,
+        "European descendants": 0.25545787811279297,
+        "Indigenous": 0.28834980726242065,
+        "Mestizos": 0.310384601354599
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.14580769836902618,
+        "European descendants": 0.25545787811279297,
+        "Indigenous": 0.28834980726242065,
+        "Mestizos": 0.310384601354599
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "004_94.JPG",
+      "real_class": "Mestizos",
+      "argmax_official": "European descendants",
+      "argmax_service": "European descendants",
+      "argmax_endpoint": "European descendants",
+      "probs_official": {
+        "Afro-ecuadorians": 0.11727772653102875,
+        "European descendants": 0.33673644065856934,
+        "Indigenous": 0.24232885241508484,
+        "Mestizos": 0.3036569058895111
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.11727772653102875,
+        "European descendants": 0.33673644065856934,
+        "Indigenous": 0.24232885241508484,
+        "Mestizos": 0.3036569058895111
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.11727772653102875,
+        "European descendants": 0.33673644065856934,
+        "Indigenous": 0.24232885241508484,
+        "Mestizos": 0.3036569058895111
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "004_40.JPG",
+      "real_class": "Mestizos",
+      "argmax_official": "Mestizos",
+      "argmax_service": "Mestizos",
+      "argmax_endpoint": "Mestizos",
+      "probs_official": {
+        "Afro-ecuadorians": 0.2789457440376282,
+        "European descendants": 0.2122557908296585,
+        "Indigenous": 0.170878067612648,
+        "Mestizos": 0.3379203677177429
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.2789457440376282,
+        "European descendants": 0.2122557908296585,
+        "Indigenous": 0.170878067612648,
+        "Mestizos": 0.3379203677177429
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.2789457440376282,
+        "European descendants": 0.2122557908296585,
+        "Indigenous": 0.170878067612648,
+        "Mestizos": 0.3379203677177429
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "002_49.JPG",
+      "real_class": "European descendants",
+      "argmax_official": "European descendants",
+      "argmax_service": "European descendants",
+      "argmax_endpoint": "European descendants",
+      "probs_official": {
+        "Afro-ecuadorians": 0.1496468186378479,
+        "European descendants": 0.40697208046913147,
+        "Indigenous": 0.18677976727485657,
+        "Mestizos": 0.2566012442111969
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.1496468186378479,
+        "European descendants": 0.40697208046913147,
+        "Indigenous": 0.18677976727485657,
+        "Mestizos": 0.2566012442111969
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.1496468186378479,
+        "European descendants": 0.40697208046913147,
+        "Indigenous": 0.18677976727485657,
+        "Mestizos": 0.2566012442111969
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "004_79.JPG",
+      "real_class": "Mestizos",
+      "argmax_official": "Mestizos",
+      "argmax_service": "Mestizos",
+      "argmax_endpoint": "Mestizos",
+      "probs_official": {
+        "Afro-ecuadorians": 0.1045357882976532,
+        "European descendants": 0.29664018750190735,
+        "Indigenous": 0.15450753271579742,
+        "Mestizos": 0.44431641697883606
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.1045357882976532,
+        "European descendants": 0.29664018750190735,
+        "Indigenous": 0.15450753271579742,
+        "Mestizos": 0.44431641697883606
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.1045357882976532,
+        "European descendants": 0.29664018750190735,
+        "Indigenous": 0.15450753271579742,
+        "Mestizos": 0.44431641697883606
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "004_145.JPG",
+      "real_class": "Mestizos",
+      "argmax_official": "Mestizos",
+      "argmax_service": "Mestizos",
+      "argmax_endpoint": "Mestizos",
+      "probs_official": {
+        "Afro-ecuadorians": 0.24966415762901306,
+        "European descendants": 0.15018779039382935,
+        "Indigenous": 0.13761575520038605,
+        "Mestizos": 0.46253225207328796
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.24966415762901306,
+        "European descendants": 0.15018779039382935,
+        "Indigenous": 0.13761575520038605,
+        "Mestizos": 0.46253225207328796
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.24966415762901306,
+        "European descendants": 0.15018779039382935,
+        "Indigenous": 0.13761575520038605,
+        "Mestizos": 0.46253225207328796
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "004_230.JPG",
+      "real_class": "Mestizos",
+      "argmax_official": "European descendants",
+      "argmax_service": "European descendants",
+      "argmax_endpoint": "European descendants",
+      "probs_official": {
+        "Afro-ecuadorians": 0.07218106836080551,
+        "European descendants": 0.35081231594085693,
+        "Indigenous": 0.24526552855968475,
+        "Mestizos": 0.331741064786911
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.07218106836080551,
+        "European descendants": 0.35081231594085693,
+        "Indigenous": 0.24526552855968475,
+        "Mestizos": 0.331741064786911
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.07218106836080551,
+        "European descendants": 0.35081231594085693,
+        "Indigenous": 0.24526552855968475,
+        "Mestizos": 0.331741064786911
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "002_41.JPG",
+      "real_class": "European descendants",
+      "argmax_official": "Mestizos",
+      "argmax_service": "Mestizos",
+      "argmax_endpoint": "Mestizos",
+      "probs_official": {
+        "Afro-ecuadorians": 0.09462008625268936,
+        "European descendants": 0.2950369715690613,
+        "Indigenous": 0.28812122344970703,
+        "Mestizos": 0.3222217559814453
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.09462008625268936,
+        "European descendants": 0.2950369715690613,
+        "Indigenous": 0.28812122344970703,
+        "Mestizos": 0.3222217559814453
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.09462008625268936,
+        "European descendants": 0.2950369715690613,
+        "Indigenous": 0.28812122344970703,
+        "Mestizos": 0.3222217559814453
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "002_32.JPG",
+      "real_class": "European descendants",
+      "argmax_official": "Indigenous",
+      "argmax_service": "Indigenous",
+      "argmax_endpoint": "Indigenous",
+      "probs_official": {
+        "Afro-ecuadorians": 0.07923181354999542,
+        "European descendants": 0.18890732526779175,
+        "Indigenous": 0.39496010541915894,
+        "Mestizos": 0.3369007706642151
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.07923181354999542,
+        "European descendants": 0.18890732526779175,
+        "Indigenous": 0.39496010541915894,
+        "Mestizos": 0.3369007706642151
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.07923181354999542,
+        "European descendants": 0.18890732526779175,
+        "Indigenous": 0.39496010541915894,
+        "Mestizos": 0.3369007706642151
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "004_52.JPG",
+      "real_class": "Mestizos",
+      "argmax_official": "Afro-ecuadorians",
+      "argmax_service": "Afro-ecuadorians",
+      "argmax_endpoint": "Afro-ecuadorians",
+      "probs_official": {
+        "Afro-ecuadorians": 0.9011086821556091,
+        "European descendants": 0.019529763609170914,
+        "Indigenous": 0.015538179315626621,
+        "Mestizos": 0.06382343918085098
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.9011086821556091,
+        "European descendants": 0.019529763609170914,
+        "Indigenous": 0.015538179315626621,
+        "Mestizos": 0.06382343918085098
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.9011086821556091,
+        "European descendants": 0.019529763609170914,
+        "Indigenous": 0.015538179315626621,
+        "Mestizos": 0.06382343918085098
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "004_78.JPG",
+      "real_class": "Mestizos",
+      "argmax_official": "European descendants",
+      "argmax_service": "European descendants",
+      "argmax_endpoint": "European descendants",
+      "probs_official": {
+        "Afro-ecuadorians": 0.26525792479515076,
+        "European descendants": 0.31817564368247986,
+        "Indigenous": 0.13855646550655365,
+        "Mestizos": 0.27800998091697693
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.26525792479515076,
+        "European descendants": 0.31817564368247986,
+        "Indigenous": 0.13855646550655365,
+        "Mestizos": 0.27800998091697693
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.26525792479515076,
+        "European descendants": 0.31817564368247986,
+        "Indigenous": 0.13855646550655365,
+        "Mestizos": 0.27800998091697693
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "004_187.JPG",
+      "real_class": "Mestizos",
+      "argmax_official": "Indigenous",
+      "argmax_service": "Indigenous",
+      "argmax_endpoint": "Indigenous",
+      "probs_official": {
+        "Afro-ecuadorians": 0.1153518483042717,
+        "European descendants": 0.21441197395324707,
+        "Indigenous": 0.37827950716018677,
+        "Mestizos": 0.29195669293403625
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.1153518483042717,
+        "European descendants": 0.21441197395324707,
+        "Indigenous": 0.37827950716018677,
+        "Mestizos": 0.29195669293403625
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.1153518483042717,
+        "European descendants": 0.21441197395324707,
+        "Indigenous": 0.37827950716018677,
+        "Mestizos": 0.29195669293403625
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "004_29.JPG",
+      "real_class": "Mestizos",
+      "argmax_official": "Mestizos",
+      "argmax_service": "Mestizos",
+      "argmax_endpoint": "Mestizos",
+      "probs_official": {
+        "Afro-ecuadorians": 0.15587182343006134,
+        "European descendants": 0.2916673421859741,
+        "Indigenous": 0.21696101129055023,
+        "Mestizos": 0.3354998528957367
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.15587182343006134,
+        "European descendants": 0.2916673421859741,
+        "Indigenous": 0.21696101129055023,
+        "Mestizos": 0.3354998528957367
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.15587182343006134,
+        "European descendants": 0.2916673421859741,
+        "Indigenous": 0.21696101129055023,
+        "Mestizos": 0.3354998528957367
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "004_35.JPG",
+      "real_class": "Mestizos",
+      "argmax_official": "Mestizos",
+      "argmax_service": "Mestizos",
+      "argmax_endpoint": "Mestizos",
+      "probs_official": {
+        "Afro-ecuadorians": 0.04772181063890457,
+        "European descendants": 0.15199235081672668,
+        "Indigenous": 0.3338983356952667,
+        "Mestizos": 0.4663875102996826
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.04772181063890457,
+        "European descendants": 0.15199235081672668,
+        "Indigenous": 0.3338983356952667,
+        "Mestizos": 0.4663875102996826
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.04772181063890457,
+        "European descendants": 0.15199235081672668,
+        "Indigenous": 0.3338983356952667,
+        "Mestizos": 0.4663875102996826
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "003_30.JPG",
+      "real_class": "Afro-ecuadorians",
+      "argmax_official": "Afro-ecuadorians",
+      "argmax_service": "Afro-ecuadorians",
+      "argmax_endpoint": "Afro-ecuadorians",
+      "probs_official": {
+        "Afro-ecuadorians": 0.999171257019043,
+        "European descendants": 0.0006723428377881646,
+        "Indigenous": 3.0729913760296768e-06,
+        "Mestizos": 0.00015337325748987496
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.999171257019043,
+        "European descendants": 0.0006723428377881646,
+        "Indigenous": 3.0729913760296768e-06,
+        "Mestizos": 0.00015337325748987496
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.999171257019043,
+        "European descendants": 0.0006723428377881646,
+        "Indigenous": 3.0729913760296768e-06,
+        "Mestizos": 0.00015337325748987496
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "003_3.JPG",
+      "real_class": "Afro-ecuadorians",
+      "argmax_official": "Afro-ecuadorians",
+      "argmax_service": "Afro-ecuadorians",
+      "argmax_endpoint": "Afro-ecuadorians",
+      "probs_official": {
+        "Afro-ecuadorians": 0.994687557220459,
+        "European descendants": 0.0023840544745326042,
+        "Indigenous": 0.00021406648738775402,
+        "Mestizos": 0.0027143910992890596
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.994687557220459,
+        "European descendants": 0.0023840544745326042,
+        "Indigenous": 0.00021406648738775402,
+        "Mestizos": 0.0027143910992890596
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.994687557220459,
+        "European descendants": 0.0023840544745326042,
+        "Indigenous": 0.00021406648738775402,
+        "Mestizos": 0.0027143910992890596
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "003_22.JPG",
+      "real_class": "Afro-ecuadorians",
+      "argmax_official": "Afro-ecuadorians",
+      "argmax_service": "Afro-ecuadorians",
+      "argmax_endpoint": "Afro-ecuadorians",
+      "probs_official": {
+        "Afro-ecuadorians": 0.9995065927505493,
+        "European descendants": 0.0004768876824527979,
+        "Indigenous": 8.47388400870841e-06,
+        "Mestizos": 8.051410077314358e-06
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.9995065927505493,
+        "European descendants": 0.0004768876824527979,
+        "Indigenous": 8.47388400870841e-06,
+        "Mestizos": 8.051410077314358e-06
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.9995065927505493,
+        "European descendants": 0.0004768876824527979,
+        "Indigenous": 8.47388400870841e-06,
+        "Mestizos": 8.051410077314358e-06
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "002_24.JPG",
+      "real_class": "European descendants",
+      "argmax_official": "Mestizos",
+      "argmax_service": "Mestizos",
+      "argmax_endpoint": "Mestizos",
+      "probs_official": {
+        "Afro-ecuadorians": 0.27942922711372375,
+        "European descendants": 0.19237864017486572,
+        "Indigenous": 0.14790305495262146,
+        "Mestizos": 0.38028907775878906
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.27942922711372375,
+        "European descendants": 0.19237864017486572,
+        "Indigenous": 0.14790305495262146,
+        "Mestizos": 0.38028907775878906
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.27942922711372375,
+        "European descendants": 0.19237864017486572,
+        "Indigenous": 0.14790305495262146,
+        "Mestizos": 0.38028907775878906
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "004_196.JPG",
+      "real_class": "Mestizos",
+      "argmax_official": "Indigenous",
+      "argmax_service": "Indigenous",
+      "argmax_endpoint": "Indigenous",
+      "probs_official": {
+        "Afro-ecuadorians": 0.025660455226898193,
+        "European descendants": 0.17505373060703278,
+        "Indigenous": 0.5049571990966797,
+        "Mestizos": 0.2943285405635834
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.025660455226898193,
+        "European descendants": 0.17505373060703278,
+        "Indigenous": 0.5049571990966797,
+        "Mestizos": 0.2943285405635834
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.025660455226898193,
+        "European descendants": 0.17505373060703278,
+        "Indigenous": 0.5049571990966797,
+        "Mestizos": 0.2943285405635834
+      },
+      "max_diff": 0.0,
+      "match": true
+    },
+    {
+      "image": "004_132.jpg",
+      "real_class": "Mestizos",
+      "argmax_official": "Afro-ecuadorians",
+      "argmax_service": "Afro-ecuadorians",
+      "argmax_endpoint": "Afro-ecuadorians",
+      "probs_official": {
+        "Afro-ecuadorians": 0.34214359521865845,
+        "European descendants": 0.18225139379501343,
+        "Indigenous": 0.32059234380722046,
+        "Mestizos": 0.15501274168491364
+      },
+      "probs_service": {
+        "Afro-ecuadorians": 0.34214359521865845,
+        "European descendants": 0.18225139379501343,
+        "Indigenous": 0.32059234380722046,
+        "Mestizos": 0.15501274168491364
+      },
+      "probs_endpoint": {
+        "Afro-ecuadorians": 0.34214359521865845,
+        "European descendants": 0.18225139379501343,
+        "Indigenous": 0.32059234380722046,
+        "Mestizos": 0.15501274168491364
+      },
+      "max_diff": 0.0,
+      "match": true
+    }
+  ]
+}

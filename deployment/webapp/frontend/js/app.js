@@ -33,6 +33,9 @@ document.addEventListener("DOMContentLoaded", async () => {
             // Renderizar contenido bajo demanda
             if (targetId === "view-classics") renderClassics();
             if (targetId === "view-sam") renderSAM();
+            if (targetId === "view-sam-v2") {
+                if(typeof renderSamV2 === 'function') renderSamV2();
+            }
             if (targetId === "view-vision") renderVisionPipeline();
         });
     });
@@ -55,7 +58,11 @@ async function updateHealthStatus() {
     if (health) {
         statusDot.className = "dot online";
         statusText.innerHTML = '<span class="dot online"></span> API: Online';
-        modelInfo.textContent = `S.A.M.: ${health.sam_model_status}`;
+        
+        let sam_v1_status = health.sam_v1?.loaded ? "Listo" : "No cargado";
+        let sam_v2_status = health.sam_v2?.loaded ? "Listo" : "No cargado";
+        
+        modelInfo.textContent = `S.A.M. v1: ${sam_v1_status} | S.A.M. v2: ${sam_v2_status}`;
     } else {
         statusDot.className = "dot offline";
         statusText.innerHTML = '<span class="dot offline"></span> API: Offline';

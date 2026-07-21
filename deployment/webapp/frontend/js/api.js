@@ -66,3 +66,41 @@ async function predictImage(modelId, file) {
         throw error;
     }
 }
+
+async function detectFaceSamV2(file) {
+    const formData = new FormData();
+    formData.append("image", file);
+
+    try {
+        const response = await fetch(`${API_BASE}/predict/sam_v2_face_crop/detect-face`, {
+            method: "POST",
+            body: formData
+        });
+        const data = await response.json();
+        if (!response.ok) {
+            throw new Error(data.detail || "Error al detectar rostro");
+        }
+        return data;
+    } catch (error) {
+        throw error;
+    }
+}
+
+async function predictSamV2(cropToken) {
+    try {
+        const response = await fetch(`${API_BASE}/predict/sam_v2_face_crop/predict`, {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify({ crop_token: cropToken })
+        });
+        const data = await response.json();
+        if (!response.ok) {
+            throw new Error(data.detail || "Error en la inferencia");
+        }
+        return data;
+    } catch (error) {
+        throw error;
+    }
+}

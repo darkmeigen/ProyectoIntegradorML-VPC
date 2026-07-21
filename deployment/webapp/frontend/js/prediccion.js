@@ -1,9 +1,11 @@
-// prediccion.js
-
 let currentModelId = null;
 let currentFile = null;
+let isSamV2Mode = false;
+let currentCropToken = null;
 
 function openInference(modelId, modelName) {
+    isSamV2Mode = false;
+    currentCropToken = null;
     currentModelId = modelId;
     document.getElementById("modal-model-name").textContent = modelName;
     
@@ -13,12 +15,36 @@ function openInference(modelId, modelName) {
     hideElement("inference-error");
     hideElement("inference-results");
     
+    const btnClassify = document.getElementById("btn-classify");
+    btnClassify.textContent = "Clasificar imagen";
+    btnClassify.className = "btn btn-primary";
+    
+    showElement("inference-modal");
+}
+
+function openInferenceSamV2(modelId, modelName) {
+    isSamV2Mode = true;
+    currentCropToken = null;
+    currentModelId = modelId;
+    document.getElementById("modal-model-name").textContent = modelName;
+    
+    clearImage();
+    hideElement("inference-loading");
+    hideElement("inference-error");
+    hideElement("inference-results");
+    
+    const btnClassify = document.getElementById("btn-classify");
+    btnClassify.textContent = "Detectar y Recortar Rostro";
+    btnClassify.className = "btn btn-primary";
+    
     showElement("inference-modal");
 }
 
 function closeInference() {
     hideElement("inference-modal");
     currentModelId = null;
+    isSamV2Mode = false;
+    currentCropToken = null;
     clearImage();
 }
 
@@ -70,6 +96,11 @@ function handleFile(file) {
     }
     
     currentFile = file;
+    currentCropToken = null;
+    if (isSamV2Mode) {
+        btnClassify.textContent = "Detectar y Recortar Rostro";
+    }
+    
     hideElement("inference-error");
     hideElement("inference-results");
     
@@ -84,8 +115,16 @@ function handleFile(file) {
 
 function clearImage() {
     currentFile = null;
+    currentCropToken = null;
     fileInput.value = "";
     imagePreview.src = "";
+    
+    if (isSamV2Mode) {
+        btnClassify.textContent = "Detectar y Recortar Rostro";
+    } else {
+        btnClassify.textContent = "Clasificar imagen";
+    }
+    
     showElement("upload-zone");
     hideElement("preview-container");
     hideElement("inference-results");
@@ -110,13 +149,54 @@ btnClassify.addEventListener("click", async () => {
     btnClear.disabled = true;
     
     try {
-        const result = await predictImage(currentModelId, currentFile);
-        renderResults(result);
+        if (isSamV2Mode) {
+            if (!currentCropToken) {
+                // Paso 1: Detectar rostro
+                document.querySelector("#inference-loading p").textContent = "Detectando rostro...";
+                const detectResult = await detectFaceSamV2(currentFile);
+                currentCropToken = detectResult.crop_token;
+                
+                // Actualizar UI con el recorte
+                imagePreview.src = `${API_BASE}/temp-assets/${currentCropToken}`;
+                btnClassify.textContent = "Clasificar Recorte";
+                
+                const timeStr = detectResult.inference_time_ms.toFixed(2);
+                document.getElementById("inference-error").className = "alert alert-info";
+                document.getElementById("inference-error").innerHTML = `<p>Rostro detectado en ${timeStr} ms. Confirma para clasificar.</p>`;
+                showElement("inference-error");
+            } else {
+                // Paso 2: Clasificar
+                document.getElementById("inference-error").className = "alert alert-error";
+                hideElement("inference-error");
+                document.querySelector("#inference-loading p").textContent = "Clasificando...";
+                
+                const result = await predictSamV2(currentCropToken);
+                renderResults(result);
+                
+                // El token se usó y se invalidó
+                currentCropToken = null;
+                btnClassify.disabled = true; // Ya no se puede volver a clasificar sin subir de nuevo
+            }
+        } else {
+            // Modelo Clásico o SAM v1
+            document.querySelector("#inference-loading p").textContent = "Procesando imagen...";
+            const result = await predictImage(currentModelId, currentFile);
+            renderResults(result);
+        }
     } catch (error) {
+        document.getElementById("inference-error").className = "alert alert-error";
         showError(error.message);
+        // Si falló algo en el v2, permitimos volver a intentar si tenemos archivo
+        if (isSamV2Mode && !currentCropToken) {
+            btnClassify.textContent = "Detectar y Recortar Rostro";
+        }
     } finally {
         hideElement("inference-loading");
-        btnClassify.disabled = false;
+        if (!currentCropToken || !isSamV2Mode) {
+            btnClassify.disabled = false;
+        } else if (isSamV2Mode && currentCropToken) {
+            btnClassify.disabled = false;
+        }
         btnClear.disabled = false;
     }
 });
@@ -157,7 +237,6 @@ function renderResults(result) {
     html += `
         <div style="margin-top: 20px; font-size: 12px; color: var(--text-secondary);">
             <p>Tiempo de inferencia: ${result.inference_time_ms.toFixed(2)} ms</p>
-            <p>Preprocesamiento aplicado: VGG16 preprocess_input</p>
         </div>
     `;
     

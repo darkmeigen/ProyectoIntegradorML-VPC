@@ -23,14 +23,20 @@
         <div class="sidebar-content" id="sidebar-content">
             <ul class="nav-list">
                 <li class="nav-group">
-                    <span class="nav-group-title">Machine Learning</span>
+                    <span class="nav-group-title">Machine Learning Clásico</span>
                     <ul class="subnav-list">
                         <li><button class="nav-link active" data-target="view-classics">Modelos Clásicos</button></li>
-                        <li><button class="nav-link" data-target="view-sam">Modelo S.A.M.</button></li>
                     </ul>
                 </li>
                 <li class="nav-group">
                     <button class="nav-link nav-group-title borderless" data-target="view-vision">Visión por Computador</button>
+                </li>
+                <li class="nav-group">
+                    <span class="nav-group-title">Deep Learning (CNN)</span>
+                    <ul class="subnav-list">
+                        <li><button class="nav-link" data-target="view-sam">S.A.M. v1 — Seleccionado</button></li>
+                        <li><button class="nav-link" data-target="view-sam-v2">S.A.M. v2 — Face Crop</button></li>
+                    </ul>
                 </li>
             </ul>
         </div>
@@ -88,16 +94,16 @@
             </div>
         </section>
 
-        <!-- View: Modelo S.A.M. -->
+        <!-- View: Modelo S.A.M. v1 -->
         <section id="view-sam" class="view hidden">
             <div class="header-section">
-                <h1>S.A.M. — Sistema de Aprendizaje Multiclase</h1>
+                <h1>S.A.M. v1 — Sistema de Aprendizaje Multiclase</h1>
                 
                 <div class="alert alert-warning">
                     <div class="alert-icon">⚠️</div>
                     <div class="alert-content">
                         <strong>Advertencia Académica</strong>
-                        <p>Modelo experimental desarrollado con fines académicos. La clasificación representa patrones aprendidos del dataset utilizado y no debe emplearse para determinar la identidad, origen o pertenencia étnica real de una persona ni para tomar decisiones sobre ella.</p>
+                        <p>Modelo desarrollado con fines académicos. La clasificación representa patrones aprendidos del dataset utilizado y no debe emplearse para determinar la identidad, origen o pertenencia étnica real de una persona ni para tomar decisiones sobre ella.</p>
                     </div>
                 </div>
             </div>
@@ -106,18 +112,45 @@
                 <div class="card sam-arch-card">
                     <h3>Arquitectura y Entrenamiento</h3>
                     <ul>
+                        <li><strong>Estado:</strong> Modelo principal seleccionado.</li>
                         <li><strong>Backbone:</strong> VGG16 con pesos ImageNet.</li>
-                        <li><strong>Capas:</strong> 13 convolucionales y 3 densas ocultas (16 parametrizadas según convención) más capa Softmax de cuatro clases.</li>
+                        <li><strong>Capas:</strong> 13 convolucionales y 3 densas ocultas más capa Softmax de cuatro clases.</li>
                         <li><strong>Entrenamiento:</strong> 10 épocas con VGG16 congelada, 10 épocas con fine-tuning de block5.</li>
-                        <li><strong>Balanceo:</strong> Batches exactamente balanceados (cuatro imágenes por clase en cada batch).</li>
-                        <li><strong>Regularización:</strong> Dropout progresivo y L2.</li>
-                        <li><strong>Selección:</strong> F1 macro de Validation. Semillas 42, 52 y 62 evaluadas.</li>
+                        <li><strong>Balanceo:</strong> Batches exactamente balanceados.</li>
                     </ul>
                 </div>
                 
                 <div id="sam-metrics-container">
                     <!-- Métricas cargadas via JS -->
                 </div>
+            </div>
+        </section>
+
+        <!-- View: Modelo S.A.M. v2 -->
+        <section id="view-sam-v2" class="view hidden">
+            <div class="header-section">
+                <h1>S.A.M. v2 — Face Crop</h1>
+                <div class="badge badge-warning" style="display:inline-block; margin-bottom:15px; border:1px solid var(--primary-color); background-color:rgba(9, 114, 211, 0.05); color:var(--text-secondary); padding:5px 10px; border-radius:4px;">
+                    Experimento no seleccionado
+                </div>
+                
+                <div class="alert alert-warning">
+                    <div class="alert-icon">⚠️</div>
+                    <div class="alert-content">
+                        <strong>Advertencia Académica</strong>
+                        <p>S.A.M. v2 es un experimento académico no seleccionado como modelo principal. Sus resultados representan patrones aprendidos del dataset utilizado y no permiten determinar la identidad, origen o pertenencia étnica real de una persona.</p>
+                    </div>
+                </div>
+
+                <div class="card" style="margin-top: 20px;">
+                    <h3>Objetivo</h3>
+                    <p>Evaluar si la detección y el recorte facial estandarizado reducen la sensibilidad al fondo, distancia y encuadre.</p>
+                    <p class="text-secondary">S.A.M. v2 aplica detección y recorte facial estandarizado antes de la clasificación. En las condiciones evaluadas no superó el rendimiento de S.A.M. v1 en Validation, por lo que se conserva como experimento comparativo.</p>
+                </div>
+            </div>
+
+            <div class="sam-content" id="sam-v2-metrics-container">
+                <!-- V2 Metrics and comparisons via JS -->
             </div>
         </section>
 
