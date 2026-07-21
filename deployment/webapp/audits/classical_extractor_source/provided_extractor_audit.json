@@ -1,0 +1,9 @@
+{
+    "sha256":  "03C5C2649297C1DECE87D2D8CF39E2233D70CBDBD29DC9C13E0CC1C4FCCF9958",
+    "execution_allowed":  false,
+    "imported_by_webapp":  false,
+    "source_type":  "user_provided_literal_source",
+    "size_bytes":  9302,
+    "defines_raw_image_preprocessing":  false,
+    "defines_feature_extraction":  true
+}
