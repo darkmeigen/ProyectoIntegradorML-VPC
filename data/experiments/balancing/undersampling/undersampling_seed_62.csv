@@ -1,0 +1,141 @@
+image_id,class_id,class_name,split_original,balancing_scenario,seed
+01c35c8c9590839a,1,European descendants,train,undersampling,62
+0698bcb76a8cf52f,3,Mestizos,train,undersampling,62
+0ae4cc7798c7cfde,1,European descendants,train,undersampling,62
+1163f13eb9aed862,0,Afro-ecuadorians,train,undersampling,62
+15b1f7203b57db4f,0,Afro-ecuadorians,train,undersampling,62
+16488ca2248efee7,2,Indigenous,train,undersampling,62
+16dcf0ceec9e978e,3,Mestizos,train,undersampling,62
+19349dc2a66bce22,3,Mestizos,train,undersampling,62
+1a04610d25c173f8,2,Indigenous,train,undersampling,62
+1c2e0f308596b0c2,0,Afro-ecuadorians,train,undersampling,62
+1daf24d0c73fabaa,1,European descendants,train,undersampling,62
+1dc26dfc39919f09,0,Afro-ecuadorians,train,undersampling,62
+20b4bb81350ae28b,1,European descendants,train,undersampling,62
+2221b954ff7d4fb6,2,Indigenous,train,undersampling,62
+22893897b0484c3a,3,Mestizos,train,undersampling,62
+2350c377268ed7fa,1,European descendants,train,undersampling,62
+23cf7b08edfedeb8,2,Indigenous,train,undersampling,62
+28b5607218afe5af,3,Mestizos,train,undersampling,62
+2b52f6b8f82500bb,3,Mestizos,train,undersampling,62
+2de09fbdfcba341d,3,Mestizos,train,undersampling,62
+306e54eef48645b9,2,Indigenous,train,undersampling,62
+310ec117b4f1c8bd,0,Afro-ecuadorians,train,undersampling,62
+32eedba07a008190,0,Afro-ecuadorians,train,undersampling,62
+346af77f029e0ae3,3,Mestizos,train,undersampling,62
+358d65ba50ee492d,2,Indigenous,train,undersampling,62
+363829ece529339e,1,European descendants,train,undersampling,62
+36b814cdaeca6551,3,Mestizos,train,undersampling,62
+39039326a764aa0d,0,Afro-ecuadorians,train,undersampling,62
+3b107780edf13d26,0,Afro-ecuadorians,train,undersampling,62
+3f7bc4cbb5714af5,3,Mestizos,train,undersampling,62
+3f804f2c8f25ac36,1,European descendants,train,undersampling,62
+405317cbc3e70a7e,0,Afro-ecuadorians,train,undersampling,62
+41a47b6123adc797,3,Mestizos,train,undersampling,62
+4500e66cc7a636f1,1,European descendants,train,undersampling,62
+4513c6f26a47270c,2,Indigenous,train,undersampling,62
+45c3094e0f965c7d,0,Afro-ecuadorians,train,undersampling,62
+45e2bc7924372047,2,Indigenous,train,undersampling,62
+4614b37b9f32dd8f,1,European descendants,train,undersampling,62
+4683b36b3075ddac,1,European descendants,train,undersampling,62
+472c7b63caa37ccb,2,Indigenous,train,undersampling,62
+490bf6d15d670b44,1,European descendants,train,undersampling,62
+4ec35c47f4bcc4f8,1,European descendants,train,undersampling,62
+4fffeb67c33b1f4e,3,Mestizos,train,undersampling,62
+51a5695163156515,2,Indigenous,train,undersampling,62
+52a73476ae8c96c9,1,European descendants,train,undersampling,62
+536f3097d2ea0170,3,Mestizos,train,undersampling,62
+555cdd71cc9c7680,3,Mestizos,train,undersampling,62
+56d44bb5e1846f0d,2,Indigenous,train,undersampling,62
+56eed79e5a979b84,1,European descendants,train,undersampling,62
+57e4ada6c6e5cc1f,0,Afro-ecuadorians,train,undersampling,62
+59f49e9917c8f72e,0,Afro-ecuadorians,train,undersampling,62
+5a05f2af1541a5f4,0,Afro-ecuadorians,train,undersampling,62
+5ad42932e72f3e46,0,Afro-ecuadorians,train,undersampling,62
+5da450cb6224aaf4,1,European descendants,train,undersampling,62
+5e75e7d576e9a4a2,1,European descendants,train,undersampling,62
+5f3fd17b965ca0f0,1,European descendants,train,undersampling,62
+61a8fb1f1b0fd4e1,0,Afro-ecuadorians,train,undersampling,62
+61ee62ff5d9e1c1a,3,Mestizos,train,undersampling,62
+649005b3ba326f6f,1,European descendants,train,undersampling,62
+64d5a830fda6d222,0,Afro-ecuadorians,train,undersampling,62
+682aede554327fae,3,Mestizos,train,undersampling,62
+6c99d85d4356b990,2,Indigenous,train,undersampling,62
+73464981bb2865ed,2,Indigenous,train,undersampling,62
+739e09e01ce0ec71,0,Afro-ecuadorians,train,undersampling,62
+74e137de81023a31,2,Indigenous,train,undersampling,62
+74f64ef08db3f0ce,1,European descendants,train,undersampling,62
+79a16dfc063c7c40,1,European descendants,train,undersampling,62
+7b9b2e2c6154c8cc,0,Afro-ecuadorians,train,undersampling,62
+7bb3d7f58e3b1860,2,Indigenous,train,undersampling,62
+7bc84d3d62bf6956,1,European descendants,train,undersampling,62
+7c1f3ba7659b8827,3,Mestizos,train,undersampling,62
+7c5f435c6b8a3008,1,European descendants,train,undersampling,62
+7d158b7dfb8f7ad2,2,Indigenous,train,undersampling,62
+7d4ff1d4f32c7986,3,Mestizos,train,undersampling,62
+7d97d2b9e1bbe6f9,3,Mestizos,train,undersampling,62
+81f08d75a03f5e75,3,Mestizos,train,undersampling,62
+83c929466c8b552f,0,Afro-ecuadorians,train,undersampling,62
+8684cf56a44045ac,3,Mestizos,train,undersampling,62
+86a5d636aa74f8c9,2,Indigenous,train,undersampling,62
+873ce9942f55fc0b,0,Afro-ecuadorians,train,undersampling,62
+8aa20b197b9fa357,0,Afro-ecuadorians,train,undersampling,62
+8c65e7167357f375,2,Indigenous,train,undersampling,62
+8eca19e66d446c76,2,Indigenous,train,undersampling,62
+91791d680433da23,1,European descendants,train,undersampling,62
+9189d1998e68d88f,2,Indigenous,train,undersampling,62
+958f090f614a380b,2,Indigenous,train,undersampling,62
+986e99bab096819f,2,Indigenous,train,undersampling,62
+995b6e835a1ac91b,1,European descendants,train,undersampling,62
+997667c29ff33d00,0,Afro-ecuadorians,train,undersampling,62
+9b5b63b6f3088673,2,Indigenous,train,undersampling,62
+9ef3000454a0c035,2,Indigenous,train,undersampling,62
+a29c44514950e0bc,2,Indigenous,train,undersampling,62
+a62db90c5d5c6091,1,European descendants,train,undersampling,62
+a67874177c827c7e,3,Mestizos,train,undersampling,62
+a6b773cf03b2eddd,1,European descendants,train,undersampling,62
+a6f70704b92645e7,2,Indigenous,train,undersampling,62
+a6fc24c0e60ffa84,0,Afro-ecuadorians,train,undersampling,62
+a73a208eccae3936,3,Mestizos,train,undersampling,62
+a98cda1d2e7ae175,0,Afro-ecuadorians,train,undersampling,62
+a9928d1d52bde3aa,2,Indigenous,train,undersampling,62
+ab731618beb2eb70,2,Indigenous,train,undersampling,62
+abb78cb0f2186011,3,Mestizos,train,undersampling,62
+ac5179d881fef3d5,1,European descendants,train,undersampling,62
+b1a276f50e749cb2,3,Mestizos,train,undersampling,62
+b3a58245840d84c6,0,Afro-ecuadorians,train,undersampling,62
+b6c4cb3ddc008cee,2,Indigenous,train,undersampling,62
+b7c41b76ebec05a1,3,Mestizos,train,undersampling,62
+bb0b0d3efcc64636,1,European descendants,train,undersampling,62
+bfba20e23203848e,0,Afro-ecuadorians,train,undersampling,62
+c0bae369e2733627,0,Afro-ecuadorians,train,undersampling,62
+c5ddad19b91d3b3d,3,Mestizos,train,undersampling,62
+c6521dd30732bb34,2,Indigenous,train,undersampling,62
+c6904a15aaeb03c2,1,European descendants,train,undersampling,62
+c8d882d719c2da4a,3,Mestizos,train,undersampling,62
+cc876d148d615fd4,2,Indigenous,train,undersampling,62
+ccaefd9fc2518de2,3,Mestizos,train,undersampling,62
+cf2c735736c30942,3,Mestizos,train,undersampling,62
+cfbee245bba6af04,0,Afro-ecuadorians,train,undersampling,62
+d3244b962bcd72ad,1,European descendants,train,undersampling,62
+d332b4a5d6c6fc5d,1,European descendants,train,undersampling,62
+d5a397d6c323d4cc,2,Indigenous,train,undersampling,62
+d6004eb68097b033,0,Afro-ecuadorians,train,undersampling,62
+d724be879ec29407,1,European descendants,train,undersampling,62
+d7ef9d7f593a5de5,1,European descendants,train,undersampling,62
+d9ae300d2f3093c0,3,Mestizos,train,undersampling,62
+deb624c019e950ad,3,Mestizos,train,undersampling,62
+df9ad0202ae4cf67,2,Indigenous,train,undersampling,62
+e2445eb0ab7913d9,3,Mestizos,train,undersampling,62
+e801302fa65c3fe4,1,European descendants,train,undersampling,62
+eab1a1d67c5b251b,1,European descendants,train,undersampling,62
+eb4757c09bd37cee,2,Indigenous,train,undersampling,62
+ee718269323c1b8c,0,Afro-ecuadorians,train,undersampling,62
+ef4e586a36542fd7,2,Indigenous,train,undersampling,62
+effa7cca2c545750,0,Afro-ecuadorians,train,undersampling,62
+f2f50c87960334b8,0,Afro-ecuadorians,train,undersampling,62
+fa8323f0008808a6,3,Mestizos,train,undersampling,62
+fb172e4216117861,0,Afro-ecuadorians,train,undersampling,62
+fcb52357023a73dd,3,Mestizos,train,undersampling,62
+fd4465126782192a,0,Afro-ecuadorians,train,undersampling,62
+fe8375aa537c6119,0,Afro-ecuadorians,train,undersampling,62

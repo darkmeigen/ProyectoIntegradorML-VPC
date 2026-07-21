@@ -1,0 +1,13 @@
+{
+    "tested_images": 20,
+    "hog": {
+        "recovered": true,
+        "match_rate": 1.0,
+        "parameters_used": "CLAHE + BilateralFilter, HOG(orientations=9, pixels_per_cell=(8,8), cells_per_block=(2,2))"
+    },
+    "lbp": {
+        "recovered": true,
+        "match_rate": 1.0,
+        "parameters_used": "CLAHE + BilateralFilter, LBP(R=1, P=8, uniform, grid=4x4)"
+    }
+}

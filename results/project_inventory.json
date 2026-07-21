@@ -1,0 +1,89 @@
+{
+    "project_name": "ProyectoIntegradorML-VCP",
+    "status": "baseline_frozen",
+    "git_tag": "v1.0-resultados-finales",
+    "new_branch": "experiment/dataset-balancing",
+    "dataset": {
+        "classes": ["Afro-ecuadorians", "European descendants", "Indigenous", "Mestizos"],
+        "train_distribution": {
+            "Afro-ecuadorians": 35,
+            "European descendants": 35,
+            "Indigenous": 35,
+            "Mestizos": 196
+        },
+        "features": {
+            "hog": 8100,
+            "lbp": 160,
+            "hu": 7
+        },
+        "extraction_scripts": "MISSING_VERIFICATION",
+        "hog_extraction_params": "MISSING_VERIFICATION",
+        "lbp_extraction_params": "MISSING_VERIFICATION",
+        "preprocessing_steps": "MISSING_VERIFICATION"
+    },
+    "finalist_models": {
+        "svm_lbp": {
+            "path": "models/classical/optimized/finalists/svm_finalist.joblib",
+            "descriptor": "lbp",
+            "classifier": "svm",
+            "frozen_hyperparameters": {
+                "sampler": "RandomOverSampler(random_state=42)",
+                "norm": "Normalizer()",
+                "classifier__tol": 0.0001,
+                "classifier__shrinking": true,
+                "classifier__kernel": "linear",
+                "classifier__class_weight": null,
+                "classifier__C": 0.01
+            },
+            "metrics_validation": {
+                "f1_macro": 0.3919,
+                "balanced_accuracy": 0.4178,
+                "accuracy": 0.5227
+            },
+            "metrics_test": {
+                "f1_macro": 0.4605,
+                "balanced_accuracy": 0.4747,
+                "accuracy": 0.5692
+            }
+        },
+        "rf_hog": {
+            "path": "models/classical/optimized/finalists/random_forest_finalist.joblib",
+            "descriptor": "hog",
+            "classifier": "random_forest",
+            "frozen_hyperparameters": {
+                "selector__k": 512,
+                "sampler": "PassthroughSampler()",
+                "classifier__n_estimators": 200,
+                "classifier__min_samples_split": 2,
+                "classifier__min_samples_leaf": 1,
+                "classifier__max_features": 0.25,
+                "classifier__max_depth": null,
+                "classifier__criterion": "log_loss",
+                "classifier__class_weight": "balanced",
+                "classifier__bootstrap": true
+            },
+            "metrics_validation": {
+                "f1_macro": 0.4371,
+                "balanced_accuracy": 0.3748,
+                "accuracy": 0.6247
+            },
+            "metrics_test": {
+                "f1_macro": 0.4611,
+                "balanced_accuracy": 0.4627,
+                "accuracy": 0.6153
+            }
+        },
+        "cnn_balanced_batches": {
+            "path": "models/cnn/experiments/balanced_batches/best_model_finetuned.keras",
+            "metrics_test": {
+                "f1_macro": 0.5588,
+                "balanced_accuracy": 0.6026,
+                "accuracy": 0.6923
+            }
+        }
+    },
+    "anomalies": [
+        "No se encontraron scripts de extracción de características para HOG ni LBP en el repositorio.",
+        "Los parámetros exactos y el preprocesamiento previo de HOG y LBP no pueden verificarse."
+    ]
+}

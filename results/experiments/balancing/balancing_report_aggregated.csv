@@ -1,0 +1,5 @@
+Escenario,Modelo,Val_Accuracy,Val_Balanced_Accuracy,Val_F1_Macro,Val_Recall_Min,Overfitting_Gap_F1
+Undersampling (Mean ± Std),SVM (LBP),0.3906 ± 0.0542,0.4152 ± 0.0487,0.3537 ± 0.0444,0.1905 ± 0.0824,0.2747 ± 0.0180
+Undersampling (Mean ± Std),RF (HOG),0.4114 ± 0.0361,0.4658 ± 0.0151,0.3910 ± 0.0119,0.2460 ± 0.0901,0.2826 ± 0.0307
+Oversampling (Mean ± Std),SVM (LBP),0.5208 ± 0.0090,0.4152 ± 0.0206,0.3568 ± 0.0206,0.0000 ± 0.0000,0.3067 ± 0.0215
+Oversampling (Mean ± Std),RF (HOG),0.5677 ± 0.0394,0.3854 ± 0.0507,0.3743 ± 0.0456,0.0000 ± 0.0000,0.6257 ± 0.0456

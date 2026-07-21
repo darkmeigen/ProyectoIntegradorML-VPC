@@ -1,0 +1,18 @@
+{
+    "inconsistency_audit": {
+        "issue": "Discrepancia entre los valores reportados previamente (0.3540, 0.4208) y los registrados en project_inventory.json (0.3919, 0.4371).",
+        "explanation": "Los valores 0.3919 y 0.4371 provienen de la variable 'best_cv_score' almacenada en los metadatos de los modelos (.joblib). Estos valores representan el rendimiento promedio (F1 Macro) obtenido en la validación cruzada interna (5-Fold CV) EXCLUSIVAMENTE sobre el conjunto de entrenamiento (Train). Por otro lado, los valores 0.3540 y 0.4208 provienen de la evaluación final del modelo sobre el conjunto de validación aislado (Validation set).",
+        "sources": {
+            "0.3919_and_0.4371": [
+                "models/classical/optimized/svm/lbp/metadata.json (campo 'best_cv_score')",
+                "models/classical/optimized/random_forest/hog/metadata.json (campo 'best_cv_score')"
+            ],
+            "0.3540_and_0.4208": [
+                "results/classical/optimized/validation/lbp_svm_metrics.json (campo 'f1_macro')",
+                "results/classical/optimized/validation/hog_random_forest_metrics.json (campo 'f1_macro')",
+                "results/classical/optimized/comparisons/two_finalists_validation.csv"
+            ]
+        },
+        "official_validation_metric": "Los valores oficiales de validación externa (sobre split='validation') son 0.3540 para LBP+SVM y 0.4208 para HOG+Random Forest. Ninguna métrica fue recalculada de forma incorrecta, simplemente se comparó una métrica de CV (interna) con una métrica Hold-out (externa)."
+    }
+}

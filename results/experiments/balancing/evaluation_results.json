@@ -1,0 +1,2447 @@
+{
+    "A_historical_lbp_svm": {
+        "train_set": {
+            "accuracy": 0.8471760797342193,
+            "balanced_accuracy": 0.9061224489795918,
+            "f1_macro": 0.8274590790756879,
+            "f1_weighted": 0.8510203329986958,
+            "recall_min": 0.7959183673469388,
+            "recall_max": 0.9714285714285714,
+            "recall_diff": 0.17551020408163265,
+            "recall_per_class": [
+                0.9714285714285714,
+                0.9428571428571428,
+                0.9142857142857143,
+                0.7959183673469388
+            ],
+            "confusion_matrix": [
+                [
+                    34,
+                    0,
+                    0,
+                    1
+                ],
+                [
+                    0,
+                    33,
+                    0,
+                    2
+                ],
+                [
+                    0,
+                    0,
+                    32,
+                    3
+                ],
+                [
+                    10,
+                    18,
+                    12,
+                    156
+                ]
+            ],
+            "pred_distribution": {
+                "3": 162,
+                "1": 51,
+                "0": 44,
+                "2": 44
+            },
+            "train_time": 0.0,
+            "inference_time": 0.012067794799804688,
+            "model_size": 677517
+        },
+        "train_orig": {
+            "accuracy": 0.8471760797342193,
+            "balanced_accuracy": 0.9061224489795918,
+            "f1_macro": 0.8274590790756879,
+            "f1_weighted": 0.8510203329986958,
+            "recall_min": 0.7959183673469388,
+            "recall_max": 0.9714285714285714,
+            "recall_diff": 0.17551020408163265,
+            "recall_per_class": [
+                0.9714285714285714,
+                0.9428571428571428,
+                0.9142857142857143,
+                0.7959183673469388
+            ],
+            "confusion_matrix": [
+                [
+                    34,
+                    0,
+                    0,
+                    1
+                ],
+                [
+                    0,
+                    33,
+                    0,
+                    2
+                ],
+                [
+                    0,
+                    0,
+                    32,
+                    3
+                ],
+                [
+                    10,
+                    18,
+                    12,
+                    156
+                ]
+            ],
+            "pred_distribution": {
+                "3": 162,
+                "1": 51,
+                "0": 44,
+                "2": 44
+            },
+            "train_time": 0.0,
+            "inference_time": 0.0,
+            "model_size": 0
+        },
+        "val": {
+            "accuracy": 0.484375,
+            "balanced_accuracy": 0.41666666666666663,
+            "f1_macro": 0.35400973969099253,
+            "f1_weighted": 0.4953721140034334,
+            "recall_min": 0.0,
+            "recall_max": 1.0,
+            "recall_diff": 1.0,
+            "recall_per_class": [
+                1.0,
+                0.14285714285714285,
+                0.0,
+                0.5238095238095238
+            ],
+            "confusion_matrix": [
+                [
+                    8,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    1,
+                    5
+                ],
+                [
+                    1,
+                    2,
+                    0,
+                    4
+                ],
+                [
+                    6,
+                    7,
+                    7,
+                    22
+                ]
+            ],
+            "pred_distribution": {
+                "3": 31,
+                "0": 15,
+                "1": 10,
+                "2": 8
+            },
+            "train_time": 0,
+            "inference_time": 0.0025081634521484375,
+            "model_size": 677517
+        },
+        "gap_val_train_orig": 0.4734493393846954
+    },
+    "A_historical_hog_rf": {
+        "train_set": {
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "f1_macro": 1.0,
+            "f1_weighted": 1.0,
+            "recall_min": 1.0,
+            "recall_max": 1.0,
+            "recall_diff": 0.0,
+            "recall_per_class": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+            ],
+            "confusion_matrix": [
+                [
+                    35,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    35,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    35,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    196
+                ]
+            ],
+            "pred_distribution": {
+                "3": 196,
+                "0": 35,
+                "1": 35,
+                "2": 35
+            },
+            "train_time": 0.0,
+            "inference_time": 0.025768280029296875,
+            "model_size": 1661278
+        },
+        "train_orig": {
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "f1_macro": 1.0,
+            "f1_weighted": 1.0,
+            "recall_min": 1.0,
+            "recall_max": 1.0,
+            "recall_diff": 0.0,
+            "recall_per_class": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+            ],
+            "confusion_matrix": [
+                [
+                    35,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    35,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    35,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    196
+                ]
+            ],
+            "pred_distribution": {
+                "3": 196,
+                "0": 35,
+                "1": 35,
+                "2": 35
+            },
+            "train_time": 0.0,
+            "inference_time": 0.0,
+            "model_size": 0
+        },
+        "val": {
+            "accuracy": 0.6875,
+            "balanced_accuracy": 0.44345238095238093,
+            "f1_macro": 0.42084986487263526,
+            "f1_weighted": 0.6302990771088494,
+            "recall_min": 0.0,
+            "recall_max": 0.8809523809523809,
+            "recall_diff": 0.8809523809523809,
+            "recall_per_class": [
+                0.75,
+                0.0,
+                0.14285714285714285,
+                0.8809523809523809
+            ],
+            "confusion_matrix": [
+                [
+                    6,
+                    0,
+                    0,
+                    2
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    7
+                ],
+                [
+                    1,
+                    0,
+                    1,
+                    5
+                ],
+                [
+                    2,
+                    0,
+                    3,
+                    37
+                ]
+            ],
+            "pred_distribution": {
+                "3": 51,
+                "0": 9,
+                "2": 4
+            },
+            "train_time": 0,
+            "inference_time": 0.015669584274291992,
+            "model_size": 1661278
+        },
+        "gap_val_train_orig": 0.5791501351273647
+    },
+    "B_control_lbp_svm": {
+        "train_set": {
+            "accuracy": 0.7774086378737541,
+            "balanced_accuracy": 0.5331632653061225,
+            "f1_macro": 0.5835726187688006,
+            "f1_weighted": 0.7285544195482383,
+            "recall_min": 0.11428571428571428,
+            "recall_max": 0.9897959183673469,
+            "recall_diff": 0.8755102040816326,
+            "recall_per_class": [
+                0.7142857142857143,
+                0.11428571428571428,
+                0.3142857142857143,
+                0.9897959183673469
+            ],
+            "confusion_matrix": [
+                [
+                    25,
+                    0,
+                    1,
+                    9
+                ],
+                [
+                    0,
+                    4,
+                    0,
+                    31
+                ],
+                [
+                    0,
+                    0,
+                    11,
+                    24
+                ],
+                [
+                    2,
+                    0,
+                    0,
+                    194
+                ]
+            ],
+            "pred_distribution": {
+                "3": 258,
+                "0": 27,
+                "2": 12,
+                "1": 4
+            },
+            "train_time": 0.00914144515991211,
+            "inference_time": 0.003129720687866211,
+            "model_size": 303257
+        },
+        "train_orig": {
+            "accuracy": 0.7774086378737541,
+            "balanced_accuracy": 0.5331632653061225,
+            "f1_macro": 0.5835726187688006,
+            "f1_weighted": 0.7285544195482383,
+            "recall_min": 0.11428571428571428,
+            "recall_max": 0.9897959183673469,
+            "recall_diff": 0.8755102040816326,
+            "recall_per_class": [
+                0.7142857142857143,
+                0.11428571428571428,
+                0.3142857142857143,
+                0.9897959183673469
+            ],
+            "confusion_matrix": [
+                [
+                    25,
+                    0,
+                    1,
+                    9
+                ],
+                [
+                    0,
+                    4,
+                    0,
+                    31
+                ],
+                [
+                    0,
+                    0,
+                    11,
+                    24
+                ],
+                [
+                    2,
+                    0,
+                    0,
+                    194
+                ]
+            ],
+            "pred_distribution": {
+                "3": 258,
+                "0": 27,
+                "2": 12,
+                "1": 4
+            },
+            "train_time": 0.0,
+            "inference_time": 0.0,
+            "model_size": 0
+        },
+        "val": {
+            "accuracy": 0.65625,
+            "balanced_accuracy": 0.37648809523809523,
+            "f1_macro": 0.33362573099415205,
+            "f1_weighted": 0.5806286549707602,
+            "recall_min": 0.0,
+            "recall_max": 0.8809523809523809,
+            "recall_diff": 0.8809523809523809,
+            "recall_per_class": [
+                0.625,
+                0.0,
+                0.0,
+                0.8809523809523809
+            ],
+            "confusion_matrix": [
+                [
+                    5,
+                    0,
+                    0,
+                    3
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    7
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    6
+                ],
+                [
+                    4,
+                    0,
+                    1,
+                    37
+                ]
+            ],
+            "pred_distribution": {
+                "3": 53,
+                "0": 10,
+                "2": 1
+            },
+            "train_time": 0,
+            "inference_time": 0.0010013580322265625,
+            "model_size": 303257
+        },
+        "gap_val_train_orig": 0.24994688777464857
+    },
+    "B_control_hog_rf": {
+        "train_set": {
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "f1_macro": 1.0,
+            "f1_weighted": 1.0,
+            "recall_min": 1.0,
+            "recall_max": 1.0,
+            "recall_diff": 0.0,
+            "recall_per_class": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+            ],
+            "confusion_matrix": [
+                [
+                    35,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    35,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    35,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    196
+                ]
+            ],
+            "pred_distribution": {
+                "3": 196,
+                "0": 35,
+                "1": 35,
+                "2": 35
+            },
+            "train_time": 2.331993341445923,
+            "inference_time": 0.018173694610595703,
+            "model_size": 1587370
+        },
+        "train_orig": {
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "f1_macro": 1.0,
+            "f1_weighted": 1.0,
+            "recall_min": 1.0,
+            "recall_max": 1.0,
+            "recall_diff": 0.0,
+            "recall_per_class": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+            ],
+            "confusion_matrix": [
+                [
+                    35,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    35,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    35,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    196
+                ]
+            ],
+            "pred_distribution": {
+                "3": 196,
+                "0": 35,
+                "1": 35,
+                "2": 35
+            },
+            "train_time": 0.0,
+            "inference_time": 0.0,
+            "model_size": 0
+        },
+        "val": {
+            "accuracy": 0.703125,
+            "balanced_accuracy": 0.36904761904761907,
+            "f1_macro": 0.36963696369636967,
+            "f1_weighted": 0.6161303630363038,
+            "recall_min": 0.0,
+            "recall_max": 0.9761904761904762,
+            "recall_diff": 0.9761904761904762,
+            "recall_per_class": [
+                0.5,
+                0.0,
+                0.0,
+                0.9761904761904762
+            ],
+            "confusion_matrix": [
+                [
+                    4,
+                    0,
+                    0,
+                    4
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    7
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    7
+                ],
+                [
+                    0,
+                    0,
+                    1,
+                    41
+                ]
+            ],
+            "pred_distribution": {
+                "3": 59,
+                "0": 4,
+                "2": 1
+            },
+            "train_time": 0,
+            "inference_time": 0.011199474334716797,
+            "model_size": 1587370
+        },
+        "gap_val_train_orig": 0.6303630363036303
+    },
+    "C_undersampling_seed_42_lbp_svm": {
+        "train_set": {
+            "accuracy": 0.8428571428571429,
+            "balanced_accuracy": 0.8428571428571429,
+            "f1_macro": 0.8461352753432189,
+            "f1_weighted": 0.8461352753432189,
+            "recall_min": 0.8,
+            "recall_max": 0.8857142857142857,
+            "recall_diff": 0.08571428571428563,
+            "recall_per_class": [
+                0.8285714285714286,
+                0.8,
+                0.8857142857142857,
+                0.8571428571428571
+            ],
+            "confusion_matrix": [
+                [
+                    29,
+                    0,
+                    2,
+                    4
+                ],
+                [
+                    0,
+                    28,
+                    2,
+                    5
+                ],
+                [
+                    0,
+                    0,
+                    31,
+                    4
+                ],
+                [
+                    0,
+                    4,
+                    1,
+                    30
+                ]
+            ],
+            "pred_distribution": {
+                "3": 43,
+                "2": 36,
+                "1": 32,
+                "0": 29
+            },
+            "train_time": 0.0030126571655273438,
+            "inference_time": 0.0010023117065429688,
+            "model_size": 180729
+        },
+        "train_orig": {
+            "accuracy": 0.584717607973422,
+            "balanced_accuracy": 0.7408163265306122,
+            "f1_macro": 0.5979091886805135,
+            "f1_weighted": 0.5950654279823232,
+            "recall_min": 0.4489795918367347,
+            "recall_max": 0.8857142857142857,
+            "recall_diff": 0.436734693877551,
+            "recall_per_class": [
+                0.8285714285714286,
+                0.8,
+                0.8857142857142857,
+                0.4489795918367347
+            ],
+            "confusion_matrix": [
+                [
+                    29,
+                    0,
+                    2,
+                    4
+                ],
+                [
+                    0,
+                    28,
+                    2,
+                    5
+                ],
+                [
+                    0,
+                    0,
+                    31,
+                    4
+                ],
+                [
+                    11,
+                    51,
+                    46,
+                    88
+                ]
+            ],
+            "pred_distribution": {
+                "3": 101,
+                "2": 81,
+                "1": 79,
+                "0": 40
+            },
+            "train_time": 0.0,
+            "inference_time": 0.0,
+            "model_size": 0
+        },
+        "val": {
+            "accuracy": 0.328125,
+            "balanced_accuracy": 0.3616071428571428,
+            "f1_macro": 0.30332167832167833,
+            "f1_weighted": 0.3613964160839161,
+            "recall_min": 0.14285714285714285,
+            "recall_max": 0.875,
+            "recall_diff": 0.7321428571428572,
+            "recall_per_class": [
+                0.875,
+                0.14285714285714285,
+                0.14285714285714285,
+                0.2857142857142857
+            ],
+            "confusion_matrix": [
+                [
+                    7,
+                    0,
+                    1,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    2,
+                    4
+                ],
+                [
+                    2,
+                    2,
+                    1,
+                    2
+                ],
+                [
+                    5,
+                    10,
+                    15,
+                    12
+                ]
+            ],
+            "pred_distribution": {
+                "2": 19,
+                "3": 18,
+                "0": 14,
+                "1": 13
+            },
+            "train_time": 0,
+            "inference_time": 0.0015025138854980469,
+            "model_size": 180729
+        },
+        "gap_val_train_orig": 0.2945875103588351
+    },
+    "C_undersampling_seed_42_hog_rf": {
+        "train_set": {
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "f1_macro": 1.0,
+            "f1_weighted": 1.0,
+            "recall_min": 1.0,
+            "recall_max": 1.0,
+            "recall_diff": 0.0,
+            "recall_per_class": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+            ],
+            "confusion_matrix": [
+                [
+                    35,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    35,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    35,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    35
+                ]
+            ],
+            "pred_distribution": {
+                "0": 35,
+                "1": 35,
+                "2": 35,
+                "3": 35
+            },
+            "train_time": 1.0410842895507812,
+            "inference_time": 0.016925811767578125,
+            "model_size": 1061226
+        },
+        "train_orig": {
+            "accuracy": 0.6245847176079734,
+            "balanced_accuracy": 0.8558673469387755,
+            "f1_macro": 0.649105261598459,
+            "f1_weighted": 0.6201556522230058,
+            "recall_min": 0.42346938775510207,
+            "recall_max": 1.0,
+            "recall_diff": 0.5765306122448979,
+            "recall_per_class": [
+                1.0,
+                1.0,
+                1.0,
+                0.42346938775510207
+            ],
+            "confusion_matrix": [
+                [
+                    35,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    35,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    35,
+                    0
+                ],
+                [
+                    17,
+                    59,
+                    37,
+                    83
+                ]
+            ],
+            "pred_distribution": {
+                "1": 94,
+                "3": 83,
+                "2": 72,
+                "0": 52
+            },
+            "train_time": 0.0,
+            "inference_time": 0.0,
+            "model_size": 0
+        },
+        "val": {
+            "accuracy": 0.390625,
+            "balanced_accuracy": 0.4791666666666667,
+            "f1_macro": 0.39499999999999996,
+            "f1_weighted": 0.4202083333333333,
+            "recall_min": 0.30952380952380953,
+            "recall_max": 0.75,
+            "recall_diff": 0.44047619047619047,
+            "recall_per_class": [
+                0.75,
+                0.42857142857142855,
+                0.42857142857142855,
+                0.30952380952380953
+            ],
+            "confusion_matrix": [
+                [
+                    6,
+                    0,
+                    0,
+                    2
+                ],
+                [
+                    0,
+                    3,
+                    2,
+                    2
+                ],
+                [
+                    1,
+                    2,
+                    3,
+                    1
+                ],
+                [
+                    3,
+                    13,
+                    13,
+                    13
+                ]
+            ],
+            "pred_distribution": {
+                "3": 18,
+                "2": 18,
+                "1": 18,
+                "0": 10
+            },
+            "train_time": 0,
+            "inference_time": 0.01272726058959961,
+            "model_size": 1061226
+        },
+        "gap_val_train_orig": 0.2541052615984591
+    },
+    "C_undersampling_seed_52_lbp_svm": {
+        "train_set": {
+            "accuracy": 0.8714285714285714,
+            "balanced_accuracy": 0.8714285714285713,
+            "f1_macro": 0.8748593178972925,
+            "f1_weighted": 0.8748593178972925,
+            "recall_min": 0.8571428571428571,
+            "recall_max": 0.9142857142857143,
+            "recall_diff": 0.05714285714285716,
+            "recall_per_class": [
+                0.8571428571428571,
+                0.8571428571428571,
+                0.8571428571428571,
+                0.9142857142857143
+            ],
+            "confusion_matrix": [
+                [
+                    30,
+                    0,
+                    2,
+                    3
+                ],
+                [
+                    0,
+                    30,
+                    1,
+                    4
+                ],
+                [
+                    0,
+                    0,
+                    30,
+                    5
+                ],
+                [
+                    0,
+                    1,
+                    2,
+                    32
+                ]
+            ],
+            "pred_distribution": {
+                "3": 44,
+                "2": 35,
+                "1": 31,
+                "0": 30
+            },
+            "train_time": 0.0035216808319091797,
+            "inference_time": 0.0010151863098144531,
+            "model_size": 182073
+        },
+        "train_orig": {
+            "accuracy": 0.6578073089700996,
+            "balanced_accuracy": 0.7806122448979591,
+            "f1_macro": 0.6566328373970631,
+            "f1_weighted": 0.6710273426810007,
+            "recall_min": 0.5510204081632653,
+            "recall_max": 0.8571428571428571,
+            "recall_diff": 0.30612244897959184,
+            "recall_per_class": [
+                0.8571428571428571,
+                0.8571428571428571,
+                0.8571428571428571,
+                0.5510204081632653
+            ],
+            "confusion_matrix": [
+                [
+                    30,
+                    0,
+                    2,
+                    3
+                ],
+                [
+                    0,
+                    30,
+                    1,
+                    4
+                ],
+                [
+                    0,
+                    0,
+                    30,
+                    5
+                ],
+                [
+                    9,
+                    40,
+                    39,
+                    108
+                ]
+            ],
+            "pred_distribution": {
+                "3": 120,
+                "2": 72,
+                "1": 70,
+                "0": 39
+            },
+            "train_time": 0.0,
+            "inference_time": 0.0,
+            "model_size": 0
+        },
+        "val": {
+            "accuracy": 0.421875,
+            "balanced_accuracy": 0.456845238095238,
+            "f1_macro": 0.386965811965812,
+            "f1_weighted": 0.4489449786324786,
+            "recall_min": 0.2857142857142857,
+            "recall_max": 0.875,
+            "recall_diff": 0.5892857142857143,
+            "recall_per_class": [
+                0.875,
+                0.2857142857142857,
+                0.2857142857142857,
+                0.38095238095238093
+            ],
+            "confusion_matrix": [
+                [
+                    7,
+                    0,
+                    1,
+                    0
+                ],
+                [
+                    0,
+                    2,
+                    1,
+                    4
+                ],
+                [
+                    1,
+                    1,
+                    2,
+                    3
+                ],
+                [
+                    5,
+                    8,
+                    13,
+                    16
+                ]
+            ],
+            "pred_distribution": {
+                "3": 23,
+                "2": 17,
+                "0": 13,
+                "1": 11
+            },
+            "train_time": 0,
+            "inference_time": 0.0010030269622802734,
+            "model_size": 182073
+        },
+        "gap_val_train_orig": 0.26966702543125115
+    },
+    "C_undersampling_seed_52_hog_rf": {
+        "train_set": {
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "f1_macro": 1.0,
+            "f1_weighted": 1.0,
+            "recall_min": 1.0,
+            "recall_max": 1.0,
+            "recall_diff": 0.0,
+            "recall_per_class": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+            ],
+            "confusion_matrix": [
+                [
+                    35,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    35,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    35,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    35
+                ]
+            ],
+            "pred_distribution": {
+                "0": 35,
+                "1": 35,
+                "2": 35,
+                "3": 35
+            },
+            "train_time": 0.9928607940673828,
+            "inference_time": 0.0161590576171875,
+            "model_size": 1059178
+        },
+        "train_orig": {
+            "accuracy": 0.6677740863787376,
+            "balanced_accuracy": 0.8724489795918368,
+            "f1_macro": 0.6789725129201091,
+            "f1_weighted": 0.667505533247327,
+            "recall_min": 0.4897959183673469,
+            "recall_max": 1.0,
+            "recall_diff": 0.5102040816326531,
+            "recall_per_class": [
+                1.0,
+                1.0,
+                1.0,
+                0.4897959183673469
+            ],
+            "confusion_matrix": [
+                [
+                    35,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    35,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    35,
+                    0
+                ],
+                [
+                    18,
+                    37,
+                    45,
+                    96
+                ]
+            ],
+            "pred_distribution": {
+                "3": 96,
+                "2": 80,
+                "1": 72,
+                "0": 53
+            },
+            "train_time": 0.0,
+            "inference_time": 0.0,
+            "model_size": 0
+        },
+        "val": {
+            "accuracy": 0.453125,
+            "balanced_accuracy": 0.46875,
+            "f1_macro": 0.40035399923459625,
+            "f1_weighted": 0.4799356582472254,
+            "recall_min": 0.14285714285714285,
+            "recall_max": 0.875,
+            "recall_diff": 0.7321428571428572,
+            "recall_per_class": [
+                0.875,
+                0.14285714285714285,
+                0.42857142857142855,
+                0.42857142857142855
+            ],
+            "confusion_matrix": [
+                [
+                    7,
+                    0,
+                    1,
+                    0
+                ],
+                [
+                    0,
+                    1,
+                    1,
+                    5
+                ],
+                [
+                    1,
+                    1,
+                    3,
+                    2
+                ],
+                [
+                    4,
+                    6,
+                    14,
+                    18
+                ]
+            ],
+            "pred_distribution": {
+                "3": 25,
+                "2": 19,
+                "0": 12,
+                "1": 8
+            },
+            "train_time": 0,
+            "inference_time": 0.013186216354370117,
+            "model_size": 1059178
+        },
+        "gap_val_train_orig": 0.2786185136855128
+    },
+    "C_undersampling_seed_62_lbp_svm": {
+        "train_set": {
+            "accuracy": 0.9071428571428571,
+            "balanced_accuracy": 0.9071428571428571,
+            "f1_macro": 0.9079951407711279,
+            "f1_weighted": 0.9079951407711279,
+            "recall_min": 0.8857142857142857,
+            "recall_max": 0.9428571428571428,
+            "recall_diff": 0.05714285714285716,
+            "recall_per_class": [
+                0.8857142857142857,
+                0.8857142857142857,
+                0.9428571428571428,
+                0.9142857142857143
+            ],
+            "confusion_matrix": [
+                [
+                    31,
+                    0,
+                    2,
+                    2
+                ],
+                [
+                    0,
+                    31,
+                    2,
+                    2
+                ],
+                [
+                    0,
+                    0,
+                    33,
+                    2
+                ],
+                [
+                    0,
+                    2,
+                    1,
+                    32
+                ]
+            ],
+            "pred_distribution": {
+                "3": 38,
+                "2": 38,
+                "1": 33,
+                "0": 31
+            },
+            "train_time": 0.003567218780517578,
+            "inference_time": 0.0010030269622802734,
+            "model_size": 182073
+        },
+        "train_orig": {
+            "accuracy": 0.6112956810631229,
+            "balanced_accuracy": 0.7920918367346939,
+            "f1_macro": 0.6305169792690141,
+            "f1_weighted": 0.6204434443655128,
+            "recall_min": 0.45408163265306123,
+            "recall_max": 0.9428571428571428,
+            "recall_diff": 0.4887755102040816,
+            "recall_per_class": [
+                0.8857142857142857,
+                0.8857142857142857,
+                0.9428571428571428,
+                0.45408163265306123
+            ],
+            "confusion_matrix": [
+                [
+                    31,
+                    0,
+                    2,
+                    2
+                ],
+                [
+                    0,
+                    31,
+                    2,
+                    2
+                ],
+                [
+                    0,
+                    0,
+                    33,
+                    2
+                ],
+                [
+                    10,
+                    58,
+                    39,
+                    89
+                ]
+            ],
+            "pred_distribution": {
+                "3": 95,
+                "1": 89,
+                "2": 76,
+                "0": 41
+            },
+            "train_time": 0.0,
+            "inference_time": 0.0,
+            "model_size": 0
+        },
+        "val": {
+            "accuracy": 0.421875,
+            "balanced_accuracy": 0.42708333333333326,
+            "f1_macro": 0.3708133971291866,
+            "f1_weighted": 0.4543710127591707,
+            "recall_min": 0.14285714285714285,
+            "recall_max": 0.875,
+            "recall_diff": 0.7321428571428572,
+            "recall_per_class": [
+                0.875,
+                0.2857142857142857,
+                0.14285714285714285,
+                0.40476190476190477
+            ],
+            "confusion_matrix": [
+                [
+                    7,
+                    0,
+                    1,
+                    0
+                ],
+                [
+                    0,
+                    2,
+                    1,
+                    4
+                ],
+                [
+                    1,
+                    2,
+                    1,
+                    3
+                ],
+                [
+                    5,
+                    8,
+                    12,
+                    17
+                ]
+            ],
+            "pred_distribution": {
+                "3": 24,
+                "2": 15,
+                "0": 13,
+                "1": 12
+            },
+            "train_time": 0,
+            "inference_time": 0.0010135173797607422,
+            "model_size": 182073
+        },
+        "gap_val_train_orig": 0.25970358213982747
+    },
+    "C_undersampling_seed_62_hog_rf": {
+        "train_set": {
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "f1_macro": 1.0,
+            "f1_weighted": 1.0,
+            "recall_min": 1.0,
+            "recall_max": 1.0,
+            "recall_diff": 0.0,
+            "recall_per_class": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+            ],
+            "confusion_matrix": [
+                [
+                    35,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    35,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    35,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    35
+                ]
+            ],
+            "pred_distribution": {
+                "0": 35,
+                "1": 35,
+                "2": 35,
+                "3": 35
+            },
+            "train_time": 1.0485680103302002,
+            "inference_time": 0.016216754913330078,
+            "model_size": 1057066
+        },
+        "train_orig": {
+            "accuracy": 0.6810631229235881,
+            "balanced_accuracy": 0.8775510204081632,
+            "f1_macro": 0.6927980612191138,
+            "f1_weighted": 0.6836395759284376,
+            "recall_min": 0.5102040816326531,
+            "recall_max": 1.0,
+            "recall_diff": 0.4897959183673469,
+            "recall_per_class": [
+                1.0,
+                1.0,
+                1.0,
+                0.5102040816326531
+            ],
+            "confusion_matrix": [
+                [
+                    35,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    35,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    35,
+                    0
+                ],
+                [
+                    14,
+                    44,
+                    38,
+                    100
+                ]
+            ],
+            "pred_distribution": {
+                "3": 100,
+                "1": 79,
+                "2": 73,
+                "0": 49
+            },
+            "train_time": 0.0,
+            "inference_time": 0.0,
+            "model_size": 0
+        },
+        "val": {
+            "accuracy": 0.390625,
+            "balanced_accuracy": 0.44940476190476186,
+            "f1_macro": 0.3775936234817814,
+            "f1_weighted": 0.4143234438259109,
+            "recall_min": 0.2857142857142857,
+            "recall_max": 0.75,
+            "recall_diff": 0.4642857142857143,
+            "recall_per_class": [
+                0.75,
+                0.2857142857142857,
+                0.42857142857142855,
+                0.3333333333333333
+            ],
+            "confusion_matrix": [
+                [
+                    6,
+                    0,
+                    0,
+                    2
+                ],
+                [
+                    0,
+                    2,
+                    1,
+                    4
+                ],
+                [
+                    1,
+                    1,
+                    3,
+                    2
+                ],
+                [
+                    4,
+                    9,
+                    15,
+                    14
+                ]
+            ],
+            "pred_distribution": {
+                "3": 22,
+                "2": 19,
+                "1": 12,
+                "0": 11
+            },
+            "train_time": 0,
+            "inference_time": 0.013602733612060547,
+            "model_size": 1057066
+        },
+        "gap_val_train_orig": 0.3152044377373324
+    },
+    "D_oversampling_seed_42_lbp_svm": {
+        "train_set": {
+            "accuracy": 0.7908163265306123,
+            "balanced_accuracy": 0.7908163265306123,
+            "f1_macro": 0.790597164060757,
+            "f1_weighted": 0.7905971640607569,
+            "recall_min": 0.7346938775510204,
+            "recall_max": 0.8928571428571429,
+            "recall_diff": 0.15816326530612246,
+            "recall_per_class": [
+                0.8928571428571429,
+                0.7448979591836735,
+                0.7346938775510204,
+                0.7908163265306123
+            ],
+            "confusion_matrix": [
+                [
+                    175,
+                    3,
+                    9,
+                    9
+                ],
+                [
+                    4,
+                    146,
+                    19,
+                    27
+                ],
+                [
+                    10,
+                    18,
+                    144,
+                    24
+                ],
+                [
+                    11,
+                    19,
+                    11,
+                    155
+                ]
+            ],
+            "pred_distribution": {
+                "3": 215,
+                "0": 200,
+                "1": 186,
+                "2": 183
+            },
+            "train_time": 0.024964094161987305,
+            "inference_time": 0.014165878295898438,
+            "model_size": 885369
+        },
+        "train_orig": {
+            "accuracy": 0.7342192691029901,
+            "balanced_accuracy": 0.6691326530612245,
+            "f1_macro": 0.6546215643704509,
+            "f1_weighted": 0.7374097506270967,
+            "recall_min": 0.5428571428571428,
+            "recall_max": 0.8,
+            "recall_diff": 0.25714285714285723,
+            "recall_per_class": [
+                0.8,
+                0.5428571428571428,
+                0.5428571428571428,
+                0.7908163265306123
+            ],
+            "confusion_matrix": [
+                [
+                    28,
+                    1,
+                    2,
+                    4
+                ],
+                [
+                    0,
+                    19,
+                    1,
+                    15
+                ],
+                [
+                    0,
+                    3,
+                    19,
+                    13
+                ],
+                [
+                    11,
+                    19,
+                    11,
+                    155
+                ]
+            ],
+            "pred_distribution": {
+                "3": 187,
+                "1": 42,
+                "0": 39,
+                "2": 33
+            },
+            "train_time": 0.0,
+            "inference_time": 0.0,
+            "model_size": 0
+        },
+        "val": {
+            "accuracy": 0.515625,
+            "balanced_accuracy": 0.40327380952380953,
+            "f1_macro": 0.3482142857142857,
+            "f1_weighted": 0.5260416666666666,
+            "recall_min": 0.0,
+            "recall_max": 0.875,
+            "recall_diff": 0.875,
+            "recall_per_class": [
+                0.875,
+                0.0,
+                0.14285714285714285,
+                0.5952380952380952
+            ],
+            "confusion_matrix": [
+                [
+                    7,
+                    0,
+                    1,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    1,
+                    5
+                ],
+                [
+                    1,
+                    2,
+                    1,
+                    3
+                ],
+                [
+                    7,
+                    6,
+                    4,
+                    25
+                ]
+            ],
+            "pred_distribution": {
+                "3": 33,
+                "0": 16,
+                "1": 8,
+                "2": 7
+            },
+            "train_time": 0,
+            "inference_time": 0.00200653076171875,
+            "model_size": 885369
+        },
+        "gap_val_train_orig": 0.30640727865616524
+    },
+    "D_oversampling_seed_42_hog_rf": {
+        "train_set": {
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "f1_macro": 1.0,
+            "f1_weighted": 1.0,
+            "recall_min": 1.0,
+            "recall_max": 1.0,
+            "recall_diff": 0.0,
+            "recall_per_class": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+            ],
+            "confusion_matrix": [
+                [
+                    196,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    196,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    196,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    196
+                ]
+            ],
+            "pred_distribution": {
+                "0": 196,
+                "1": 196,
+                "2": 196,
+                "3": 196
+            },
+            "train_time": 10.280441045761108,
+            "inference_time": 0.05212664604187012,
+            "model_size": 4144618
+        },
+        "train_orig": {
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "f1_macro": 1.0,
+            "f1_weighted": 1.0,
+            "recall_min": 1.0,
+            "recall_max": 1.0,
+            "recall_diff": 0.0,
+            "recall_per_class": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+            ],
+            "confusion_matrix": [
+                [
+                    35,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    35,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    35,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    196
+                ]
+            ],
+            "pred_distribution": {
+                "3": 196,
+                "0": 35,
+                "1": 35,
+                "2": 35
+            },
+            "train_time": 0.0,
+            "inference_time": 0.0,
+            "model_size": 0
+        },
+        "val": {
+            "accuracy": 0.609375,
+            "balanced_accuracy": 0.44345238095238093,
+            "f1_macro": 0.4254901960784314,
+            "f1_weighted": 0.596078431372549,
+            "recall_min": 0.0,
+            "recall_max": 0.75,
+            "recall_diff": 0.75,
+            "recall_per_class": [
+                0.75,
+                0.0,
+                0.2857142857142857,
+                0.7380952380952381
+            ],
+            "confusion_matrix": [
+                [
+                    6,
+                    0,
+                    1,
+                    1
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    7
+                ],
+                [
+                    1,
+                    0,
+                    2,
+                    4
+                ],
+                [
+                    2,
+                    4,
+                    5,
+                    31
+                ]
+            ],
+            "pred_distribution": {
+                "3": 43,
+                "0": 9,
+                "2": 8,
+                "1": 4
+            },
+            "train_time": 0,
+            "inference_time": 0.018282651901245117,
+            "model_size": 4144618
+        },
+        "gap_val_train_orig": 0.5745098039215686
+    },
+    "D_oversampling_seed_52_lbp_svm": {
+        "train_set": {
+            "accuracy": 0.798469387755102,
+            "balanced_accuracy": 0.798469387755102,
+            "f1_macro": 0.7986156946183787,
+            "f1_weighted": 0.7986156946183787,
+            "recall_min": 0.7193877551020408,
+            "recall_max": 0.8826530612244898,
+            "recall_diff": 0.16326530612244905,
+            "recall_per_class": [
+                0.8826530612244898,
+                0.7806122448979592,
+                0.7193877551020408,
+                0.8112244897959183
+            ],
+            "confusion_matrix": [
+                [
+                    173,
+                    2,
+                    10,
+                    11
+                ],
+                [
+                    2,
+                    153,
+                    13,
+                    28
+                ],
+                [
+                    10,
+                    20,
+                    141,
+                    25
+                ],
+                [
+                    11,
+                    16,
+                    10,
+                    159
+                ]
+            ],
+            "pred_distribution": {
+                "3": 223,
+                "0": 196,
+                "1": 191,
+                "2": 174
+            },
+            "train_time": 0.02776193618774414,
+            "inference_time": 0.01705455780029297,
+            "model_size": 886697
+        },
+        "train_orig": {
+            "accuracy": 0.7475083056478405,
+            "balanced_accuracy": 0.674234693877551,
+            "f1_macro": 0.6656936484481988,
+            "f1_weighted": 0.7480090333228256,
+            "recall_min": 0.4857142857142857,
+            "recall_max": 0.8112244897959183,
+            "recall_diff": 0.3255102040816326,
+            "recall_per_class": [
+                0.8,
+                0.4857142857142857,
+                0.6,
+                0.8112244897959183
+            ],
+            "confusion_matrix": [
+                [
+                    28,
+                    1,
+                    1,
+                    5
+                ],
+                [
+                    0,
+                    17,
+                    1,
+                    17
+                ],
+                [
+                    1,
+                    2,
+                    21,
+                    11
+                ],
+                [
+                    11,
+                    16,
+                    10,
+                    159
+                ]
+            ],
+            "pred_distribution": {
+                "3": 192,
+                "0": 40,
+                "1": 36,
+                "2": 33
+            },
+            "train_time": 0.0,
+            "inference_time": 0.0,
+            "model_size": 0
+        },
+        "val": {
+            "accuracy": 0.53125,
+            "balanced_accuracy": 0.43898809523809523,
+            "f1_macro": 0.3803474903474904,
+            "f1_weighted": 0.5446621621621621,
+            "recall_min": 0.0,
+            "recall_max": 0.875,
+            "recall_diff": 0.875,
+            "recall_per_class": [
+                0.875,
+                0.0,
+                0.2857142857142857,
+                0.5952380952380952
+            ],
+            "confusion_matrix": [
+                [
+                    7,
+                    0,
+                    1,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    1,
+                    5
+                ],
+                [
+                    1,
+                    2,
+                    2,
+                    2
+                ],
+                [
+                    8,
+                    6,
+                    3,
+                    25
+                ]
+            ],
+            "pred_distribution": {
+                "3": 32,
+                "0": 17,
+                "1": 8,
+                "2": 7
+            },
+            "train_time": 0,
+            "inference_time": 0.002158641815185547,
+            "model_size": 886697
+        },
+        "gap_val_train_orig": 0.2853461581007084
+    },
+    "D_oversampling_seed_52_hog_rf": {
+        "train_set": {
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "f1_macro": 1.0,
+            "f1_weighted": 1.0,
+            "recall_min": 1.0,
+            "recall_max": 1.0,
+            "recall_diff": 0.0,
+            "recall_per_class": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+            ],
+            "confusion_matrix": [
+                [
+                    196,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    196,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    196,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    196
+                ]
+            ],
+            "pred_distribution": {
+                "0": 196,
+                "1": 196,
+                "2": 196,
+                "3": 196
+            },
+            "train_time": 10.788189888000488,
+            "inference_time": 0.044187307357788086,
+            "model_size": 4155562
+        },
+        "train_orig": {
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "f1_macro": 1.0,
+            "f1_weighted": 1.0,
+            "recall_min": 1.0,
+            "recall_max": 1.0,
+            "recall_diff": 0.0,
+            "recall_per_class": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+            ],
+            "confusion_matrix": [
+                [
+                    35,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    35,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    35,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    196
+                ]
+            ],
+            "pred_distribution": {
+                "3": 196,
+                "0": 35,
+                "1": 35,
+                "2": 35
+            },
+            "train_time": 0.0,
+            "inference_time": 0.0,
+            "model_size": 0
+        },
+        "val": {
+            "accuracy": 0.5625,
+            "balanced_accuracy": 0.34970238095238093,
+            "f1_macro": 0.33793535563045546,
+            "f1_weighted": 0.5442701581540057,
+            "recall_min": 0.0,
+            "recall_max": 0.7380952380952381,
+            "recall_diff": 0.7380952380952381,
+            "recall_per_class": [
+                0.375,
+                0.0,
+                0.2857142857142857,
+                0.7380952380952381
+            ],
+            "confusion_matrix": [
+                [
+                    3,
+                    0,
+                    2,
+                    3
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    7
+                ],
+                [
+                    1,
+                    0,
+                    2,
+                    4
+                ],
+                [
+                    2,
+                    1,
+                    8,
+                    31
+                ]
+            ],
+            "pred_distribution": {
+                "3": 45,
+                "2": 12,
+                "0": 6,
+                "1": 1
+            },
+            "train_time": 0,
+            "inference_time": 0.014622926712036133,
+            "model_size": 4155562
+        },
+        "gap_val_train_orig": 0.6620646443695446
+    },
+    "D_oversampling_seed_62_lbp_svm": {
+        "train_set": {
+            "accuracy": 0.7882653061224489,
+            "balanced_accuracy": 0.7882653061224489,
+            "f1_macro": 0.7885544459728061,
+            "f1_weighted": 0.7885544459728062,
+            "recall_min": 0.7244897959183674,
+            "recall_max": 0.8724489795918368,
+            "recall_diff": 0.14795918367346939,
+            "recall_per_class": [
+                0.8724489795918368,
+                0.7397959183673469,
+                0.7244897959183674,
+                0.8163265306122449
+            ],
+            "confusion_matrix": [
+                [
+                    171,
+                    2,
+                    15,
+                    8
+                ],
+                [
+                    2,
+                    145,
+                    15,
+                    34
+                ],
+                [
+                    9,
+                    21,
+                    142,
+                    24
+                ],
+                [
+                    10,
+                    16,
+                    10,
+                    160
+                ]
+            ],
+            "pred_distribution": {
+                "3": 226,
+                "0": 192,
+                "1": 184,
+                "2": 182
+            },
+            "train_time": 0.02497100830078125,
+            "inference_time": 0.01801323890686035,
+            "model_size": 889353
+        },
+        "train_orig": {
+            "accuracy": 0.7541528239202658,
+            "balanced_accuracy": 0.6826530612244898,
+            "f1_macro": 0.6702650242826076,
+            "f1_weighted": 0.7563298512217503,
+            "recall_min": 0.5142857142857142,
+            "recall_max": 0.8163265306122449,
+            "recall_diff": 0.3020408163265307,
+            "recall_per_class": [
+                0.8,
+                0.6,
+                0.5142857142857142,
+                0.8163265306122449
+            ],
+            "confusion_matrix": [
+                [
+                    28,
+                    1,
+                    3,
+                    3
+                ],
+                [
+                    0,
+                    21,
+                    1,
+                    13
+                ],
+                [
+                    0,
+                    4,
+                    18,
+                    13
+                ],
+                [
+                    10,
+                    16,
+                    10,
+                    160
+                ]
+            ],
+            "pred_distribution": {
+                "3": 189,
+                "1": 42,
+                "0": 38,
+                "2": 32
+            },
+            "train_time": 0.0,
+            "inference_time": 0.0,
+            "model_size": 0
+        },
+        "val": {
+            "accuracy": 0.515625,
+            "balanced_accuracy": 0.40327380952380953,
+            "f1_macro": 0.34192307692307694,
+            "f1_weighted": 0.5089022435897437,
+            "recall_min": 0.0,
+            "recall_max": 0.875,
+            "recall_diff": 0.875,
+            "recall_per_class": [
+                0.875,
+                0.0,
+                0.14285714285714285,
+                0.5952380952380952
+            ],
+            "confusion_matrix": [
+                [
+                    7,
+                    0,
+                    1,
+                    0
+                ],
+                [
+                    1,
+                    0,
+                    0,
+                    6
+                ],
+                [
+                    1,
+                    0,
+                    1,
+                    5
+                ],
+                [
+                    8,
+                    6,
+                    3,
+                    25
+                ]
+            ],
+            "pred_distribution": {
+                "3": 36,
+                "0": 17,
+                "1": 6,
+                "2": 5
+            },
+            "train_time": 0,
+            "inference_time": 0.0010085105895996094,
+            "model_size": 889353
+        },
+        "gap_val_train_orig": 0.32834194735953065
+    },
+    "D_oversampling_seed_62_hog_rf": {
+        "train_set": {
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "f1_macro": 1.0,
+            "f1_weighted": 1.0,
+            "recall_min": 1.0,
+            "recall_max": 1.0,
+            "recall_diff": 0.0,
+            "recall_per_class": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+            ],
+            "confusion_matrix": [
+                [
+                    196,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    196,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    196,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    196
+                ]
+            ],
+            "pred_distribution": {
+                "0": 196,
+                "1": 196,
+                "2": 196,
+                "3": 196
+            },
+            "train_time": 9.809656143188477,
+            "inference_time": 0.04638099670410156,
+            "model_size": 4147690
+        },
+        "train_orig": {
+            "accuracy": 1.0,
+            "balanced_accuracy": 1.0,
+            "f1_macro": 1.0,
+            "f1_weighted": 1.0,
+            "recall_min": 1.0,
+            "recall_max": 1.0,
+            "recall_diff": 0.0,
+            "recall_per_class": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+            ],
+            "confusion_matrix": [
+                [
+                    35,
+                    0,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    35,
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    35,
+                    0
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    196
+                ]
+            ],
+            "pred_distribution": {
+                "3": 196,
+                "0": 35,
+                "1": 35,
+                "2": 35
+            },
+            "train_time": 0.0,
+            "inference_time": 0.0,
+            "model_size": 0
+        },
+        "val": {
+            "accuracy": 0.53125,
+            "balanced_accuracy": 0.3630952380952381,
+            "f1_macro": 0.35952380952380947,
+            "f1_weighted": 0.5308035714285715,
+            "recall_min": 0.0,
+            "recall_max": 0.6666666666666666,
+            "recall_diff": 0.6666666666666666,
+            "recall_per_class": [
+                0.5,
+                0.0,
+                0.2857142857142857,
+                0.6666666666666666
+            ],
+            "confusion_matrix": [
+                [
+                    4,
+                    0,
+                    1,
+                    3
+                ],
+                [
+                    0,
+                    0,
+                    0,
+                    7
+                ],
+                [
+                    1,
+                    0,
+                    2,
+                    4
+                ],
+                [
+                    1,
+                    3,
+                    10,
+                    28
+                ]
+            ],
+            "pred_distribution": {
+                "3": 42,
+                "2": 13,
+                "0": 6,
+                "1": 3
+            },
+            "train_time": 0,
+            "inference_time": 0.014528512954711914,
+            "model_size": 4147690
+        },
+        "gap_val_train_orig": 0.6404761904761905
+    }
+}

@@ -1,0 +1,26 @@
+{
+    "preprocessing": {
+        "target_size": 128,
+        "border_type": "BORDER_REFLECT_101",
+        "clahe": {
+            "clip_limit": 2.0,
+            "tile_grid_size": [8, 8]
+        },
+        "bilateral": {
+            "d": 9,
+            "sigma_color": 75,
+            "sigma_space": 75
+        }
+    },
+    "hog": {
+        "orientations": 9,
+        "pixels_per_cell": [8, 8],
+        "cells_per_block": [2, 2]
+    },
+    "lbp": {
+        "radius": 1,
+        "neighbors": 8,
+        "method": "uniform",
+        "grid_size": [4, 4]
+    }
+}
