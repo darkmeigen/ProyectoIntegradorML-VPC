@@ -1,0 +1,21 @@
+{
+    "status": "intacto",
+    "files": {
+        "split.csv": {
+            "path": "data\\metadata\\split.csv",
+            "sha256": "0c002ae2c846650967e3cb00adb079789ff09d02a474e363d98a4affcf5e955a"
+        },
+        "models_registry.json": {
+            "path": "C:\\Users\\juanf\\OneDrive\\Desktop\\ProyectoIntegradorML-VCP-mobilenet\\models_registry.json",
+            "sha256": "MISSING"
+        },
+        "sam_v1_architecture.txt": {
+            "path": "results\\cnn\\experiments\\sam\\model_architecture.txt",
+            "sha256": "77ca9caf6e88dc0f716afa8fc688690999de7f58d9139c3015f4f1067d7bb7a5"
+        },
+        "sam_v2_architecture.txt": {
+            "path": "C:\\Users\\juanf\\OneDrive\\Desktop\\ProyectoIntegradorML-VCP-mobilenet\\results\\cnn\\experiments\\sam_v2_face_crop\\model_architecture.txt",
+            "sha256": "MISSING"
+        }
+    }
+}

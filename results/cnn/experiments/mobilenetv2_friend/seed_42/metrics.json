@@ -1,0 +1,15 @@
+{
+    "accuracy": 0.671875,
+    "f1_macro": 0.3784722222222222,
+    "f1_weighted": 0.6063368055555556,
+    "balanced_accuracy": 0.38690476190476186,
+    "min_recall": 0.0,
+    "max_recall": 0.9047619047619048,
+    "diff_recall": 0.9047619047619048,
+    "class_recalls": {
+        "Afro-ecuadorians": 0.5,
+        "European descendants": 0.14285714285714285,
+        "Indigenous": 0.0,
+        "Mestizos": 0.9047619047619048
+    }
+}

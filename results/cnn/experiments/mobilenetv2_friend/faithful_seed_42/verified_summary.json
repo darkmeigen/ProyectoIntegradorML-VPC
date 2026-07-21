@@ -1,0 +1,158 @@
+{
+    "variant": "faithful",
+    "seed": 42,
+    "best_model": {
+        "variant": "faithful_best",
+        "seed": 42,
+        "metrics": {
+            "accuracy": 0.609375,
+            "f1_macro": 0.30120772946859903,
+            "f1_weighted": 0.5632397342995169,
+            "balanced_accuracy": 0.3169642857142857,
+            "precision_macro": 0.46846153846153843,
+            "recall_macro": 0.3169642857142857,
+            "recall_min": 0.0
+        },
+        "class_metrics": {
+            "recall": {
+                "Afro-ecuadorians": 0.125,
+                "European descendants": 0.0,
+                "Indigenous": 0.2857142857142857,
+                "Mestizos": 0.8571428571428571
+            },
+            "f1": {
+                "Afro-ecuadorians": 0.2222222222222222,
+                "European descendants": 0.0,
+                "Indigenous": 0.2,
+                "Mestizos": 0.782608695652174
+            }
+        },
+        "distributions": {
+            "true_labels": {
+                "Mestizos": 42,
+                "Afro-ecuadorians": 8,
+                "Indigenous": 7,
+                "European descendants": 7
+            },
+            "predictions": {
+                "Mestizos": 50,
+                "Indigenous": 13,
+                "Afro-ecuadorians": 1,
+                "European descendants": 0
+            }
+        },
+        "confusion_matrix": [
+            [
+                1,
+                0,
+                5,
+                2
+            ],
+            [
+                0,
+                0,
+                0,
+                7
+            ],
+            [
+                0,
+                0,
+                2,
+                5
+            ],
+            [
+                0,
+                0,
+                6,
+                36
+            ]
+        ]
+    },
+    "final_model": {
+        "variant": "faithful_final",
+        "seed": 42,
+        "metrics": {
+            "accuracy": 0.5625,
+            "f1_macro": 0.18556701030927836,
+            "f1_weighted": 0.4871134020618557,
+            "balanced_accuracy": 0.21428571428571427,
+            "precision_macro": 0.16363636363636364,
+            "recall_macro": 0.21428571428571427,
+            "recall_min": 0.0
+        },
+        "class_metrics": {
+            "recall": {
+                "Afro-ecuadorians": 0.0,
+                "European descendants": 0.0,
+                "Indigenous": 0.0,
+                "Mestizos": 0.8571428571428571
+            },
+            "f1": {
+                "Afro-ecuadorians": 0.0,
+                "European descendants": 0.0,
+                "Indigenous": 0.0,
+                "Mestizos": 0.7422680412371134
+            }
+        },
+        "distributions": {
+            "true_labels": {
+                "Mestizos": 42,
+                "Afro-ecuadorians": 8,
+                "Indigenous": 7,
+                "European descendants": 7
+            },
+            "predictions": {
+                "Mestizos": 55,
+                "Indigenous": 9,
+                "Afro-ecuadorians": 0,
+                "European descendants": 0
+            }
+        },
+        "confusion_matrix": [
+            [
+                0,
+                0,
+                3,
+                5
+            ],
+            [
+                0,
+                0,
+                0,
+                7
+            ],
+            [
+                0,
+                0,
+                0,
+                7
+            ],
+            [
+                0,
+                0,
+                6,
+                36
+            ]
+        ]
+    },
+    "training": {
+        "best_epoch": 26,
+        "metrics_best_checkpoint": {
+            "epoch": 25.0,
+            "accuracy": 0.7441860437393188,
+            "loss": 0.4880717694759369,
+            "val_accuracy": 0.609375,
+            "val_f1_macro": 0.301207729468599,
+            "val_loss": 1.3651740550994873
+        },
+        "metrics_final_epoch": {
+            "epoch": 29.0,
+            "accuracy": 0.7740863561630249,
+            "loss": 0.4336257874965668,
+            "val_accuracy": 0.5625,
+            "val_f1_macro": 0.1855670103092783,
+            "val_loss": 1.751086711883545
+        },
+        "trainable_parameters": 393604
+    }
+}

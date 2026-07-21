@@ -1,0 +1,47 @@
+{
+    "variant": "majority_class_baseline",
+    "predicted_class": "Mestizos",
+    "metrics": {
+        "accuracy": 0.65625,
+        "f1_macro": 0.19811320754716982,
+        "f1_weighted": 0.5200471698113208,
+        "balanced_accuracy": 0.25,
+        "precision_macro": 0.1640625,
+        "recall_macro": 0.25,
+        "recall_min": 0.0
+    },
+    "class_metrics": {
+        "recall": {
+            "Afro-ecuadorians": 0.0,
+            "European descendants": 0.0,
+            "Indigenous": 0.0,
+            "Mestizos": 1.0
+        }
+    },
+    "confusion_matrix": [
+        [
+            0,
+            0,
+            0,
+            8
+        ],
+        [
+            0,
+            0,
+            0,
+            7
+        ],
+        [
+            0,
+            0,
+            0,
+            7
+        ],
+        [
+            0,
+            0,
+            0,
+            42
+        ]
+    ]
+}

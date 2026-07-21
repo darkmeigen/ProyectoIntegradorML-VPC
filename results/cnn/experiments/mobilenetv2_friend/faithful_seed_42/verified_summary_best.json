@@ -1,0 +1,67 @@
+{
+    "variant": "faithful_best",
+    "seed": 42,
+    "metrics": {
+        "accuracy": 0.609375,
+        "f1_macro": 0.30120772946859903,
+        "f1_weighted": 0.5632397342995169,
+        "balanced_accuracy": 0.3169642857142857,
+        "precision_macro": 0.46846153846153843,
+        "recall_macro": 0.3169642857142857,
+        "recall_min": 0.0
+    },
+    "class_metrics": {
+        "recall": {
+            "Afro-ecuadorians": 0.125,
+            "European descendants": 0.0,
+            "Indigenous": 0.2857142857142857,
+            "Mestizos": 0.8571428571428571
+        },
+        "f1": {
+            "Afro-ecuadorians": 0.2222222222222222,
+            "European descendants": 0.0,
+            "Indigenous": 0.2,
+            "Mestizos": 0.782608695652174
+        }
+    },
+    "distributions": {
+        "true_labels": {
+            "Mestizos": 42,
+            "Afro-ecuadorians": 8,
+            "Indigenous": 7,
+            "European descendants": 7
+        },
+        "predictions": {
+            "Mestizos": 50,
+            "Indigenous": 13,
+            "Afro-ecuadorians": 1,
+            "European descendants": 0
+        }
+    },
+    "confusion_matrix": [
+        [
+            1,
+            0,
+            5,
+            2
+        ],
+        [
+            0,
+            0,
+            0,
+            7
+        ],
+        [
+            0,
+            0,
+            2,
+            5
+        ],
+        [
+            0,
+            0,
+            6,
+            36
+        ]
+    ]
+}
