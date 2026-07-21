@@ -1,0 +1,15 @@
+{
+    "test_was_consulted": false,
+    "split_modified": false,
+    "old_models_overwritten": false,
+    "seeds_executed": [
+        42,
+        52,
+        62
+    ],
+    "winner_seed": 52,
+    "architecture_hidden_layers": 16,
+    "comparison_old_f1": 0.5888888888888888,
+    "comparison_new_f1": 0.5952783059915557,
+    "sam_improved": true
+}

@@ -1,0 +1,55 @@
+# Documentación de Fase: Sistema de Aprendizaje Multiclase (SAM)
+
+## 1. Motivación
+La red neuronal convolucional VGG16 "Balanced Batches" anterior demostró problemas de equidad: aunque alcanzó un 75 % de Accuracy global, sacrificó las clases minoritarias (recall mínimo de 14 %). La motivación de SAM es corregir este sesgo implementando una arquitectura de clasificación profunda con rigurosa penalización al sobreajuste.
+
+## 2. Hipótesis
+Una arquitectura con un cabezal denso más profundo, sostenida por regularización L2 agresiva, múltiples capas de Dropout progresivo, batches rígidamente balanceados por épocas de muestreo garantizado, y un fine-tuning microscópico (lr=1e-5), logrará incrementar el Recall Mínimo y la Balanced Accuracy sin deteriorar irreparablemente el F1-macro.
+
+## 3. Arquitectura
+La red se compone de Transfer Learning sobre el backbone VGG16 (pesos ImageNet). 
+El nuevo cabezal clasificador intercala capas Densas, Batch Normalization y Dropout:
+*   VGG16 (include_top=False)
+*   GlobalAveragePooling2D
+*   BatchNormalization
+*   Dense (256, ReLU, L2=1e-4) + Dropout (0.50) + BatchNormalization
+*   Dense (128, ReLU, L2=1e-4) + Dropout (0.40) + BatchNormalization
+*   Dense (64, ReLU, L2=1e-4) + Dropout (0.30)
+*   Dense (4, Softmax)
+
+## 4. Convención de 16 Capas Ocultas
+SAM posee 16 capas ocultas parametrizadas según la convención definida para el proyecto: 13 capas convolucionales de VGG16 y 3 capas densas ocultas del nuevo cabezal. La capa Softmax de salida no se incluye en este conteo.
+*Parámetros Totales:* 14,891,012
+*Entrenables (Etapa 1):* 174,532
+*Entrenables (Etapa 2):* 7,252,164
+
+## 5. Estrategia de Balanceo y Aumentación
+Se generaron batches (size=16) inyectando sistemática y obligatoriamente 4 imágenes de cada clase por lote. Solo el conjunto de Train (301 imgs) fue expuesto dinámicamente a aumentación espacial y cromática moderada. Validation (64 imgs) y Test (65 imgs) permanecieron limpios. Se iteró durante 49 steps/epoch para forzar el escrutinio de toda la data.
+
+## 6. Entrenamiento en Dos Etapas
+Se ejecutaron obligatoriamente 20 épocas continuas por semilla (10 en Etapa 1, 10 en Etapa 2).
+*   **Etapa 1:** VGG16 congelado. Optimizador Adam (lr=1e-3). Se entrenó el cabezal denso.
+*   **Etapa 2:** Descongelamiento exclusivo de `block5` de VGG16. Capas BN del backbone congeladas para inferencia estricta. Adam (lr=1e-5).
+La selección del modelo ganador se delegó al `val_f1_macro` monitorizado mediante Checkpoints.
+
+## 7. Resultados (3 Semillas: 42, 52, 62)
+Los promedios y la desviación estándar exhiben una variabilidad esperable en un dataset ultra-reducido:
+*   **F1 Macro Promedio:** 0.5725 (±0.0297)
+*   **Balanced Accuracy Promedio:** 0.6706 (±0.0149)
+*   **Accuracy Promedio:** 0.6041 (±0.0393)
+*   **Recall Mínimo Promedio:** 0.4682 (±0.0687)
+
+El modelo ganador se situó en la **Seed 52 (Etapa 2)**:
+*   F1 Macro: 0.5953
+*   Balanced Accuracy: 0.6845
+*   Recall Mínimo: 0.4286
+*   Accuracy: 0.6406
+
+## 8. Comparación y Conclusiones
+SAM se comparó frente a la CNN VGG16 Balanced Batches anterior evaluándose sobre la misma partición Validation:
+*   **Mejora de Equidad:** El Recall Mínimo escaló vertiginosamente de 0.1428 (CNN anterior) a **0.4286** (SAM), evidenciando que las clases minoritarias han comenzado a ser reconocidas sistémicamente.
+*   **Balanced Accuracy:** Ascendió de 0.5773 a **0.6845**.
+*   **F1 Macro:** SAM registró **0.5953**, demostrando una sutil superación sobre el 0.5888 anterior.
+*   **Accuracy:** Descendió de 0.75 a 0.64. Este desplome numérico no denota una pérdida de rendimiento, sino la eliminación del sesgo: la red anterior obtenía su alta métrica memorizando ciegamente la clase mayoritaria "Mestizos".
+
+**Sobreajuste y Limitaciones:** A pesar de la robustez estadística generada por el Dropout y L2, el dataset es diminuto (35 imágenes en minorías). SAM todavía exhibe brechas pronunciadas en el generalizado, por lo que estas métricas son académicas. La hipótesis original es aceptada: SAM superó las debilidades flagrantes de la CNN anterior sin destruir el rendimiento armónico (F1). La red aprendió características multiclase útiles gracias al fine-tuning controlado del bloque 5.

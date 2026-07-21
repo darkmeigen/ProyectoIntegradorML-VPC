@@ -1,0 +1,16 @@
+{
+    "selected_seed": 52,
+    "selected_stage": 2,
+    "metrics": {
+        "seed": 52.0,
+        "f1_macro": 0.5952783059915557,
+        "balanced_accuracy": 0.6845238095238095,
+        "accuracy": 0.640625,
+        "precision_macro": 0.5692104231974922,
+        "recall_macro": 0.6845238095238095,
+        "recall_min": 0.42857142857142855,
+        "recall_diff": 0.5714285714285714,
+        "time_total_s": 1172.1508696079254,
+        "winner_stage": 2.0
+    }
+}

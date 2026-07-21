@@ -1,0 +1,11 @@
+{
+    "total_params": 14891012,
+    "conv_layers_vgg16": 13,
+    "dense_hidden_layers_head": 3,
+    "total_hidden_layers_convention": 16,
+    "note": "SAM posee 16 capas ocultas parametrizadas seg\u00fan la convenci\u00f3n definida para el proyecto: 13 capas convolucionales de VGG16 y 3 capas densas ocultas del nuevo cabezal. La capa Softmax de salida no se incluye en este conteo.",
+    "trainable_stage1": 174532,
+    "non_trainable_stage1": 14716480,
+    "trainable_stage2": 7252164,
+    "non_trainable_stage2": 7638848
+}

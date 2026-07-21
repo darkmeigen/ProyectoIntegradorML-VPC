@@ -1,0 +1,24 @@
+{
+    "train_count": 301,
+    "val_count": 64,
+    "intersection_count": 0,
+    "train_classes": [
+        0,
+        1,
+        2,
+        3
+    ],
+    "val_classes": [
+        0,
+        1,
+        2,
+        3
+    ],
+    "train_distribution": {
+        "3": 196,
+        "1": 35,
+        "2": 35,
+        "0": 35
+    },
+    "integrity_passed": true
+}
