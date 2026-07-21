@@ -1,0 +1,5 @@
+Modelo,F1 macro,Balanced Accuracy,Accuracy
+SAM v1 (Baseline - Mejor Seed),0.5953,0.6845,0.6406
+SAM v1 (Baseline - Promedio),0.5725,0.6706,0.6041
+SAM v2 Face Crop (Mejor Seed 62),0.49272663610898904,0.5833333333333334,0.53125
+SAM v2 Face Crop (Promedio),0.46870495899405057,0.5714285714285715,0.5260416666666666

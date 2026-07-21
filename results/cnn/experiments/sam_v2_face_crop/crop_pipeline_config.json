@@ -1,0 +1,20 @@
+{
+    "detector": "MTCNN",
+    "detector_version": "1.0.0",
+    "margin": 0.2,
+    "strategy": "square",
+    "padding": "REFLECT",
+    "padding_fallback": "REPLICATE / SYMMETRIC",
+    "resize_method": "tf.image.resize (bilinear)",
+    "resize_size": [
+        224,
+        224
+    ],
+    "resize_antialias": false,
+    "color_conversion": "RGB",
+    "preprocessing": "tf.keras.applications.vgg16.preprocess_input",
+    "valid_images": 362,
+    "rejected_images": 3,
+    "manifest_sha256": "0692007d21068135262b2dbeaa5278990793267dbfeb01dd6c6aacc649543bb0",
+    "script_sha256": "1a9e9cd59aa649e01dcb1b123e07e1885c2c408b02763d2642a1f1599b44366d"
+}

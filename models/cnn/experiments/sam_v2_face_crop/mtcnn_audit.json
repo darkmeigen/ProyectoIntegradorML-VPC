@@ -1,0 +1,30 @@
+{
+    "train": {
+        "valid": {
+            "Mestizos": 194,
+            "European descendants": 35,
+            "Indigenous": 34,
+            "Afro-ecuadorians": 35
+        },
+        "rejected": {
+            "Mestizos": 2,
+            "European descendants": 0,
+            "Indigenous": 1,
+            "Afro-ecuadorians": 0
+        }
+    },
+    "validation": {
+        "valid": {
+            "Mestizos": 42,
+            "European descendants": 7,
+            "Indigenous": 7,
+            "Afro-ecuadorians": 8
+        },
+        "rejected": {
+            "Mestizos": 0,
+            "European descendants": 0,
+            "Indigenous": 0,
+            "Afro-ecuadorians": 0
+        }
+    }
+}

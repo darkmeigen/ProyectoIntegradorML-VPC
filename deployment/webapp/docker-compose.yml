@@ -1,0 +1,35 @@
+version: "3.8"
+
+services:
+  frontend:
+    build:
+      context: ./frontend
+    ports:
+      - "8080:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  backend:
+    build:
+      context: ./backend
+    # Expose the port locally only if needed for debugging, but Nginx handles traffic.
+    # ports:
+    #   - "8000:8000" 
+    volumes:
+      - ../models:/app/models:ro
+      - ../results:/app/results:ro
+      - ../data/metadata:/app/data/metadata:ro
+      - ./config:/app/config:ro
+    environment:
+      - BASE_DIR=/app
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3

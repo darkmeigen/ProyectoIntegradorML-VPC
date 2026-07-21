@@ -1,0 +1,27 @@
+{
+    "image_tested": "Mestizos/Mestizos/004_7.JPG",
+    "before_preprocessing": {
+        "shape": [
+            224,
+            224,
+            3
+        ],
+        "dtype": "float32",
+        "min": 10.734753608703613,
+        "max": 241.95408630371094,
+        "mean": 187.98301696777344
+    },
+    "after_preprocessing": {
+        "shape": [
+            224,
+            224,
+            3
+        ],
+        "dtype": "float32",
+        "min": -109.45040130615234,
+        "max": 138.01507568359375,
+        "mean": 73.18367767333984
+    },
+    "internal_preprocess_layer_found": false,
+    "correct_flow_confirmed": true
+}

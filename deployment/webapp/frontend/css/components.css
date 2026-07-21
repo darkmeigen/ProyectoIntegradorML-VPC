@@ -1,0 +1,303 @@
+/* Tarjetas */
+.card {
+    background-color: var(--card-background);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.card-title {
+    margin-bottom: 15px;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text-primary);
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 10px;
+}
+
+/* Botones */
+.btn {
+    display: inline-block;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-family: inherit;
+    font-weight: 700;
+    text-align: center;
+    cursor: pointer;
+    border: none;
+    transition: all 0.2s;
+}
+
+.btn-primary {
+    background-color: var(--action-primary);
+    color: #ffffff;
+}
+.btn-primary:hover:not(:disabled) { background-color: var(--action-primary-hover); }
+
+.btn-secondary {
+    background-color: transparent;
+    color: var(--action-secondary);
+    border: 2px solid var(--action-secondary);
+    padding: 4px 14px; /* Ajuste por el borde */
+}
+.btn-secondary:hover:not(:disabled) {
+    color: var(--action-secondary-hover);
+    border-color: var(--action-secondary-hover);
+    background-color: var(--action-secondary-background-hover);
+}
+
+.btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.btn-group {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+/* Alertas */
+.alert {
+    display: flex;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    border: 1px solid var(--border-color);
+    background-color: var(--card-background);
+}
+
+.alert-warning {
+    border-color: var(--warning-color);
+    color: #8a6d3b;
+}
+
+.alert-error {
+    border-color: var(--error-color);
+    color: var(--error-color);
+    background-color: #fdf3f1;
+}
+
+.alert-info {
+    border-color: var(--action-secondary);
+}
+
+.alert-icon {
+    margin-right: 15px;
+    font-size: 20px;
+}
+
+/* Tablas y Métricas */
+.metrics-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.metric-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.metric-label {
+    font-size: 12px;
+    color: var(--text-secondary);
+    font-weight: 700;
+}
+
+.metric-value {
+    font-weight: 700;
+}
+
+.metric-value.highlight {
+    color: var(--action-primary);
+}
+
+.table-wrapper {
+    overflow-x: auto;
+    margin-bottom: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    color: var(--text-secondary);
+    font-size: 12px;
+    font-weight: 700;
+    text-align: left;
+    padding: 8px;
+    border-bottom: 1px solid var(--border-color);
+    background-color: var(--card-background);
+}
+
+td {
+    padding: 8px;
+    border-bottom: 1px solid var(--border-color);
+    font-size: 14px;
+    color: var(--text-primary);
+}
+
+tr:hover td {
+    background-color: var(--app-background);
+}
+
+/* Imagen matriz */
+.cm-image {
+    max-width: 100%;
+    height: auto;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    margin-top: 10px;
+}
+
+/* Modal */
+.modal-overlay {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-color: rgba(15, 20, 25, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.modal {
+    background-color: var(--card-background);
+    border-radius: 8px;
+    width: 90%;
+    max-width: 600px;
+    max-height: 90vh;
+    overflow-y: auto;
+    border: 1px solid var(--border-color);
+}
+
+.modal-header {
+    padding: 20px;
+    border-bottom: 1px solid var(--border-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.modal-header h2 { margin: 0; }
+
+.close-btn {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: var(--text-secondary);
+}
+
+.modal-body {
+    padding: 20px;
+}
+
+.upload-zone {
+    border: 2px dashed var(--border-color);
+    border-radius: 8px;
+    padding: 40px 20px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.upload-zone:hover {
+    border-color: var(--action-secondary);
+}
+
+.upload-hint {
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-top: 10px;
+}
+
+.preview-container {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.preview-container img {
+    max-width: 100%;
+    max-height: 300px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    margin-bottom: 10px;
+}
+
+.inference-loading {
+    text-align: center;
+    padding: 20px;
+}
+.spinner {
+    border: 4px solid var(--border-color);
+    border-top: 4px solid var(--action-primary);
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: spin 1s linear infinite;
+    margin: 0 auto 10px auto;
+}
+@keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+
+/* Barras de progreso */
+.prob-bar-container {
+    margin-bottom: 10px;
+}
+.prob-label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    margin-bottom: 4px;
+}
+.prob-track {
+    background-color: var(--border-color);
+    border-radius: 4px;
+    height: 8px;
+    overflow: hidden;
+}
+.prob-fill {
+    background-color: var(--action-secondary);
+    height: 100%;
+    border-radius: 4px;
+}
+.prob-fill.winner {
+    background-color: var(--action-primary);
+}
+
+/* Filtros */
+.filters {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    background-color: var(--card-background);
+    padding: 15px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.filter-group label {
+    font-size: 12px;
+    color: var(--text-secondary);
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.filter-group select {
+    padding: 6px 10px;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 14px;
+    background-color: #fff;
+}

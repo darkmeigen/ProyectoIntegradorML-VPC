@@ -1,0 +1,190 @@
+{
+    "consistency_status": "not_computable",
+    "consistency_reason": "Se requiere un mínimo de dos fotografías de la misma persona o grupo para medir cambios de clase y estabilidad.",
+    "evaluations": [
+        {
+            "file_name": "mina.jpg",
+            "A_SAM_v1_Full": {
+                "class_name": "Afro-ecuadorians",
+                "class_id": 0,
+                "probabilities": [
+                    0.9999978542327881,
+                    6.086044446185213e-10,
+                    2.147154646081617e-06,
+                    4.738179848473578e-10
+                ],
+                "entropy": 3.019462547353382e-05,
+                "margin": 0.999995707078142,
+                "inference_time_s": 0.27083611488342285
+            },
+            "B_SAM_v1_Crop": {
+                "class_name": "European descendants",
+                "class_id": 1,
+                "probabilities": [
+                    0.16655224561691284,
+                    0.6951296925544739,
+                    0.03651419281959534,
+                    0.10180390626192093
+                ],
+                "entropy": 0.9047806542623529,
+                "margin": 0.528577446937561,
+                "inference_time_s": 0.11234426498413086
+            },
+            "C_SAM_v2_Crop": {
+                "class_name": "Afro-ecuadorians",
+                "class_id": 0,
+                "probabilities": [
+                    0.672084629535675,
+                    0.07470818608999252,
+                    0.16584038734436035,
+                    0.08736684173345566
+                ],
+                "entropy": 0.9718115283692361,
+                "margin": 0.5062442421913147,
+                "inference_time_s": 0.20454072952270508
+            },
+            "Distance_v1Full_v1Crop": 1.0906576162381107,
+            "Distance_v1Crop_v2Crop": 0.8108141157483012,
+            "Changed_Full_to_Crop": true,
+            "Changed_v1_to_v2": true
+        },
+        {
+            "file_name": "juan.jpeg",
+            "A_SAM_v1_Full": {
+                "class_name": "Afro-ecuadorians",
+                "class_id": 0,
+                "probabilities": [
+                    1.0,
+                    8.09817894748644e-33,
+                    3.736681759269612e-25,
+                    3.231990493517186e-33
+                ],
+                "entropy": 2.101750149310305e-23,
+                "margin": 1.0,
+                "inference_time_s": 0.11624336242675781
+            },
+            "B_SAM_v1_Crop": {
+                "class_name": "Afro-ecuadorians",
+                "class_id": 0,
+                "probabilities": [
+                    1.0,
+                    7.910934819548021e-13,
+                    5.449164340240453e-13,
+                    8.216462051547865e-16
+                ],
+                "entropy": 3.8797004198611e-11,
+                "margin": 0.9999999999992089,
+                "inference_time_s": 0.12453675270080566
+            },
+            "C_SAM_v2_Crop": {
+                "class_name": "Afro-ecuadorians",
+                "class_id": 0,
+                "probabilities": [
+                    0.9999996423721313,
+                    3.6004172443426796e-07,
+                    3.531746273210956e-08,
+                    1.7229396798157381e-09
+                ],
+                "entropy": 6.3798134080232754e-06,
+                "margin": 0.9999992823304069,
+                "inference_time_s": 0.13108253479003906
+            },
+            "Distance_v1Full_v1Crop": 9.606057944666654e-13,
+            "Distance_v1Crop_v2Crop": 5.08701699741637e-07,
+            "Changed_Full_to_Crop": false,
+            "Changed_v1_to_v2": false
+        },
+        {
+            "file_name": "cata.png",
+            "A_SAM_v1_Full": {
+                "class_name": "Afro-ecuadorians",
+                "class_id": 0,
+                "probabilities": [
+                    0.9612903594970703,
+                    0.00040910294046625495,
+                    0.027333054691553116,
+                    0.010967492125928402
+                ],
+                "entropy": 0.1890261824198231,
+                "margin": 0.9339573048055172,
+                "inference_time_s": 0.11838054656982422
+            },
+            "B_SAM_v1_Crop": {
+                "class_name": "Afro-ecuadorians",
+                "class_id": 0,
+                "probabilities": [
+                    0.8756617307662964,
+                    0.0025511598214507103,
+                    0.09041028469800949,
+                    0.03137676417827606
+                ],
+                "entropy": 0.45740820721568587,
+                "margin": 0.7852514460682869,
+                "inference_time_s": 0.11932134628295898
+            },
+            "C_SAM_v2_Crop": {
+                "class_name": "Afro-ecuadorians",
+                "class_id": 0,
+                "probabilities": [
+                    0.8611372113227844,
+                    0.010341198183596134,
+                    0.04421943053603172,
+                    0.08430224657058716
+                ],
+                "entropy": 0.5224283109034854,
+                "margin": 0.7768349647521973,
+                "inference_time_s": 0.11542129516601562
+            },
+            "Distance_v1Full_v1Crop": 0.10831493801405342,
+            "Distance_v1Crop_v2Crop": 0.07215502794276075,
+            "Changed_Full_to_Crop": false,
+            "Changed_v1_to_v2": false
+        },
+        {
+            "file_name": "haaland.png",
+            "A_SAM_v1_Full": {
+                "class_name": "European descendants",
+                "class_id": 1,
+                "probabilities": [
+                    0.01654881238937378,
+                    0.8911092877388,
+                    0.002432545879855752,
+                    0.08990932255983353
+                ],
+                "entropy": 0.401836783455137,
+                "margin": 0.8011999651789665,
+                "inference_time_s": 0.11817359924316406
+            },
+            "B_SAM_v1_Crop": {
+                "class_name": "Afro-ecuadorians",
+                "class_id": 0,
+                "probabilities": [
+                    0.8811601996421814,
+                    0.09480340778827667,
+                    0.012493373826146126,
+                    0.01154302153736353
+                ],
+                "entropy": 0.4410869208087937,
+                "margin": 0.7863567918539047,
+                "inference_time_s": 0.1176304817199707
+            },
+            "C_SAM_v2_Crop": {
+                "class_name": "Afro-ecuadorians",
+                "class_id": 0,
+                "probabilities": [
+                    0.7122606635093689,
+                    0.20234671235084534,
+                    0.044338203966617584,
+                    0.0410543717443943
+                ],
+                "entropy": 0.8342167192740058,
+                "margin": 0.5099139511585236,
+                "inference_time_s": 0.11749696731567383
+            },
+            "Distance_v1Full_v1Crop": 1.1780909993739495,
+            "Distance_v1Crop_v2Crop": 0.2048844275679197,
+            "Changed_Full_to_Crop": true,
+            "Changed_v1_to_v2": false
+        }
+    ]
+}

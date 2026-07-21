@@ -1,0 +1,14 @@
+CONCLUSIÓN ACADÉMICA DEL EXPERIMENTO SAM V2 - FACE CROP
+=======================================================
+
+1. Desempeño General:
+El entrenamiento con recorte facial estandarizado (SAM v2) produjo una reducción del rendimiento en Validation en comparación con SAM v1. El F1 macro promedio cayó de 0.5725 a aproximadamente 0.4687.
+
+2. Impacto del Recorte Facial:
+Esta caída indica que la información eliminada por el recorte o el cambio de distribución influía significativamente en las predicciones originales. Sin embargo, no permite determinar de forma aislada si el modelo utilizaba fondos, ropa, cabello u otros elementos contextuales como atajos matemáticos definitivos.
+
+3. Limitaciones del Dataset:
+El dataset continúa teniendo muy poca diversidad real en las clases minoritarias. Las imágenes aumentadas o los recortes no equivalen a añadir nuevas personas independientes.
+
+4. Decisión Técnica:
+Dado que SAM v2 no superó a SAM v1 en Validation, la selección oficial continúa siendo SAM v1. El experimento Face Crop será etiquetado como 'no seleccionado'.

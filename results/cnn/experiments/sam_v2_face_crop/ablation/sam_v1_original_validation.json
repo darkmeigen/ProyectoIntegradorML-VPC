@@ -1,0 +1,19 @@
+{
+    "Accuracy": 0.625,
+    "F1 macro": 0.5861215538847118,
+    "Balanced Accuracy": 0.6785714285714286,
+    "Recall minimo": 0.42857142857142855,
+    "Recall por clase": {
+        "Afro-ecuadorians": 1.0,
+        "European descendants": 0.7142857142857143,
+        "Indigenous": 0.42857142857142855,
+        "Mestizos": 0.5714285714285714
+    },
+    "Distribucion de predicciones": {
+        "Afro-ecuadorians": 11,
+        "European descendants": 17,
+        "Indigenous": 8,
+        "Mestizos": 28
+    },
+    "Entropia media": 0.7857353655670225
+}

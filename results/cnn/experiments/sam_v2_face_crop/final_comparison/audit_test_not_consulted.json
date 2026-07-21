@@ -1,0 +1,6 @@
+{
+    "test_split_present_in_manifest": false,
+    "test_images_count": 0,
+    "test_referenced_in_training_script": false,
+    "conclusion": "El set de TEST NO fue consultado durante el experimento de SAM v2."
+}

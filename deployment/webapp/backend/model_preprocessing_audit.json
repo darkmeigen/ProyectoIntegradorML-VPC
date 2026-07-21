@@ -1,0 +1,39 @@
+{
+    "model_path": "C:\\Users\\juanf\\OneDrive\\Desktop\\ProyectoIntegradorML-VCP\\models\\cnn\\experiments\\sam\\selected_model\\sam_selected.keras",
+    "model_architecture_has_internal_preprocessing": false,
+    "external_preprocessing_required": true,
+    "preprocessing_steps": [
+        "Pillow open image",
+        "convert RGB",
+        "resize 224x224",
+        "np.asarray(..., dtype=np.float32)",
+        "np.expand_dims(..., axis=0)",
+        "tensorflow.keras.applications.vgg16.preprocess_input",
+        "model.predict()"
+    ],
+    "test_outputs": {
+        "prediction_shape": [
+            4
+        ],
+        "sum_of_probabilities": 1.0,
+        "probabilities_with_prep": [
+            1.0,
+            6.463305232814673e-14,
+            9.113341158106802e-12,
+            2.6376343926680856e-16
+        ],
+        "probabilities_without_prep": [
+            0.9993312358856201,
+            1.2535441840100248e-07,
+            0.0006684893742203712,
+            2.270013794714032e-07
+        ]
+    },
+    "class_order": [
+        "Afro-ecuadorians",
+        "European descendants",
+        "Indigenous",
+        "Mestizos"
+    ],
+    "conclusion": "El preprocesamiento (vgg16.preprocess_input) NO est\u00e1 en el modelo y DEBE aplicarse externamente antes de predecir. Las probabilidades suman ~1.0 y hay exactamente 4 posiciones correspondientes a los IDs ordenados alfab\u00e9ticamente."
+}

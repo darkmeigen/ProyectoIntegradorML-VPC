@@ -1,0 +1,20 @@
+:root {
+  --app-background: #f2f3f3;
+  --card-background: #ffffff;
+  --text-primary: #0f1419;
+  --text-secondary: #545b64;
+  --border-color: #eaeded;
+
+  --action-primary: #ec7211;
+  --action-primary-hover: #eb5f07;
+
+  --action-secondary: #0972d3;
+  --action-secondary-hover: #035baf;
+  --action-secondary-background-hover: #f2f8fd;
+
+  --error-color: #d13212;
+  --success-color: #0d8050;
+  --warning-color: #f7a400;
+  
+  --font-family: 'Amazon Ember', 'Helvetica Neue', Roboto, Arial, sans-serif;
+}
