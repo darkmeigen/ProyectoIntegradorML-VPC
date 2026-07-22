@@ -1,0 +1,8 @@
+{
+  "model_id": "mobilenetv2_friend",
+  "status": "experimental_pending_review",
+  "display_enabled": false,
+  "analysis_available": false,
+  "inference_available": false,
+  "default_model": false
+}

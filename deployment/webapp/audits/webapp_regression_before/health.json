@@ -1,0 +1,24 @@
+{
+    "api": "online",
+    "sam_v1": {
+        "registered": true,
+        "loaded": true,
+        "inference_available": true
+    },
+    "sam_v2": {
+        "registered": true,
+        "loaded": false,
+        "inference_available": true,
+        "audit_status": "passed"
+    },
+    "mtcnn": {
+        "loaded": false
+    },
+    "temporary_crop_cache": {
+        "active_items": 0,
+        "maximum_items": 20,
+        "ttl_seconds": 180
+    },
+    "version": "1.0.0",
+    "server_time": "2026-07-21T23:00:16.290348"
+}

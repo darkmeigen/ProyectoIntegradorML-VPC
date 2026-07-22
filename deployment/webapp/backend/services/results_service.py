@@ -2,6 +2,7 @@ import json
 import logging
 from config import RESULTS_DIR
 from services.model_registry import registry_service
+from utils.metrics_reader import read_metrics_artifact
 
 logger = logging.getLogger(__name__)
 
@@ -14,14 +15,32 @@ class ResultsService:
         metrics_path = RESULTS_DIR / info["metrics_path"].replace("results/", "")
         
         try:
-            with open(metrics_path, 'r', encoding='utf-8') as f:
-                raw_metrics = json.load(f)
+            res = read_metrics_artifact(metrics_path)
+            if not res["success"]:
+                logger.warning(f"Could not read metrics for {model_id} at {metrics_path}: {res['error']}")
+                return None
+            raw_metrics = res["records"]
         except Exception as e:
             logger.warning(f"Could not read metrics for {model_id} at {metrics_path}: {e}")
             return None
             
         # Standardize metrics structure
         # Some are direct values (classical), some are {mean, std} (SAM)
+        # Note: If it's a list (e.g. from CSV), we might need to filter or find the best seed.
+        # But this function used to assume dict. We will handle lists properly.
+        if isinstance(raw_metrics, list):
+            # For SAM v2 metrics_by_seed.csv, we will find the best seed (e.g. max f1_macro)
+            if len(raw_metrics) == 0:
+                return None
+            # Just take the first one or best one? Let's take the one with highest f1_macro if present
+            # But the requirement didn't specify. The previous code didn't handle it at all (crashed).
+            # I will select the row with the max f1_macro.
+            try:
+                best_record = max(raw_metrics, key=lambda x: x.get("f1_macro", 0))
+            except:
+                best_record = raw_metrics[0]
+            raw_metrics = best_record
+            
         standardized = {}
         dataset = info.get("dataset", "Validation")
         

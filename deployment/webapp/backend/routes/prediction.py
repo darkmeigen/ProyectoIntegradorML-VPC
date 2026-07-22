@@ -47,7 +47,9 @@ async def detect_face_sam_v2(
         raise HTTPException(status_code=400, detail="File is empty.")
         
     try:
-        result = prediction_service.detect_face_sam_v2(image_bytes)
+        from services.prediction_orchestrator import prediction_orchestrator
+        adapter = prediction_orchestrator.adapters["sam_v2_face_crop"]
+        result = adapter.detect_face(image_bytes)
         return result
     except ValueError as ve:
         raise HTTPException(status_code=400, detail=str(ve))
@@ -71,7 +73,35 @@ async def predict_sam_v2(
         raise HTTPException(status_code=400, detail="Missing crop_token")
         
     try:
-        result = prediction_service.predict_sam_v2_from_token(request.crop_token)
+        from services.prediction_orchestrator import prediction_orchestrator
+        adapter = prediction_orchestrator.adapters["sam_v2_face_crop"]
+        result = adapter.predict_from_token(info, request.crop_token)
+        return result
+    except ValueError as ve:
+        raise HTTPException(status_code=400, detail=str(ve))
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=f"Inference error: {str(e)}")
+
+@router.post("/{model_id}")
+async def predict_image_by_id(
+    model_id: str,
+    image: UploadFile = File(...)
+):
+    from services.prediction_orchestrator import prediction_orchestrator
+    if image.content_type not in ALLOWED_MIME_TYPES:
+        raise HTTPException(status_code=400, detail="Invalid file type. Only JPEG, PNG and WEBP are allowed.")
+        
+    image_bytes = await image.read()
+    if len(image_bytes) > MAX_UPLOAD_SIZE:
+        raise HTTPException(status_code=400, detail="File too large. Maximum size is 5MB.")
+        
+    if len(image_bytes) == 0:
+        raise HTTPException(status_code=400, detail="File is empty.")
+        
+    try:
+        result = prediction_orchestrator.predict(model_id, image_bytes)
+        if not result.get("success"):
+            raise HTTPException(status_code=400, detail=result.get("error", "Unknown error"))
         return result
     except ValueError as ve:
         raise HTTPException(status_code=400, detail=str(ve))

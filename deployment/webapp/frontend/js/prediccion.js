@@ -119,6 +119,17 @@ function clearImage() {
     fileInput.value = "";
     imagePreview.src = "";
     
+    // Cleanup generated overlays
+    const wrapper = document.querySelector(".img-overlay-container");
+    if (wrapper && imagePreview.parentNode === wrapper) {
+        wrapper.parentNode.insertBefore(imagePreview, wrapper);
+        wrapper.remove();
+    }
+    const thumbnail = document.getElementById("crop-thumbnail");
+    if (thumbnail) {
+        thumbnail.remove();
+    }
+    
     if (isSamV2Mode) {
         btnClassify.textContent = "Detectar y Recortar Rostro";
     } else {
@@ -152,23 +163,79 @@ btnClassify.addEventListener("click", async () => {
         if (isSamV2Mode) {
             if (!currentCropToken) {
                 // Paso 1: Detectar rostro
-                document.querySelector("#inference-loading p").textContent = "Detectando rostro...";
+                document.querySelector("#inference-loading p").textContent = "Analizando rostro...";
                 const detectResult = await detectFaceSamV2(currentFile);
                 currentCropToken = detectResult.crop_token;
                 
-                // Actualizar UI con el recorte
-                imagePreview.src = `${API_BASE}/temp-assets/${currentCropToken}`;
-                btnClassify.textContent = "Clasificar Recorte";
+                // Actualizar UI con el bounding box y el recorte
+                const box = detectResult.face_detection.bounding_box;
+                const natWidth = detectResult.face_detection.dimensions.width;
+                const natHeight = detectResult.face_detection.dimensions.height; // Wait, dimensions is the crop dimensions!
+                // We don't have original dimensions from backend. Let's get them from the image.
+                const scaleX = imagePreview.width / imagePreview.naturalWidth;
+                const scaleY = imagePreview.height / imagePreview.naturalHeight;
+                
+                const overlay = document.createElement("div");
+                overlay.className = "face-bbox-overlay";
+                overlay.style.position = "absolute";
+                overlay.style.border = "3px solid var(--action-primary, #0d6efd)";
+                overlay.style.boxShadow = "0 0 0 9999px rgba(0, 0, 0, 0.5)"; // Darken outside
+                overlay.style.left = `${box.x * scaleX}px`;
+                overlay.style.top = `${box.y * scaleY}px`;
+                overlay.style.width = `${box.width * scaleX}px`;
+                overlay.style.height = `${box.height * scaleY}px`;
+                
+                // Ensure preview container is relative and add overlay
+                const imgContainer = document.createElement("div");
+                imgContainer.className = "img-overlay-container";
+                imgContainer.style.position = "relative";
+                imgContainer.style.display = "inline-block";
+                imgContainer.style.overflow = "hidden"; // To contain the box shadow
+                imgContainer.style.borderRadius = "8px";
+                
+                imagePreview.parentNode.insertBefore(imgContainer, imagePreview);
+                imgContainer.appendChild(imagePreview);
+                imgContainer.appendChild(overlay);
+
+                // Also show the crop preview as a small thumbnail!
+                const cropImg = document.createElement("img");
+                cropImg.src = `${API_BASE}/temp-assets/${currentCropToken}`;
+                cropImg.style.width = "80px";
+                cropImg.style.height = "80px";
+                cropImg.style.borderRadius = "8px";
+                const cropInfo = document.createElement("div");
+                cropInfo.style.marginTop = "10px";
+                cropInfo.style.fontSize = "0.9em";
+                cropInfo.innerHTML = `
+                    <p><strong>Confianza MTCNN:</strong> ${(detectResult.face_detection.confidence * 100).toFixed(2)}%</p>
+                    <p><strong>Margen aplicado:</strong> ${(detectResult.face_detection.margin * 100)}%</p>
+                    <p><strong>Padding:</strong> ${detectResult.face_detection.padding_mode}</p>
+                `;
+                
+                const thumbContainer = document.createElement("div");
+                thumbContainer.id = "crop-thumbnail";
+                thumbContainer.style.display = "flex";
+                thumbContainer.style.flexDirection = "column";
+                thumbContainer.style.alignItems = "center";
+                thumbContainer.style.marginTop = "15px";
+                
+                thumbContainer.appendChild(cropImg);
+                thumbContainer.appendChild(cropInfo);
+                
+                imgContainer.parentNode.insertBefore(thumbContainer, imgContainer.nextSibling);
+                
+                btnClassify.textContent = "Clasificar recorte";
                 
                 const timeStr = detectResult.inference_time_ms.toFixed(2);
-                document.getElementById("inference-error").className = "alert alert-info";
-                document.getElementById("inference-error").innerHTML = `<p>Rostro detectado en ${timeStr} ms. Confirma para clasificar.</p>`;
+                document.getElementById("inference-error").className = "alert alert-success";
+                document.getElementById("inference-error").innerHTML = `<p><strong>Exactamente 1 rostro detectado</strong> en ${timeStr} ms. Confirma para clasificar el recorte cuadrado exacto mostrado arriba.</p>`;
                 showElement("inference-error");
             } else {
                 // Paso 2: Clasificar
-                document.getElementById("inference-error").className = "alert alert-error";
-                hideElement("inference-error");
-                document.querySelector("#inference-loading p").textContent = "Clasificando...";
+                document.getElementById("inference-error").className = "alert alert-info";
+                showElement("inference-error");
+                document.getElementById("inference-error").innerHTML = `<p>Enviando token de recorte seguro...</p>`;
+                document.querySelector("#inference-loading p").textContent = "Clasificando el recorte...";
                 
                 const result = await predictSamV2(currentCropToken);
                 renderResults(result);
@@ -185,7 +252,33 @@ btnClassify.addEventListener("click", async () => {
         }
     } catch (error) {
         document.getElementById("inference-error").className = "alert alert-error";
-        showError(error.message);
+        let msg = error.message;
+        
+        // Translate known backend error texts or generic JS errors
+        if (msg.includes("Invalid image file") || msg.includes("Invalid file type")) {
+            msg = "Archivo inválido o imagen corrupta.";
+        } else if (msg.includes("too large")) {
+            msg = "El archivo supera los 5 MB.";
+        } else if (msg.includes("No se detect") || msg.includes("No face detected")) {
+            msg = "Ningún rostro detectado en la imagen.";
+        } else if (msg.includes("Múltiples") || msg.includes("Expected 1 face")) {
+            msg = "Varios rostros detectados. Exigimos exactamente un rostro.";
+        } else if (msg.includes("insuficiente") || msg.includes("too small")) {
+            msg = "Rostro demasiado pequeño.";
+        } else if (msg.includes("Bounding box") || msg.includes("bounds")) {
+            msg = "Bounding box inválido.";
+        } else if (msg.includes("padding") || msg.includes("reflect")) {
+            msg = "Error de padding.";
+        } else if (msg.includes("expir") || msg.includes("Token not found")) {
+            msg = "El token ha expirado o es inválido. Por favor vuelve a detectar el rostro.";
+        } else if (msg.includes("not available") || msg.includes("not loaded")) {
+            msg = "El modelo no está cargado o la inferencia no está habilitada.";
+        } else {
+            msg = "Error de inferencia: " + msg;
+        }
+
+        showError(msg);
+        
         // Si falló algo en el v2, permitimos volver a intentar si tenemos archivo
         if (isSamV2Mode && !currentCropToken) {
             btnClassify.textContent = "Detectar y Recortar Rostro";
@@ -204,11 +297,17 @@ btnClassify.addEventListener("click", async () => {
 function renderResults(result) {
     const container = document.getElementById("inference-results");
     
+    const labelsEs = {
+        "Afro-ecuadorians": "Afroecuatorianos",
+        "European descendants": "Descendientes europeos",
+        "Indigenous": "Indígenas",
+        "Mestizos": "Mestizos"
+    };
+    
     let html = `
         <div style="margin-bottom: 20px;">
-            <h3>Predicción Principal: <span class="metric-value highlight">${result.predicted_class}</span></h3>
-            <p><strong>Probabilidad producida por el modelo:</strong> ${(result.confidence * 100).toFixed(2)}%</p>
-            <p style="font-size: 0.9em; color: var(--text-secondary); margin-top: 5px;"><em>Las probabilidades del modelo no están calibradas y no representan certeza estadística sobre una persona.</em></p>
+            <h3>Categoría del dataset predicha: <span class="metric-value highlight">${labelsEs[result.predicted_class] || result.predicted_class}</span></h3>
+            <p style="color: var(--text-secondary); font-size: 0.9em; margin-bottom: 10px;">Nombre técnico: ${result.predicted_class}</p>
         </div>
         <h4>Distribución de Probabilidades</h4>
     `;
@@ -220,11 +319,12 @@ function renderResults(result) {
         const val = probs[cls];
         const percent = (val * 100).toFixed(2);
         const isWinner = cls === result.predicted_class;
+        const displayName = labelsEs[cls] || cls;
         
         html += `
             <div class="prob-bar-container">
                 <div class="prob-label">
-                    <span>${cls}</span>
+                    <span>${displayName}</span>
                     <span>${percent}%</span>
                 </div>
                 <div class="prob-track">

@@ -37,7 +37,7 @@ async function renderClassics() {
 
 function createModelCard(id, model) {
     const isInferable = model.inference_available;
-    const btnText = isInferable ? "Probar modelo" : "Inferencia deshabilitada";
+    const btnText = "Probar este modelo";
     const btnClass = isInferable ? "btn-primary" : "btn-secondary";
     const btnDisabled = isInferable ? "" : "disabled";
     
@@ -79,7 +79,7 @@ async function renderSAM() {
             <h3 class="card-title">Métricas Oficiales</h3>
             ${renderMetricsTable(details.metrics, samModel.dataset)}
             <div class="btn-group">
-                <button class="btn btn-primary" onclick="openInference('${samId}', '${samModel.name}')">Probar modelo</button>
+                <button class="btn btn-primary" onclick="openInference('${samId}', '${samModel.name}')">Probar este modelo</button>
             </div>
         </div>
     `;
@@ -276,13 +276,19 @@ async function renderSamV2() {
 
     // Inference btn
     const isInferable = samModel.inference_available;
-    const btnText = isInferable ? "Probar S.A.M. v2" : "Inferencia deshabilitada (" + (samModel.inference_disabled_reason || "Regresión pendiente") + ")";
+    const btnText = "Probar este modelo";
     const btnClass = isInferable ? "btn-primary" : "btn-secondary";
     const btnDisabled = isInferable ? "" : "disabled";
+    
+    let warningHtml = "";
+    if (!isInferable && samModel.inference_disabled_reason) {
+        warningHtml = `<p class="upload-hint">ℹ️ ${samModel.inference_disabled_reason}</p>`;
+    }
 
     html += `
         <div class="card" style="margin-top: 20px;">
             <h3>Probar Experimento</h3>
+            ${warningHtml}
             <div class="btn-group">
                 <button class="btn ${btnClass}" ${btnDisabled} onclick="openInferenceSamV2('${samId}', '${samModel.name}')">${btnText}</button>
             </div>

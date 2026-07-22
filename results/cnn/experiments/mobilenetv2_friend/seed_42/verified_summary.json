@@ -1,0 +1,87 @@
+{
+    "variant": "corrected",
+    "seed": 42,
+    "metrics": {
+        "accuracy": 0.671875,
+        "f1_macro": 0.3784722222222222,
+        "f1_weighted": 0.6063368055555556,
+        "balanced_accuracy": 0.38690476190476186,
+        "precision_macro": 0.42592592592592593,
+        "recall_macro": 0.38690476190476186,
+        "recall_min": 0.0
+    },
+    "class_metrics": {
+        "recall": {
+            "Afro-ecuadorians": 0.5,
+            "European descendants": 0.14285714285714285,
+            "Indigenous": 0.0,
+            "Mestizos": 0.9047619047619048
+        },
+        "f1": {
+            "Afro-ecuadorians": 0.5,
+            "European descendants": 0.2222222222222222,
+            "Indigenous": 0.0,
+            "Mestizos": 0.7916666666666666
+        }
+    },
+    "distributions": {
+        "true_labels": {
+            "Mestizos": 42,
+            "Afro-ecuadorians": 8,
+            "Indigenous": 7,
+            "European descendants": 7
+        },
+        "predictions": {
+            "Mestizos": 54,
+            "Afro-ecuadorians": 8,
+            "European descendants": 2,
+            "Indigenous": 0
+        }
+    },
+    "confusion_matrix": [
+        [
+            4,
+            0,
+            0,
+            4
+        ],
+        [
+            0,
+            1,
+            0,
+            6
+        ],
+        [
+            1,
+            0,
+            0,
+            6
+        ],
+        [
+            3,
+            1,
+            0,
+            38
+        ]
+    ],
+    "training": {
+        "best_epoch": 2,
+        "metrics_best_checkpoint": {
+            "epoch": 1.0,
+            "accuracy": 0.3787375390529632,
+            "learning_rate": 9.999999747378752e-05,
+            "loss": 1.4339860677719116,
+            "val_accuracy": 0.671875,
+            "val_loss": 1.148447871208191
+        },
+        "metrics_final_epoch": {
+            "epoch": 29.0,
+            "accuracy": 0.3920265734195709,
+            "learning_rate": 9.999999974752427e-07,
+            "loss": 1.0428264141082764,
+            "val_accuracy": 0.421875,
+            "val_loss": 1.057486653327942
+        },
+        "trainable_parameters": 393604
+    }
+}

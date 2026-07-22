@@ -1,0 +1,12 @@
+{
+  "split_file": "C:\\Users\\juanf\\OneDrive\\Desktop\\ProyectoIntegradorML-VCP-mobilenet\\data\\metadata\\split.csv",
+  "train_count": 301,
+  "val_count": 64,
+  "test_count": 65,
+  "train_val_intersection": 0,
+  "duplicates_in_train_val": false,
+  "classes_count": 4,
+  "test_loaded_in_generators": false,
+  "missing_clahe_train_files": 0,
+  "missing_clahe_val_files": 0
+}

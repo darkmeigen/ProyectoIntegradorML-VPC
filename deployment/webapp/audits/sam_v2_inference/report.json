@@ -1,0 +1,10 @@
+{
+    "criterios": {
+        "64_argmax_coinciden": true,
+        "diff_menor_1e4": true,
+        "f1_macro": 0.49272663610898904,
+        "balanced_accuracy": 0.5833333333333334,
+        "min_recall": 0.42857142857142855
+    },
+    "conclusion": "64 de 64 predicciones coinciden entre el pipeline experimental, el adaptador y el endpoint."
+}

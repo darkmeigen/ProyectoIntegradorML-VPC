@@ -1,0 +1,18 @@
+{
+    "branch": "experiment/mobilenetv2-friend-notebook",
+    "files_modified_or_new": [
+        "docs/mobilenet_friend/",
+        "notebooks/reference/",
+        "results/cnn/experiments/mobilenetv2_friend/",
+        "src/machine/cnn/mobilenetv2_friend/"
+    ],
+    "files_deleted": 0,
+    "sam_files_altered": false,
+    "webapp_files_altered": false,
+    "split_csv_changed": false,
+    "split_csv_hash_before": "0c002ae2c846650967e3cb00adb079789ff09d02a474e363d98a4affcf5e955a",
+    "split_csv_hash_after": "0c002ae2c846650967e3cb00adb079789ff09d02a474e363d98a4affcf5e955a",
+    "test_consulted": false,
+    "dataset_modified": false,
+    "notebook_original_hash_preserved": true
+}

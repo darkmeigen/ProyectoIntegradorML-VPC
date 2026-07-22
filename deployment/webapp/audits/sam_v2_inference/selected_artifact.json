@@ -1,0 +1,29 @@
+{
+    "model_id": "sam_v2_face_crop",
+    "relative_path": "results/cnn/experiments/sam_v2_face_crop/seed_62/stage_2_best.keras",
+    "sha256": "54ae5a8bdaa5fb57a8c81728338b536147ce1f9c485f36baf7f3b51e4873cc97",
+    "size_bytes": 271729764,
+    "seed": 62,
+    "stage": "Etapa 2",
+    "epoch": 4,
+    "input_shape": [
+        224,
+        224,
+        3
+    ],
+    "output_shape": 4,
+    "total_parameters": "Unknown without loading",
+    "class_order": [
+        "Afro-ecuadorians",
+        "European descendants",
+        "Indigenous",
+        "Mestizos"
+    ],
+    "f1_macro": 0.492726636108989,
+    "balanced_accuracy": 0.5833333333333334,
+    "recall_minimo": 0.4285714285714285,
+    "source": {
+        "metrics": "results/cnn/experiments/sam_v2_face_crop/final_comparison/metrics_by_seed.csv"
+    },
+    "audit_date": "2026-07-21T23:58:51.342186Z"
+}

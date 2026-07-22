@@ -47,7 +47,7 @@ class ModelRegistryService:
             # Replace prefix with the absolute mount point path logic
             artifact_path = sam_info['artifact']
             # e.g., artifact_path = "models/cnn/..." -> MODELS_DIR / "cnn/..."
-            full_path = MODELS_DIR / artifact_path.replace("models/", "")
+            full_path = (MODELS_DIR / artifact_path.replace("models/", "")).resolve()
             
             logger.info(f"Loading SAM model from {full_path}...")
             self.sam_model = tf.keras.models.load_model(str(full_path))
@@ -71,7 +71,7 @@ class ModelRegistryService:
                 
             from config import BASE_DIR
             artifact_path = sam_info['artifact']
-            full_path = Path(BASE_DIR) / artifact_path
+            full_path = (Path(BASE_DIR) / artifact_path).resolve()
             
             logger.info(f"Loading SAM v2 model from {full_path}...")
             self.sam_v2_model = tf.keras.models.load_model(str(full_path))
