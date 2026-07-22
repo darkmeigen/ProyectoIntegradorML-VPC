@@ -1,0 +1,82 @@
+[
+    {
+        "cell_idx": 0,
+        "text": "-> Exactitud (Accuracy):    0.6047"
+    },
+    {
+        "cell_idx": 0,
+        "text": "-> Exactitud (Accuracy):    0.6395"
+    },
+    {
+        "cell_idx": 0,
+        "text": "-> Exactitud (Accuracy):    0.6047"
+    },
+    {
+        "cell_idx": 1,
+        "text": "\u001b[1m11/11\u001b[0m \u001b[32m\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u001b[0m\u001b[37m\u001b[0m \u001b[1m23s\u001b[0m 715ms/step - accuracy: 0.3140 - loss: 2.3287 - val_accuracy: 0.3372 - val_loss: 1.4258"
+    },
+    {
+        "cell_idx": 1,
+        "text": "\u001b[1m11/11\u001b[0m \u001b[32m\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u001b[0m\u001b[37m\u001b[0m \u001b[1m5s\u001b[0m 410ms/step - accuracy: 0.3663 - loss: 1.5105 - val_accuracy: 0.5930 - val_loss: 1.1413"
+    },
+    {
+        "cell_idx": 1,
+        "text": "\u001b[1m11/11\u001b[0m \u001b[32m\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u001b[0m\u001b[37m\u001b[0m \u001b[1m5s\u001b[0m 469ms/step - accuracy: 0.4593 - loss: 1.2398 - val_accuracy: 0.6395 - val_loss: 1.0561"
+    },
+    {
+        "cell_idx": 1,
+        "text": "\u001b[1m11/11\u001b[0m \u001b[32m\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u001b[0m\u001b[37m\u001b[0m \u001b[1m5s\u001b[0m 433ms/step - accuracy: 0.4738 - loss: 1.2527 - val_accuracy: 0.6395 - val_loss: 1.0190"
+    },
+    {
+        "cell_idx": 1,
+        "text": "\u001b[1m11/11\u001b[0m \u001b[32m\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u001b[0m\u001b[37m\u001b[0m \u001b[1m5s\u001b[0m 461ms/step - accuracy: 0.4738 - loss: 1.2161 - val_accuracy: 0.6512 - val_loss: 1.0193"
+    },
+    {
+        "cell_idx": 1,
+        "text": "\u001b[1m11/11\u001b[0m \u001b[32m\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u001b[0m\u001b[37m\u001b[0m \u001b[1m5s\u001b[0m 485ms/step - accuracy: 0.5058 - loss: 1.1132 - val_accuracy: 0.6279 - val_loss: 0.9880"
+    },
+    {
+        "cell_idx": 1,
+        "text": "\u001b[1m11/11\u001b[0m \u001b[32m\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u001b[0m\u001b[37m\u001b[0m \u001b[1m6s\u001b[0m 505ms/step - accuracy: 0.4593 - loss: 1.0962 - val_accuracy: 0.5698 - val_loss: 1.0178"
+    },
+    {
+        "cell_idx": 1,
+        "text": "\u001b[1m11/11\u001b[0m \u001b[32m\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u001b[0m\u001b[37m\u001b[0m \u001b[1m5s\u001b[0m 408ms/step - accuracy: 0.4390 - loss: 1.0380 - val_accuracy: 0.5814 - val_loss: 1.0052"
+    },
+    {
+        "cell_idx": 1,
+        "text": "\u001b[1m11/11\u001b[0m \u001b[32m\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u001b[0m\u001b[37m\u001b[0m \u001b[1m5s\u001b[0m 429ms/step - accuracy: 0.4738 - loss: 0.9491 - val_accuracy: 0.5930 - val_loss: 0.9683"
+    },
+    {
+        "cell_idx": 1,
+        "text": "\u001b[1m11/11\u001b[0m \u001b[32m\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u001b[0m\u001b[37m\u001b[0m \u001b[1m5s\u001b[0m 436ms/step - accuracy: 0.5116 - loss: 0.9488 - val_accuracy: 0.5814 - val_loss: 0.9918"
+    },
+    {
+        "cell_idx": 1,
+        "text": "\u001b[1m11/11\u001b[0m \u001b[32m\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u001b[0m\u001b[37m\u001b[0m \u001b[1m5s\u001b[0m 448ms/step - accuracy: 0.4564 - loss: 0.9083 - val_accuracy: 0.5814 - val_loss: 0.9879"
+    },
+    {
+        "cell_idx": 1,
+        "text": "\u001b[1m11/11\u001b[0m \u001b[32m\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u001b[0m\u001b[37m\u001b[0m \u001b[1m5s\u001b[0m 416ms/step - accuracy: 0.5814 - loss: 0.8141 - val_accuracy: 0.6163 - val_loss: 1.0595"
+    },
+    {
+        "cell_idx": 1,
+        "text": "\u001b[1m11/11\u001b[0m \u001b[32m\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u001b[0m\u001b[37m\u001b[0m \u001b[1m5s\u001b[0m 422ms/step - accuracy: 0.5785 - loss: 0.8678 - val_accuracy: 0.6163 - val_loss: 0.9938"
+    },
+    {
+        "cell_idx": 1,
+        "text": "\u001b[1m11/11\u001b[0m \u001b[32m\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u001b[0m\u001b[37m\u001b[0m \u001b[1m5s\u001b[0m 417ms/step - accuracy: 0.6163 - loss: 0.7272 - val_accuracy: 0.6279 - val_loss: 0.9837"
+    },
+    {
+        "cell_idx": 1,
+        "text": "\u001b[1m11/11\u001b[0m \u001b[32m\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u001b[0m\u001b[37m\u001b[0m \u001b[1m5s\u001b[0m 411ms/step - accuracy: 0.5843 - loss: 0.7418 - val_accuracy: 0.6163 - val_loss: 0.9657"
+    },
+    {
+        "cell_idx": 1,
+        "text": "\u001b[1m11/11\u001b[0m \u001b[32m\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u001b[0m\u001b[37m\u001b[0m \u001b[1m5s\u001b[0m 406ms/step - accuracy: 0.5988 - loss: 0.7936 - val_accuracy: 0.5930 - val_loss: 1.0068"
+    },
+    {
+        "cell_idx": 1,
+        "text": "\u001b[1m 3/11\u001b[0m \u001b[32m\u2501\u2501\u2501\u2501\u2501\u001b[0m\u001b[37m\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u001b[0m \u001b[1m2s\u001b[0m 315ms/step - accuracy: 0.6705 - loss: 0.6032"
+    }
+]
