@@ -1,0 +1,15 @@
+services:
+  samml:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: samml:latest
+    container_name: samML
+    ports:
+      - "5780:5780"
+    environment:
+      - BASE_DIR=/app
+      - MODELS_DIR=/app/models
+      - RESULTS_DIR=/app/results
+      - DATA_METADATA_DIR=/app/data/metadata
+      - CONFIG_DIR=/app/deployment/webapp/config

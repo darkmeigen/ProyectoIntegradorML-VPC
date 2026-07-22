@@ -6,7 +6,7 @@ import pandas as pd
 from pathlib import Path
 
 # Setup environment for backend
-base_path = Path("C:/Users/juanf/OneDrive/Desktop/ProyectoIntegradorML-VCP")
+base_path = Path(os.getenv("BASE_DIR", Path(__file__).resolve().parents[2]))
 os.environ["BASE_DIR"] = str(base_path)
 os.environ["MODELS_DIR"] = str(base_path / "models")
 os.environ["RESULTS_DIR"] = str(base_path / "results")
@@ -24,14 +24,14 @@ from services.model_registry import registry_service
 from services.prediction_orchestrator import prediction_orchestrator
 
 def load_split():
-    base_dir = Path("C:/Users/juanf/OneDrive/Desktop/ProyectoIntegradorML-VCP")
+    base_dir = Path(os.getenv("BASE_DIR", Path(__file__).resolve().parents[2]))
     split_df = pd.read_csv(base_dir / "data/metadata/split.csv")
     val_df = split_df[split_df['split'] == 'validation']
     return val_df
 
 def get_pipeline_a_probs(model, img_id, class_name):
     # Pipeline congelado (A) - Uses already cropped images and just runs model.predict
-    base_dir = Path("C:/Users/juanf/OneDrive/Desktop/ProyectoIntegradorML-VCP")
+    base_dir = Path(os.getenv("BASE_DIR", Path(__file__).resolve().parents[2]))
     crop_path = base_dir / "data/processed/sam_v2_face_crop/validation" / class_name / f"{img_id}.png"
     
     # Keras load_img and img_to_array to mimic exact flow (tf.keras.utils.load_img reads as RGB by default)
@@ -45,7 +45,7 @@ def get_pipeline_a_probs(model, img_id, class_name):
 
 def get_pipeline_b_probs(img_id, relative_path):
     # Pipeline adapter (B)
-    base_dir = Path("C:/Users/juanf/OneDrive/Desktop/ProyectoIntegradorML-VCP")
+    base_dir = Path(os.getenv("BASE_DIR", Path(__file__).resolve().parents[2]))
     source_path = base_dir / "data/raw" / relative_path
     
     with open(source_path, "rb") as f:
@@ -63,7 +63,7 @@ def get_pipeline_c_probs(img_id, relative_path):
     from app import app
     client = TestClient(app)
     
-    base_dir = Path("C:/Users/juanf/OneDrive/Desktop/ProyectoIntegradorML-VCP")
+    base_dir = Path(os.getenv("BASE_DIR", Path(__file__).resolve().parents[2]))
     source_path = base_dir / "data/raw" / relative_path
     
     start_time = time.time()
@@ -177,7 +177,7 @@ def main():
     
     min_recall = float(min(recalls))
     
-    out_dir = Path("C:/Users/juanf/OneDrive/Desktop/ProyectoIntegradorML-VCP/deployment/webapp/audits/sam_v2_inference")
+    out_dir = Path(os.getenv("BASE_DIR", Path(__file__).resolve().parents[2])) / "deployment" / "webapp" / "audits" / "sam_v2_inference"
     out_dir.mkdir(parents=True, exist_ok=True)
     
     # predictions.csv

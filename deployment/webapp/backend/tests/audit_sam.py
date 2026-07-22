@@ -14,7 +14,7 @@ def get_sha256(filepath):
     return sha256_hash.hexdigest()
 
 def main():
-    base_dir = Path("C:/Users/juanf/OneDrive/Desktop/ProyectoIntegradorML-VCP")
+    base_dir = Path(os.getenv("BASE_DIR", Path(__file__).resolve().parents[4]))
     model_path = base_dir / "models/cnn/experiments/sam/selected_model/sam_selected.keras"
     metadata_path = base_dir / "models/cnn/experiments/sam/selected_model/metadata.json"
     audit_dir = base_dir / "deployment/webapp/audits/sam_inference"

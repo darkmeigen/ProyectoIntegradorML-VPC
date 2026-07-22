@@ -8,3 +8,5 @@ joblib==1.4.2
 Pillow==10.4.0
 pandas==2.2.2
 numpy<2.0.0
+opencv-python-headless==4.10.0.84
+mtcnn==0.1.1

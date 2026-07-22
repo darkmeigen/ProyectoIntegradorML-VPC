@@ -19,23 +19,25 @@ function renderMetricsTable(metrics, dataset) {
     if (!metrics) return "<p>Métricas no disponibles.</p>";
     
     let html = `
-        <div class="metrics-grid">
-            <div class="metric-item">
-                <span class="metric-label">Dataset</span>
-                <span class="metric-value">${dataset || "Validation"}</span>
-            </div>
-            <div class="metric-item">
-                <span class="metric-label">F1 Macro</span>
-                <span class="metric-value highlight">${metrics.f1_macro ? formatNumber(metrics.f1_macro.value) : "N/A"}</span>
-            </div>
-            <div class="metric-item">
-                <span class="metric-label">Balanced Accuracy</span>
-                <span class="metric-value">${metrics.balanced_accuracy ? formatNumber(metrics.balanced_accuracy.value) : "N/A"}</span>
-            </div>
-            <div class="metric-item">
-                <span class="metric-label">Minimum Recall</span>
-                <span class="metric-value">${metrics.recall_min ? formatNumber(metrics.recall_min.value) : "N/A"}</span>
-            </div>
+        <div class="table-wrapper">
+            <table class="metrics-table summary-table">
+                <thead>
+                    <tr>
+                        <th>Dataset</th>
+                        <th>F1 Macro</th>
+                        <th>Balanced Accuracy</th>
+                        <th>Recall mínimo</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>${dataset || "Validation"}</td>
+                        <td><strong class="metric-value highlight">${metrics.f1_macro ? formatNumber(metrics.f1_macro.value) : "N/A"}</strong></td>
+                        <td>${metrics.balanced_accuracy ? formatNumber(metrics.balanced_accuracy.value) : "N/A"}</td>
+                        <td>${metrics.recall_min ? formatNumber(metrics.recall_min.value) : "N/A"}</td>
+                    </tr>
+                </tbody>
+            </table>
         </div>
     `;
     
@@ -43,7 +45,7 @@ function renderMetricsTable(metrics, dataset) {
     if (metrics.class_metrics && metrics.class_metrics.value) {
         html += `
             <div class="table-wrapper">
-                <table>
+                <table class="metrics-table">
                     <thead>
                         <tr>
                             <th>Clase</th>

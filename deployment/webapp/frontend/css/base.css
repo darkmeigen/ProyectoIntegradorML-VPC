@@ -14,9 +14,15 @@ body {
     -webkit-font-smoothing: antialiased;
 }
 
-h1 { font-size: 24px; font-weight: 700; margin-bottom: 16px; }
-h2 { font-size: 20px; font-weight: 700; margin-bottom: 12px; }
-h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+h1 {
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 16px;
+    color: var(--ups-blue);
+    letter-spacing: 0;
+}
+h2 { font-size: 21px; font-weight: 800; margin-bottom: 12px; color: var(--ups-blue); }
+h3 { font-size: 18px; font-weight: 800; margin-bottom: 8px; color: var(--ups-blue); }
 p { margin-bottom: 16px; }
 
 ul { margin-left: 20px; margin-bottom: 16px; }

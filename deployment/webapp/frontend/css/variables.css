@@ -1,20 +1,23 @@
 :root {
-  --app-background: #f2f3f3;
+  --app-background: #f5f7fa;
   --card-background: #ffffff;
-  --text-primary: #0f1419;
-  --text-secondary: #545b64;
-  --border-color: #eaeded;
+  --text-primary: #073763;
+  --text-secondary: #5f6f82;
+  --border-color: #d9e1e8;
 
-  --action-primary: #ec7211;
-  --action-primary-hover: #eb5f07;
+  --action-primary: #003f73;
+  --action-primary-hover: #002d52;
 
-  --action-secondary: #0972d3;
-  --action-secondary-hover: #035baf;
-  --action-secondary-background-hover: #f2f8fd;
+  --action-secondary: #005b9f;
+  --action-secondary-hover: #003f73;
+  --action-secondary-background-hover: #eaf2f9;
 
   --error-color: #d13212;
   --success-color: #0d8050;
-  --warning-color: #f7a400;
+  --warning-color: #f2c500;
   
-  --font-family: 'Amazon Ember', 'Helvetica Neue', Roboto, Arial, sans-serif;
+  --font-family: Arial, 'Helvetica Neue', Helvetica, sans-serif;
+  --ups-blue: #003f73;
+  --ups-blue-soft: #e9f0f7;
+  --ups-yellow: #f2c500;
 }

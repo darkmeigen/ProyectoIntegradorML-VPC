@@ -1,52 +1,53 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Proyecto Integrador ML-VCP</title>
-    
+    <title>Proyecto Integrador Segundo Parcial</title>
+
     <link rel="stylesheet" href="css/variables.css">
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/layout.css">
     <link rel="stylesheet" href="css/components.css">
     <link rel="stylesheet" href="css/responsive.css">
 </head>
+
 <body>
+    <div id="app-loader" class="app-loader" aria-live="polite" aria-busy="true">
+        <div class="spinner"></div>
+        <p>Cargando proyecto...</p>
+    </div>
 
     <!-- Sidebar Navigation -->
     <nav class="sidebar" id="sidebar" aria-label="Navegación principal">
         <div class="sidebar-header">
-            <h2>Proyecto Integrador ML-VCP</h2>
+            <button class="logo-reload sidebar-logo" type="button" title="Recargar página" aria-label="Recargar página">
+                <img src="assets/ups-logo.png" alt="Universidad Politécnica Salesiana" class="ups-logo">
+            </button>
             <button class="menu-toggle d-mobile" id="menu-toggle" aria-label="Alternar menú">☰</button>
         </div>
-        
+
         <div class="sidebar-content" id="sidebar-content">
             <ul class="nav-list">
                 <li class="nav-group">
-                    <span class="nav-group-title">Machine Learning Clásico</span>
+                    <span class="nav-group-title section-title">Machine Learning</span>
                     <ul class="subnav-list">
                         <li><button class="nav-link active" data-target="view-classics">Modelos Clásicos</button></li>
-                    </ul>
-                </li>
-                <li class="nav-group">
-                    <button class="nav-link nav-group-title borderless" data-target="view-vision">Visión por Computador</button>
-                </li>
-                <li class="nav-group">
-                    <span class="nav-group-title">Deep Learning (CNN)</span>
-                    <ul class="subnav-list">
-                        <li><button class="nav-link" data-target="view-sam">S.A.M. v1 — Seleccionado</button></li>
-                        <li><button class="nav-link" data-target="view-sam-v2">S.A.M. v2 — Face Crop</button></li>
-                    </ul>
-                </li>
-                <li class="nav-group">
-                    <span class="nav-group-title">Clustering</span>
-                    <ul class="subnav-list">
                         <li><button class="nav-link" data-target="view-clustering">Análisis de Clustering</button></li>
+                    </ul>
+                </li>
+                <li class="nav-group">
+                    <span class="nav-group-title section-title">Visión por Computador</span>
+                    <ul class="subnav-list">
+                        <li><button class="nav-link" data-target="view-vision">Procesamiento y Extracción</button></li>
+                        <li><button class="nav-link" data-target="view-sam">S.A.M. v1 - Seleccionado</button></li>
+                        <li><button class="nav-link" data-target="view-sam-v2">S.A.M. v2 - Face Crop</button></li>
                     </ul>
                 </li>
             </ul>
         </div>
-        
+
         <div class="sidebar-footer">
             <div class="status-indicator" id="api-status">
                 <span class="dot unknown"></span> API: Comprobando...
@@ -58,13 +59,17 @@
 
     <!-- Main Content Area -->
     <main class="main-content">
-        
+        <header class="app-topbar">
+            <div>
+                <h1>Proyecto Integrador Segundo Parcial</h1>
+            </div>
+        </header>
         <!-- View: Modelos Clásicos -->
         <section id="view-classics" class="view active">
             <div class="header-section">
                 <h1>Modelos Clásicos</h1>
                 <p>Exploración de los modelos entrenados antes de los experimentos de submuestreo y sobremuestreo.</p>
-                
+
                 <div class="filters">
                     <div class="filter-group">
                         <label for="filter-algorithm">Algoritmo</label>
@@ -104,14 +109,6 @@
         <section id="view-sam" class="view hidden">
             <div class="header-section">
                 <h1>S.A.M. v1 — Sistema de Aprendizaje Multiclase</h1>
-                
-                <div class="alert alert-warning">
-                    <div class="alert-icon">⚠️</div>
-                    <div class="alert-content">
-                        <strong>Advertencia Académica</strong>
-                        <p>Modelo desarrollado con fines académicos. La clasificación representa patrones aprendidos del dataset utilizado y no debe emplearse para determinar la identidad, origen o pertenencia étnica real de una persona ni para tomar decisiones sobre ella.</p>
-                    </div>
-                </div>
             </div>
 
             <div class="sam-content">
@@ -120,12 +117,14 @@
                     <ul>
                         <li><strong>Estado:</strong> Modelo principal seleccionado.</li>
                         <li><strong>Backbone:</strong> VGG16 con pesos ImageNet.</li>
-                        <li><strong>Capas:</strong> 13 convolucionales y 3 densas ocultas más capa Softmax de cuatro clases.</li>
-                        <li><strong>Entrenamiento:</strong> 10 épocas con VGG16 congelada, 10 épocas con fine-tuning de block5.</li>
+                        <li><strong>Capas:</strong> 13 convolucionales y 3 densas ocultas más capa Softmax de cuatro
+                            clases.</li>
+                        <li><strong>Entrenamiento:</strong> 10 épocas con VGG16 congelada, 10 épocas con fine-tuning de
+                            block5.</li>
                         <li><strong>Balanceo:</strong> Batches exactamente balanceados.</li>
                     </ul>
                 </div>
-                
+
                 <div id="sam-metrics-container">
                     <!-- Métricas cargadas via JS -->
                 </div>
@@ -136,22 +135,18 @@
         <section id="view-sam-v2" class="view hidden">
             <div class="header-section">
                 <h1>S.A.M. v2 — Face Crop</h1>
-                <div class="badge badge-warning" style="display:inline-block; margin-bottom:15px; border:1px solid var(--primary-color); background-color:rgba(9, 114, 211, 0.05); color:var(--text-secondary); padding:5px 10px; border-radius:4px;">
+                <div class="badge badge-warning"
+                    style="display:inline-block; margin-bottom:15px; border:1px solid var(--primary-color); background-color:rgba(9, 114, 211, 0.05); color:var(--text-secondary); padding:5px 10px; border-radius:4px;">
                     Experimento no seleccionado
-                </div>
-                
-                <div class="alert alert-warning">
-                    <div class="alert-icon">⚠️</div>
-                    <div class="alert-content">
-                        <strong>Advertencia Académica</strong>
-                        <p>S.A.M. v2 es un experimento académico no seleccionado como modelo principal. Sus resultados representan patrones aprendidos del dataset utilizado y no permiten determinar la identidad, origen o pertenencia étnica real de una persona.</p>
-                    </div>
                 </div>
 
                 <div class="card" style="margin-top: 20px;">
                     <h3>Objetivo</h3>
-                    <p>Evaluar si la detección y el recorte facial estandarizado reducen la sensibilidad al fondo, distancia y encuadre.</p>
-                    <p class="text-secondary">S.A.M. v2 aplica detección y recorte facial estandarizado antes de la clasificación. En las condiciones evaluadas no superó el rendimiento de S.A.M. v1 en Validation, por lo que se conserva como experimento comparativo.</p>
+                    <p>Evaluar si la detección y el recorte facial estandarizado reducen la sensibilidad al fondo,
+                        distancia y encuadre.</p>
+                    <p class="text-secondary">S.A.M. v2 aplica detección y recorte facial estandarizado antes de la
+                        clasificación. En las condiciones evaluadas no superó el rendimiento de S.A.M. v1 en Validation,
+                        por lo que se conserva como experimento comparativo.</p>
                 </div>
             </div>
 
@@ -186,26 +181,18 @@
                     <button class="btn btn-primary" id="btn-live-vision">Procesamiento y Extracción en Vivo</button>
                 </div>
             </div>
-            
+
             <div id="vision-pipeline-container">
                 <!-- Pipeline cargado via JS -->
             </div>
         </section>
-        
+
         <!-- View: Clustering -->
         <section id="view-clustering" class="view hidden">
             <div class="header-section">
                 <h1>Análisis de Clustering</h1>
-                
-                <div class="alert alert-warning">
-                    <div class="alert-icon">⚠️</div>
-                    <div class="alert-content">
-                        <strong>Advertencia Académica</strong>
-                        <p>El clustering agrupa muestras según similitudes en las características utilizadas. Un cluster no representa automáticamente una categoría étnica ni una identidad real.</p>
-                    </div>
-                </div>
             </div>
-            
+
             <div class="clustering-content" id="clustering-container">
                 <div class="spinner"></div>
                 <p>Cargando notebook original...</p>
@@ -215,30 +202,22 @@
     </main>
 
     <!-- Modal Inferencia -->
-    <div class="modal-overlay hidden" id="inference-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-overlay hidden" id="inference-modal" role="dialog" aria-modal="true"
+        aria-labelledby="modal-title">
         <div class="modal">
             <div class="modal-header">
                 <h2 id="modal-title">Probar modelo: <span id="modal-model-name"></span></h2>
                 <button class="close-btn" id="close-modal" aria-label="Cerrar">&times;</button>
             </div>
-            
-            <div class="modal-body">
-                <div class="alert alert-warning" style="margin-bottom: 20px;">
-                    <div class="alert-content">
-                        <p><strong>S.A.M. v2 es un experimento académico no seleccionado como modelo principal.</strong></p>
-                        <p>Esta salida representa una categoría aprendida del dataset y no determina la pertenencia étnica real de una persona.</p>
-                        <p>Las probabilidades producidas por el modelo no están calibradas y no representan certeza estadística.</p>
-                        <p style="font-size: 0.9em; margin-top: 10px; color: var(--text-secondary);">Las imágenes se procesan únicamente para inferencia y no se almacenan.</p>
-                    </div>
-                </div>
 
+            <div class="modal-body">
                 <div class="upload-zone" id="upload-zone">
                     <p>Arrastra y suelta una imagen aquí, o</p>
                     <input type="file" id="file-input" accept=".jpg, .jpeg, .png, .webp" class="hidden">
                     <button class="btn btn-secondary" id="btn-select-file">Seleccionar archivo</button>
                     <p class="upload-hint">Formatos: JPG, PNG, WEBP. Máximo 5MB.</p>
                 </div>
-                
+
                 <div id="preview-container" class="preview-container hidden">
                     <img id="image-preview" src="" alt="Vista previa">
                     <div class="preview-actions">
@@ -271,4 +250,5 @@
     <script src="js/clustering.js"></script>
     <script src="js/app.js"></script>
 </body>
+
 </html>

@@ -45,7 +45,7 @@ def get_square_bbox_with_padding(img_shape, box, margin_ratio=0.25):
     }
 
 def main():
-    base_dir = Path("C:/Users/juanf/OneDrive/Desktop/ProyectoIntegradorML-VCP")
+    base_dir = Path(os.getenv("BASE_DIR", Path(__file__).resolve().parents[4]))
     split_df = pd.read_csv(base_dir / "data/metadata/split.csv")
     train_val_df = split_df[split_df['split'].isin(['train', 'validation'])]
     
@@ -63,7 +63,7 @@ def main():
     
     for idx, row in train_val_df.iterrows():
         if idx % 10 == 0:
-            print(f"Procesando {idx}/{len(train_val_df)} imágenes...")
+            print(f"Procesando {idx}/{len(train_val_df)} imÃ¡genes...")
         img_path = base_dir / "data/raw" / row['relative_path']
         img = cv2.imread(str(img_path))
         if img is None:
@@ -76,10 +76,10 @@ def main():
         
         if len(faces) == 0:
             stats[row['split']]['rejected'][row['class_name']] += 1
-            audit_results.append({"image_id": row['image_id'], "status": "Ningún rostro", "class_name": row['class_name']})
+            audit_results.append({"image_id": row['image_id'], "status": "NingÃºn rostro", "class_name": row['class_name']})
         elif len(faces) > 1:
             stats[row['split']]['rejected'][row['class_name']] += 1
-            audit_results.append({"image_id": row['image_id'], "status": "Múltiples rostros", "class_name": row['class_name']})
+            audit_results.append({"image_id": row['image_id'], "status": "MÃºltiples rostros", "class_name": row['class_name']})
         else:
             face = faces[0]
             box = face['box']
@@ -88,7 +88,7 @@ def main():
             # Check bounding box validity
             if box[2] <= 0 or box[3] <= 0:
                 stats[row['split']]['rejected'][row['class_name']] += 1
-                audit_results.append({"image_id": row['image_id'], "status": "Bounding box inválido"})
+                audit_results.append({"image_id": row['image_id'], "status": "Bounding box invÃ¡lido"})
                 continue
                 
             face_area = box[2] * box[3]
@@ -97,7 +97,7 @@ def main():
             
             if percentage < 2.0: # Arbitrary small face threshold
                 stats[row['split']]['rejected'][row['class_name']] += 1
-                audit_results.append({"image_id": row['image_id'], "status": "Rostro demasiado pequeño"})
+                audit_results.append({"image_id": row['image_id'], "status": "Rostro demasiado pequeÃ±o"})
                 continue
                 
             stats[row['split']]['valid'][row['class_name']] += 1
@@ -117,7 +117,7 @@ def main():
                 
             audit_results.append({
                 "image_id": row['image_id'], 
-                "status": "Válido",
+                "status": "VÃ¡lido",
                 "box": box,
                 "confidence": conf,
                 "img_size": list(img.shape[:2]),
@@ -145,7 +145,7 @@ def main():
     gallery_path = base_dir / "models/cnn/experiments/sam_v2_face_crop/gallery_face_crops.png"
     plt.tight_layout()
     plt.savefig(str(gallery_path))
-    print(f"Galería generada en {gallery_path}")
+    print(f"GalerÃ­a generada en {gallery_path}")
 
 if __name__ == "__main__":
     main()

@@ -7,17 +7,18 @@ import tensorflow as tf
 from pathlib import Path
 from sklearn.metrics import accuracy_score, balanced_accuracy_score, f1_score, confusion_matrix
 
-base_dir_str = "C:/Users/juanf/OneDrive/Desktop/ProyectoIntegradorML-VCP"
+base_dir = Path(os.getenv("BASE_DIR", Path(__file__).resolve().parents[4]))
+base_dir_str = str(base_dir)
 os.environ["BASE_DIR"] = base_dir_str
-os.environ["CONFIG_DIR"] = f"{base_dir_str}/deployment/webapp/config"
-os.environ["MODELS_DIR"] = f"{base_dir_str}/models"
-os.environ["RESULTS_DIR"] = f"{base_dir_str}/results"
+os.environ["CONFIG_DIR"] = str(base_dir / "deployment" / "webapp" / "config")
+os.environ["MODELS_DIR"] = str(base_dir / "models")
+os.environ["RESULTS_DIR"] = str(base_dir / "results")
 
-sys.path.append(f"{base_dir_str}/deployment/webapp/backend")
+sys.path.append(str(base_dir / "deployment" / "webapp" / "backend"))
 from services.prediction_service import prediction_service
 
 def main():
-    base_dir = Path("C:/Users/juanf/OneDrive/Desktop/ProyectoIntegradorML-VCP")
+    base_dir = Path(os.getenv("BASE_DIR", Path(__file__).resolve().parents[4]))
     split_df = pd.read_csv(base_dir / "data/metadata/split.csv")
     val_df = split_df[split_df['split'] == 'validation']
     

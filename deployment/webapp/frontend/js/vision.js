@@ -10,22 +10,35 @@ async function renderVisionPipeline() {
     }
     
     let html = `
-        <div class="metrics-grid">
-            <div class="metric-item">
-                <span class="metric-label">Total Imágenes</span>
-                <span class="metric-value">${data.dataset_info.total_images}</span>
-            </div>
-            <div class="metric-item">
-                <span class="metric-label">Entrenamiento</span>
-                <span class="metric-value">${data.dataset_info.train}</span>
-            </div>
-            <div class="metric-item">
-                <span class="metric-label">Validación</span>
-                <span class="metric-value">${data.dataset_info.validation}</span>
-            </div>
-            <div class="metric-item">
-                <span class="metric-label">Prueba (Test)</span>
-                <span class="metric-value">${data.dataset_info.test}</span>
+        <div class="card">
+            <h3 class="card-title">Distribución del Dataset</h3>
+            <div class="table-wrapper">
+                <table class="metrics-table summary-table">
+                    <thead>
+                        <tr>
+                            <th>Partición</th>
+                            <th>Total de imágenes</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Entrenamiento</td>
+                            <td>${data.dataset_info.train}</td>
+                        </tr>
+                        <tr>
+                            <td>Validación</td>
+                            <td>${data.dataset_info.validation}</td>
+                        </tr>
+                        <tr>
+                            <td>Prueba (Test)</td>
+                            <td>${data.dataset_info.test}</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Total</strong></td>
+                            <td><strong>${data.dataset_info.total_images}</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
             </div>
         </div>
         

@@ -1,5 +1,5 @@
 {
-    "model_path": "C:\\Users\\juanf\\OneDrive\\Desktop\\ProyectoIntegradorML-VCP\\models\\cnn\\experiments\\sam\\selected_model\\sam_selected.keras",
+    "model_path": "models/cnn/experiments/sam/selected_model/sam_selected.keras",
     "model_architecture_has_internal_preprocessing": false,
     "external_preprocessing_required": true,
     "preprocessing_steps": [
@@ -35,5 +35,5 @@
         "Indigenous",
         "Mestizos"
     ],
-    "conclusion": "El preprocesamiento (vgg16.preprocess_input) NO est\u00e1 en el modelo y DEBE aplicarse externamente antes de predecir. Las probabilidades suman ~1.0 y hay exactamente 4 posiciones correspondientes a los IDs ordenados alfab\u00e9ticamente."
+    "conclusion": "El preprocesamiento (vgg16.preprocess_input) NO está en el modelo y DEBE aplicarse externamente antes de predecir. Las probabilidades suman ~1.0 y hay exactamente 4 posiciones correspondientes a los IDs ordenados alfabéticamente."
 }

@@ -41,6 +41,7 @@ class SamV2Adapter(BaseModelAdapter):
         }
 
     def detect_face(self, image_bytes: bytes) -> dict:
+        start_time = time.time()
         try:
             img_bgr = cv2.imdecode(np.frombuffer(image_bytes, np.uint8), cv2.IMREAD_COLOR)
             if img_bgr is None:
@@ -96,6 +97,7 @@ class SamV2Adapter(BaseModelAdapter):
             "crop_token": token,
             "crop_preview_url": f"/api/temp-assets/{token}",
             "expires_in_seconds": 180,
+            "inference_time_ms": (time.time() - start_time) * 1000,
             "face_detection": {
                 "faces_detected": 1,
                 "confidence": float(conf),
@@ -164,6 +166,7 @@ class SamV2Adapter(BaseModelAdapter):
             "confidence": probs[max_class],
             "conclusive": probs[max_class] >= 0.45,
             "probabilities": probs,
+            "class_order": class_order,
             "inference_time_ms": inference_time_ms,
             "preprocessing": "tf_bilinear_vgg16",
             "input_size": [224, 224]

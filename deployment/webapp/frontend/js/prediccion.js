@@ -226,7 +226,7 @@ btnClassify.addEventListener("click", async () => {
                 
                 btnClassify.textContent = "Clasificar recorte";
                 
-                const timeStr = detectResult.inference_time_ms.toFixed(2);
+                const timeStr = Number(detectResult.inference_time_ms || 0).toFixed(2);
                 document.getElementById("inference-error").className = "alert alert-success";
                 document.getElementById("inference-error").innerHTML = `<p><strong>Exactamente 1 rostro detectado</strong> en ${timeStr} ms. Confirma para clasificar el recorte cuadrado exacto mostrado arriba.</p>`;
                 showElement("inference-error");
@@ -262,7 +262,7 @@ btnClassify.addEventListener("click", async () => {
         } else if (msg.includes("No se detect") || msg.includes("No face detected")) {
             msg = "Ningún rostro detectado en la imagen.";
         } else if (msg.includes("Múltiples") || msg.includes("Expected 1 face")) {
-            msg = "Varios rostros detectados. Exigimos exactamente un rostro.";
+            msg = "Se detectaron varios rostros. Para esta prueba usa una imagen con una sola persona visible, o recorta la foto antes de subirla.";
         } else if (msg.includes("insuficiente") || msg.includes("too small")) {
             msg = "Rostro demasiado pequeño.";
         } else if (msg.includes("Bounding box") || msg.includes("bounds")) {
@@ -296,6 +296,9 @@ btnClassify.addEventListener("click", async () => {
 
 function renderResults(result) {
     const container = document.getElementById("inference-results");
+    if (typeof highlightNeuralOutput === "function") {
+        highlightNeuralOutput(result.predicted_class);
+    }
     
     const labelsEs = {
         "Afro-ecuadorians": "Afroecuatorianos",
@@ -306,14 +309,14 @@ function renderResults(result) {
     
     let html = `
         <div style="margin-bottom: 20px;">
-            <h3>Categoría del dataset predicha: <span class="metric-value highlight">${labelsEs[result.predicted_class] || result.predicted_class}</span></h3>
+            <h3>Clase predicha: <span class="metric-value highlight">${labelsEs[result.predicted_class] || result.predicted_class}</span></h3>
             <p style="color: var(--text-secondary); font-size: 0.9em; margin-bottom: 10px;">Nombre técnico: ${result.predicted_class}</p>
         </div>
         <h4>Distribución de Probabilidades</h4>
     `;
     
     const probs = result.probabilities;
-    const order = result.class_order;
+    const order = result.class_order || Object.keys(probs || {});
     
     order.forEach(cls => {
         const val = probs[cls];

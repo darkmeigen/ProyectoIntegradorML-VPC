@@ -10,7 +10,7 @@ from services.model_registry import registry_service
 from services.temp_assets_service import temp_assets as temp_assets_cache
 from config import RESULTS_DIR, BASE_DIR
 
-app = FastAPI(title="Proyecto Integrador ML-VCP API")
+app = FastAPI(title="Proyecto Integrador Segundo Parcial API")
 
 # Configure CORS for local development
 app.add_middleware(

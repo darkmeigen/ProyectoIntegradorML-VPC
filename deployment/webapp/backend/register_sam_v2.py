@@ -12,7 +12,7 @@ def get_sha256(file_path):
     return sha256_hash.hexdigest()
 
 def main():
-    base_dir = Path("C:/Users/juanf/OneDrive/Desktop/ProyectoIntegradorML-VCP")
+    base_dir = Path(os.getenv("BASE_DIR", Path(__file__).resolve().parents[3]))
     metrics_path = base_dir / "results/cnn/experiments/sam_v2_face_crop/final_comparison/metrics_by_seed.csv"
     
     df = pd.read_csv(metrics_path)

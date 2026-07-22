@@ -1,6 +1,16 @@
 // app.js
 
 document.addEventListener("DOMContentLoaded", async () => {
+    const appLoader = document.getElementById("app-loader");
+    setTimeout(() => {
+        if (appLoader) appLoader.classList.add("hidden-loader");
+    }, 1500);
+
+    const logoReload = document.querySelector(".logo-reload");
+    if (logoReload) {
+        logoReload.addEventListener("click", () => window.location.reload());
+    }
+
     // Manejo de la barra lateral
     const menuToggle = document.getElementById("menu-toggle");
     const sidebar = document.getElementById("sidebar");

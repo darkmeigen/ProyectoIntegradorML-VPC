@@ -53,7 +53,7 @@ async function predictImage(modelId, file) {
     formData.append("image", file);
 
     try {
-        const response = await fetch(`${API_BASE}/predict/`, {
+        const response = await fetch(`${API_BASE}/predict/${modelId}`, {
             method: "POST",
             body: formData
         });

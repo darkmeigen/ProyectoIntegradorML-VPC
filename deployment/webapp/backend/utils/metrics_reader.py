@@ -6,16 +6,16 @@ import numpy as np
 
 def _clean_value(val):
     """Converts numpy types to python native types, and replaces NaN/Inf with None."""
+    if isinstance(val, dict):
+        return {k: _clean_value(v) for k, v in val.items()}
+    if isinstance(val, list):
+        return [_clean_value(v) for v in val]
     if pd.isna(val) or (isinstance(val, float) and (math.isnan(val) or math.isinf(val))):
         return None
     if isinstance(val, (np.integer, int)):
         return int(val)
     if isinstance(val, (np.floating, float)):
         return float(val)
-    if isinstance(val, dict):
-        return {k: _clean_value(v) for k, v in val.items()}
-    if isinstance(val, list):
-        return [_clean_value(v) for v in val]
     return val
 
 def read_metrics_artifact(file_path: str | Path) -> dict:

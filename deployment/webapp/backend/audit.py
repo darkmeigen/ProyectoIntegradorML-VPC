@@ -7,7 +7,7 @@ from pathlib import Path
 from PIL import Image
 
 def main():
-    base_dir = Path("C:/Users/juanf/OneDrive/Desktop/ProyectoIntegradorML-VCP")
+    base_dir = Path(os.getenv("BASE_DIR", Path(__file__).resolve().parents[3]))
     model_path = base_dir / "models/cnn/experiments/sam/selected_model/sam_selected.keras"
     audit_file = base_dir / "deployment/webapp/backend/model_preprocessing_audit.json"
     

@@ -13,6 +13,7 @@ class SamV1Adapter(BaseModelAdapter):
                 "success": True,
                 "predicted_class": res["predicted_class"],
                 "probabilities": res["probabilities"],
+                "class_order": res.get("class_order", model_info.get("class_order", [])),
                 "inference_time_ms": res["inference_time_ms"],
                 "preprocessing_used": res["preprocessing_used"],
                 "model_loaded_from_cache": res.get("model_loaded_from_cache", False)

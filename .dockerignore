@@ -1,0 +1,23 @@
+.git
+.gitignore
+venv
+__pycache__
+*.pyc
+.pytest_cache
+.mypy_cache
+.ruff_cache
+.ipynb_checkpoints
+node_modules
+*.log
+docs
+presentation
+report
+notebooks
+audit_temp.json
+audit_temp2.json
+
+# La WebApp necesita metadata, modelos y resultados; no necesita copiar
+# el dataset crudo completo para servir la demo Docker.
+data/*
+!data/metadata
+!data/metadata/**

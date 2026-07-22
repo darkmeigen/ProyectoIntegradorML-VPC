@@ -1,5 +1,3 @@
-version: "3.8"
-
 services:
   frontend:
     build:
@@ -22,9 +20,11 @@ services:
     # ports:
     #   - "8000:8000" 
     volumes:
-      - ../models:/app/models:ro
-      - ../results:/app/results:ro
-      - ../data/metadata:/app/data/metadata:ro
+      - ../../models:/app/models:ro
+      - ../../results:/app/results:ro
+      - ../../data/metadata:/app/data/metadata:ro
+      - ./data:/app/deployment/webapp/data:ro
+      - ./audits:/app/deployment/webapp/audits:ro
       - ./config:/app/config:ro
     environment:
       - BASE_DIR=/app
