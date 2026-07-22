@@ -1,0 +1,11 @@
+{
+    "notebook_name": "clustering_analysis.ipynb",
+    "sha256": "743c85736244389978170306fa22c1d10c581bc1305e3f3875164a03d1caea6f",
+    "total_cells": 7,
+    "dataset": "features_lbp.csv (430 registros, 161 caracter\u00edsticas numericas)",
+    "algorithm": "K-Means y Jer\u00e1rquico (Ward)",
+    "n_clusters": 4,
+    "metrics": "Inercia, Silueta (con error por y_real=None)",
+    "status": "extracted_literally",
+    "has_outputs": true
+}

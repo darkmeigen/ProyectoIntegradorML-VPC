@@ -37,6 +37,7 @@ document.addEventListener("DOMContentLoaded", async () => {
                 if(typeof renderSamV2 === 'function') renderSamV2();
             }
             if (targetId === "view-vision") renderVisionPipeline();
+            if (targetId === "view-clustering") loadClusteringView();
         });
     });
     

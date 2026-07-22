@@ -1,6 +1,19 @@
-from fastapi import APIRouter
+from fastapi import APIRouter, File, UploadFile, HTTPException
+from services.vision_service import extract_features
 
 router = APIRouter(prefix="/vision", tags=["vision"])
+
+@router.post("/extract-live")
+async def extract_live(file: UploadFile = File(...)):
+    if not file.filename.lower().endswith(('.png', '.jpg', '.jpeg', '.webp')):
+        raise HTTPException(status_code=400, detail="Invalid file format")
+        
+    try:
+        content = await file.read()
+        results = extract_features(content)
+        return results
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
 
 @router.get("/pipeline")
 async def get_vision_pipeline():

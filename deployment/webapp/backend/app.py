@@ -5,7 +5,7 @@ from fastapi.responses import FileResponse
 from pathlib import Path
 from datetime import datetime
 
-from routes import models, prediction, vision, temp_assets
+from routes import models, prediction, vision, temp_assets, clustering
 from services.model_registry import registry_service
 from services.temp_assets_service import temp_assets as temp_assets_cache
 from config import RESULTS_DIR, BASE_DIR
@@ -25,6 +25,7 @@ app.include_router(models.router, prefix="/api")
 app.include_router(prediction.router, prefix="/api")
 app.include_router(vision.router, prefix="/api")
 app.include_router(temp_assets.router, prefix="/api")
+app.include_router(clustering.router, prefix="/api")
 
 @app.get("/api/health")
 async def health_check():
